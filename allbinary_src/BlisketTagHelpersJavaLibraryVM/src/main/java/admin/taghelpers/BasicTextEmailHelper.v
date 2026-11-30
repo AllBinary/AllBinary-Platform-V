@@ -1,0 +1,68 @@
+// jpackage admin.taghelpers
+// jclass BasicTextEmailHelper extends TagHelper
+// jfield BasicTextEmailHelper abeClientInformation hashMap pageContext
+__global BasicTextEmailHelper__sinit = i64(0)
+fn BasicTextEmailHelper__clinit() i64 {
+	if (BasicTextEmailHelper__sinit != 0) {
+		return 0
+	}
+	BasicTextEmailHelper__sinit = 1
+	TagHelper__clinit()
+	return 0
+}
+fn BasicTextEmailHelper__initFields(this i64) i64 {
+	BasicTextEmailHelper__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0())
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn BasicTextEmailHelper__init_2(this i64, p_hashMap i64, p_pageContext i64) i64 {
+	mut l_hashMap := i64(p_hashMap)
+	mut l_pageContext := i64(p_pageContext)
+	TagHelper__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	BasicTextEmailHelper__initFields(this)
+	BasicTextEmailHelper__uset_pageContext(this, l_pageContext)
+	BasicTextEmailHelper__uset_hashMap(this, l_hashMap)
+	return 0
+}
+fn BasicTextEmailHelper__new_2(p_hashMap i64, p_pageContext i64) i64 {
+	BasicTextEmailHelper__clinit()
+	this := i64(jnew(jcid_BasicTextEmailHelper, jsize_BasicTextEmailHelper))
+	BasicTextEmailHelper__init_2(this, p_hashMap, p_pageContext)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+}
+fn BasicTextEmailHelper__m_send_0(this i64) i64 {
+	mut l_adminEmailSubject := i64(jm_get_1__hS(BasicTextEmailHelper__uget_hashMap(this), jr_str('Subject')))
+	if (jexc != 0) {
+		return 0
+	}
+	mut l_adminEmailTextBody := i64(jm_get_1__hS(BasicTextEmailHelper__uget_hashMap(this), jr_str('Body')))
+	if (jexc != 0) {
+		return 0
+	}
+	mut l_adminBasicEmailInfo := i64(AdminEmailInfo__new_2(l_adminEmailSubject, l_adminEmailTextBody))
+	if (jexc != 0) {
+		return 0
+	}
+	mut l_adminEmailInfo := i64(EmailInfo__new_1(l_adminBasicEmailInfo))
+	if (jexc != 0) {
+		return 0
+	}
+	mut l_adminUserEmailEventHandler := i64(jm_getInstance_2__hOU(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), BasicTextEmailHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_INSTALLER()))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_receiveEmailInfo_2__hUO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_INSTALLER(), l_adminEmailInfo)
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+

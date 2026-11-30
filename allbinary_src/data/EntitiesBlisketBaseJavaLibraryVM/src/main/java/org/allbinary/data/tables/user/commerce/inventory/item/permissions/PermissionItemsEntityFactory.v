@@ -1,0 +1,81 @@
+// jpackage org.allbinary.data.tables.user.commerce.inventory.item.permissions
+// jclass PermissionItemsEntityFactory extends Object
+// jfield PermissionItemsEntityFactory logUtil
+__global PermissionItemsEntityFactory__sinit = i64(0)
+__global PermissionItemsEntityFactory__sv_instance = i64(0)
+fn PermissionItemsEntityFactory__sget_instance() i64 {
+	PermissionItemsEntityFactory__clinit()
+	return PermissionItemsEntityFactory__sv_instance
+}
+fn PermissionItemsEntityFactory__sset_instance(v i64) i64 {
+	PermissionItemsEntityFactory__clinit()
+	PermissionItemsEntityFactory__sv_instance = v
+	return v
+}
+fn PermissionItemsEntityFactory__clinit() i64 {
+	if (PermissionItemsEntityFactory__sinit != 0) {
+		return 0
+	}
+	PermissionItemsEntityFactory__sinit = 1
+	Object__clinit()
+	PermissionItemsEntityFactory__sv_instance = PermissionItemsEntityFactory__new_0()
+	return 0
+}
+fn PermissionItemsEntityFactory__initFields(this i64) i64 {
+	PermissionItemsEntityFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn PermissionItemsEntityFactory__s_getInstance_0() i64 {
+	PermissionItemsEntityFactory__clinit()
+	return PermissionItemsEntityFactory__sget_instance()
+}
+fn PermissionItemsEntityFactory__init_0(this i64) i64 {
+	Object__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	PermissionItemsEntityFactory__initFields(this)
+	return 0
+}
+fn PermissionItemsEntityFactory__new_0() i64 {
+	PermissionItemsEntityFactory__clinit()
+	this := i64(jnew(jcid_PermissionItemsEntityFactory, jsize_PermissionItemsEntityFactory))
+	PermissionItemsEntityFactory__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+}
+fn PermissionItemsEntityFactory__s_getPermissionItemsEntityInstance_0() i64 {
+	PermissionItemsEntityFactory__clinit()
+	mut l_logUtil := i64(LogUtil__s_getInstance_0())
+	if (jexc != 0) {
+		return 0
+	}
+	for {
+		return PermissionItemsEntity__new_0()
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		mut l_e := i64(jexc)
+		jexc = 0
+		mut l_commonStrings := i64(CommonStrings__s_getInstance_0())
+		if (jexc != 0) {
+			return 0
+		}
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str('PermissionItemsEntityFactory'), jgetf_GET_INSTANCE(l_commonStrings), l_e)
+			if (jexc != 0) {
+				return 0
+			}
+		}
+		return 0
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+

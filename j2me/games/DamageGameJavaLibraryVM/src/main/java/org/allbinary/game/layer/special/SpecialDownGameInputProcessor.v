@@ -1,0 +1,42 @@
+// jpackage org.allbinary.game.layer.special
+// jclass SpecialDownGameInputProcessor extends SpecialGameInputProcessor
+__global SpecialDownGameInputProcessor__sinit = i64(0)
+fn SpecialDownGameInputProcessor__clinit() i64 {
+	if (SpecialDownGameInputProcessor__sinit != 0) {
+		return 0
+	}
+	SpecialDownGameInputProcessor__sinit = 1
+	SpecialGameInputProcessor__clinit()
+	return 0
+}
+fn SpecialDownGameInputProcessor__initFields(this i64) i64 {
+	return 0
+}
+fn SpecialDownGameInputProcessor__init_1(this i64, p_collidableDestroyableDamageableLayer i64) i64 {
+	mut l_collidableDestroyableDamageableLayer := i64(p_collidableDestroyableDamageableLayer)
+	SpecialGameInputProcessor__init_1(this, l_collidableDestroyableDamageableLayer)
+	if (jexc != 0) {
+		return 0
+	}
+	SpecialDownGameInputProcessor__initFields(this)
+	return 0
+}
+fn SpecialDownGameInputProcessor__new_1(p_collidableDestroyableDamageableLayer i64) i64 {
+	SpecialDownGameInputProcessor__clinit()
+	this := i64(jnew(jcid_SpecialDownGameInputProcessor, jsize_SpecialDownGameInputProcessor))
+	SpecialDownGameInputProcessor__init_1(this, p_collidableDestroyableDamageableLayer)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+}
+fn SpecialDownGameInputProcessor__m_processEvent_2__pOO(this i64, p_allbinaryLayerManager i64, p_gameKeyEvent i64) i64 {
+	mut l_allbinaryLayerManager := i64(p_allbinaryLayerManager)
+	mut l_gameKeyEvent := i64(p_gameKeyEvent)
+	jm_down_0(SpecialDownGameInputProcessor__uget_collidableDestroyableDamageableLayer(this))
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+

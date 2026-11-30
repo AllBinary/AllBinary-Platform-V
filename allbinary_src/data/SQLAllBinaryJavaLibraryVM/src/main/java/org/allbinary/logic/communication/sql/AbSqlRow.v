@@ -1,0 +1,1519 @@
+// jpackage org.allbinary.logic.communication.sql
+// jclass AbSqlRow extends AbSqlColumn
+// jfield AbSqlRow logUtil EQUAL_QUOTE ESCAPE_QUOTES GET_ROW METHOD_GET_ROW METHOD_GET_ROWS METHOD_GET_ALL_ROWS METHOD_UPDATE_WHERE METHOD_GET_ROWS_WHERE_BETWEEN METHOD_DELETE_WHERE ROW_VALUE_LABEL ROW_VALUES_LABEL NO_RESULTS_IN_RESULT_SET COLUMN_NAME_LABEL INSERT_END
+__global AbSqlRow__sinit = i64(0)
+fn AbSqlRow__clinit() i64 {
+	if (AbSqlRow__sinit != 0) {
+		return 0
+	}
+	AbSqlRow__sinit = 1
+	AbSqlColumn__clinit()
+	return 0
+}
+fn AbSqlRow__initFields(this i64) i64 {
+	AbSqlRow__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc != 0) {
+		return 0
+	}
+	AbSqlRow__uset_EQUAL_QUOTE(this, jr_str('="'))
+	if (jexc != 0) {
+		return 0
+	}
+	AbSqlRow__uset_ESCAPE_QUOTES(this, jr_str('\\"'))
+	if (jexc != 0) {
+		return 0
+	}
+	AbSqlRow__uset_GET_ROW(this, jr_str('Row Value: '))
+	if (jexc != 0) {
+		return 0
+	}
+	AbSqlRow__uset_METHOD_GET_ROW(this, jr_str('getRow()'))
+	if (jexc != 0) {
+		return 0
+	}
+	AbSqlRow__uset_METHOD_GET_ROWS(this, jr_str('getRows()'))
+	if (jexc != 0) {
+		return 0
+	}
+	AbSqlRow__uset_METHOD_GET_ALL_ROWS(this, jr_str('getAllRows()'))
+	if (jexc != 0) {
+		return 0
+	}
+	AbSqlRow__uset_METHOD_UPDATE_WHERE(this, jr_str('updateWhere()'))
+	if (jexc != 0) {
+		return 0
+	}
+	AbSqlRow__uset_METHOD_GET_ROWS_WHERE_BETWEEN(this, jr_str('getRowsWhereBetween()'))
+	if (jexc != 0) {
+		return 0
+	}
+	AbSqlRow__uset_METHOD_DELETE_WHERE(this, jr_str('deleteWhere()'))
+	if (jexc != 0) {
+		return 0
+	}
+	AbSqlRow__uset_ROW_VALUE_LABEL(this, jr_str('Row Value: '))
+	if (jexc != 0) {
+		return 0
+	}
+	AbSqlRow__uset_ROW_VALUES_LABEL(this, jr_str('Row Values: '))
+	if (jexc != 0) {
+		return 0
+	}
+	AbSqlRow__uset_NO_RESULTS_IN_RESULT_SET(this, jr_str('No Results in ResultSet'))
+	if (jexc != 0) {
+		return 0
+	}
+	AbSqlRow__uset_COLUMN_NAME_LABEL(this, jr_str('columnName: '))
+	if (jexc != 0) {
+		return 0
+	}
+	AbSqlRow__uset_INSERT_END(this, jr_str('\')'))
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn AbSqlRow__init_1(this i64, p_databaseConnectionInfoInterface i64) i64 {
+	mut l_databaseConnectionInfoInterface := i64(p_databaseConnectionInfoInterface)
+	AbSqlColumn__init_1(this, l_databaseConnectionInfoInterface)
+	if (jexc != 0) {
+		return 0
+	}
+	AbSqlRow__initFields(this)
+	return 0
+}
+fn AbSqlRow__new_1(p_databaseConnectionInfoInterface i64) i64 {
+	AbSqlRow__clinit()
+	this := i64(jnew(jcid_AbSqlRow, jsize_AbSqlRow))
+	AbSqlRow__init_1(this, p_databaseConnectionInfoInterface)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+}
+fn AbSqlRow__m_getValue_1__pS(this i64, p_value i64) i64 {
+	mut l_value := i64(p_value)
+	if jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_value)) {
+		return jgetf_EMPTY_STRING(AbSqlRow__uget_stringUtil(this))
+	} else {
+		return l_value
+	}
+	return 0
+}
+fn AbSqlRow__m_updateWhere_3__pSSO(this i64, p_key i64, p_value i64, p_updatedKeyValuePairs i64) i64 {
+	mut l_key := i64(p_key)
+	mut l_value := i64(p_value)
+	mut l_updatedKeyValuePairs := i64(p_updatedKeyValuePairs)
+	mut l_stringBuffer := i64(StringMaker__new_0())
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_UPDATE(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_SET(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	for {
+		mut l_keyArray := i64(jm_toArray_0(jm_keySet_0(l_updatedKeyValuePairs)))
+		if (jexc != 0) {
+			break
+		}
+		mut l_size := i64(jr_alen(l_keyArray))
+		{
+			mut l_i := i64(0)
+			mut jfirst_N72687 := true
+			for {
+				if (!jfirst_N72687) {
+					l_i = ji((l_i + 1))
+				}
+				jfirst_N72687 = false
+				if (!jt(jb((l_i < l_size)))) {
+					break
+				}
+				mut l_columnName := i64(jm_toString_0(jr_aget(l_keyArray, l_i)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, jgetf_SPACE(AbSqlRow__uget_commonSeps(this)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, l_columnName)
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, AbSqlRow__uget_EQUAL_QUOTE(this))
+				if (jexc != 0) {
+					break
+				}
+				mut l_columnValue := i64(jm_get_1__hS(l_updatedKeyValuePairs, l_columnName))
+				if (jexc != 0) {
+					break
+				}
+				if jt(jb((l_columnValue == 0))) {
+					l_columnValue = jgetf_EMPTY_STRING(AbSqlRow__uget_stringUtil(this))
+				} else {
+					l_columnValue = jm_all_1__hS(Replace__new_2(jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)), AbSqlRow__uget_ESCAPE_QUOTES(this)), l_columnValue)
+					if (jexc != 0) {
+						break
+					}
+				}
+				jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_columnValue)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+				if (jexc != 0) {
+					break
+				}
+				if jt(jb((l_i < ji((l_size - 1))))) {
+					jm_append_1__hS(l_stringBuffer, jgetf_COMMA(AbSqlRow__uget_commonSeps(this)))
+					if (jexc != 0) {
+						break
+					}
+				}
+			}
+		}
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlRow__uget_sqlStrings(this)))
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, l_key)
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, jgetf_EQUAL_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)))
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+		if (jexc != 0) {
+			break
+		}
+		mut l_sqlStatement := i64(jm_toString_0(l_stringBuffer))
+		if (jexc != 0) {
+			break
+		}
+		jm_executeSQLStatement_1__hS(this, l_sqlStatement)
+		if (jexc != 0) {
+			break
+		}
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this))
+			if (jexc != 0) {
+				break
+			}
+		}
+		break
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		mut l_e := i64(jexc)
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this), l_e)
+			if (jexc != 0) {
+				return 0
+			}
+		}
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn AbSqlRow__m_updateWhere_2__pOO(this i64, p_whereKeyValuePairs i64, p_updatedKeyValuePairs i64) i64 {
+	mut l_whereKeyValuePairs := i64(p_whereKeyValuePairs)
+	mut l_updatedKeyValuePairs := i64(p_updatedKeyValuePairs)
+	mut l_stringBuffer := i64(StringMaker__new_0())
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_UPDATE(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_SET(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	for {
+		mut l_keyArray := i64(jm_toArray_0(jm_keySet_0(l_updatedKeyValuePairs)))
+		if (jexc != 0) {
+			break
+		}
+		mut l_size := i64(jr_alen(l_keyArray))
+		{
+			mut l_i := i64(0)
+			mut jfirst_N74271 := true
+			for {
+				if (!jfirst_N74271) {
+					l_i = ji((l_i + 1))
+				}
+				jfirst_N74271 = false
+				if (!jt(jb((l_i < l_size)))) {
+					break
+				}
+				mut l_columnName := i64(jm_toString_0(jr_aget(l_keyArray, l_i)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, jgetf_SPACE(AbSqlRow__uget_commonSeps(this)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, l_columnName)
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, AbSqlRow__uget_EQUAL_QUOTE(this))
+				if (jexc != 0) {
+					break
+				}
+				if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+					jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_COLUMN_NAME_LABEL(this), l_columnName), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this))
+					if (jexc != 0) {
+						break
+					}
+				}
+				mut l_columnValue := i64(jm_get_1__hS(l_updatedKeyValuePairs, l_columnName))
+				if (jexc != 0) {
+					break
+				}
+				if jt(jb((l_columnValue == 0))) {
+					l_columnValue = jgetf_EMPTY_STRING(AbSqlRow__uget_stringUtil(this))
+				} else {
+					l_columnValue = jm_all_1__hS(Replace__new_2(jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)), AbSqlRow__uget_ESCAPE_QUOTES(this)), l_columnValue)
+					if (jexc != 0) {
+						break
+					}
+				}
+				jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_columnValue)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+				if (jexc != 0) {
+					break
+				}
+				if jt(jb((l_i < ji((l_size - 1))))) {
+					jm_append_1__hS(l_stringBuffer, jgetf_COMMA(AbSqlRow__uget_commonSeps(this)))
+					if (jexc != 0) {
+						break
+					}
+				}
+			}
+		}
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlRow__uget_sqlStrings(this)))
+		if (jexc != 0) {
+			break
+		}
+		mut l_set := i64(jm_keySet_0(l_whereKeyValuePairs))
+		if (jexc != 0) {
+			break
+		}
+		mut l_keyArray2 := i64(jm_toArray_0(l_set))
+		if (jexc != 0) {
+			break
+		}
+		mut l_size2 := i64(jr_alen(l_keyArray2))
+		{
+			mut l_i_d1 := i64(0)
+			mut jfirst_N75220 := true
+			for {
+				if (!jfirst_N75220) {
+					l_i_d1 = ji((l_i_d1 + 1))
+				}
+				jfirst_N75220 = false
+				if (!jt(jb((l_i_d1 < l_size2)))) {
+					break
+				}
+				mut l_key := i64(jr_aget(l_keyArray2, l_i_d1))
+				if (jexc != 0) {
+					break
+				}
+				mut l_value := i64(jm_get_1__hS(l_whereKeyValuePairs, l_key))
+				if (jexc != 0) {
+					break
+				}
+				{
+					jm_append_1__hS(l_stringBuffer, l_key)
+					if (jexc != 0) {
+						break
+					}
+					jm_append_1__hS(l_stringBuffer, jgetf_EQUAL_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+					if (jexc != 0) {
+						break
+					}
+					jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)))
+					if (jexc != 0) {
+						break
+					}
+					jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+					if (jexc != 0) {
+						break
+					}
+					if jt(jb((l_i_d1 < ji((l_size2 - 1))))) {
+						jm_append_1__hS(l_stringBuffer, jgetf_AND(AbSqlRow__uget_sqlStrings(this)))
+						if (jexc != 0) {
+							break
+						}
+					}
+				}
+			}
+		}
+		if (jexc != 0) {
+			break
+		}
+		mut l_sqlStatement := i64(jm_toString_0(l_stringBuffer))
+		if (jexc != 0) {
+			break
+		}
+		jm_executeSQLStatement_1__hS(this, l_sqlStatement)
+		if (jexc != 0) {
+			break
+		}
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this))
+			if (jexc != 0) {
+				break
+			}
+		}
+		break
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		mut l_e := i64(jexc)
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this), l_e)
+			if (jexc != 0) {
+				return 0
+			}
+		}
+		jthrow(l_e)
+		if (jexc != 0) {
+			return 0
+		}
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn AbSqlRow__m_deleteWhere_2__pSS(this i64, p_key i64, p_value i64) i64 {
+	mut l_key := i64(p_key)
+	mut l_value := i64(p_value)
+	mut l_stringBuffer := i64(StringMaker__new_0())
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_DELETE(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_FROM(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, l_key)
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_EQUAL_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, l_value)
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	for {
+		mut l_sqlStatement := i64(jm_toString_0(l_stringBuffer))
+		if (jexc != 0) {
+			break
+		}
+		jm_executeSQLStatement_1__hS(this, l_sqlStatement)
+		if (jexc != 0) {
+			break
+		}
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this))
+			if (jexc != 0) {
+				break
+			}
+		}
+		break
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		mut l_e := i64(jexc)
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_put_4__hSOSU(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_FAILED_SQL_STATEMENT(this)), jm_toString_0(l_stringBuffer)), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this), l_e)
+			if (jexc != 0) {
+				return 0
+			}
+		}
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn AbSqlRow__m_deleteWhere_1__pO(this i64, p_keysAndValues i64) i64 {
+	mut l_keysAndValues := i64(p_keysAndValues)
+	mut l_stringBuffer := i64(StringMaker__new_0())
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_DELETE(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_FROM(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	for {
+		mut l_set := i64(jm_keySet_0(l_keysAndValues))
+		if (jexc != 0) {
+			break
+		}
+		mut l_keyArray := i64(jm_toArray_0(l_set))
+		if (jexc != 0) {
+			break
+		}
+		mut l_size := i64(jr_alen(l_keyArray))
+		{
+			mut l_i := i64(0)
+			mut jfirst_N77340 := true
+			for {
+				if (!jfirst_N77340) {
+					l_i = ji((l_i + 1))
+				}
+				jfirst_N77340 = false
+				if (!jt(jb((l_i < l_size)))) {
+					break
+				}
+				mut l_key := i64(jr_aget(l_keyArray, l_i))
+				if (jexc != 0) {
+					break
+				}
+				mut l_value := i64(jr_newString1(jm_get_1__hS(l_keysAndValues, l_key)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, l_key)
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, jgetf_EQUAL_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+				if (jexc != 0) {
+					break
+				}
+				if jt(jb((l_i < ji((l_size - 1))))) {
+					jm_append_1__hS(l_stringBuffer, jgetf_AND(AbSqlRow__uget_sqlStrings(this)))
+					if (jexc != 0) {
+						break
+					}
+				}
+			}
+		}
+		if (jexc != 0) {
+			break
+		}
+		mut l_sqlStatement := i64(jm_toString_0(l_stringBuffer))
+		if (jexc != 0) {
+			break
+		}
+		jm_executeSQLStatement_1__hS(this, l_sqlStatement)
+		if (jexc != 0) {
+			break
+		}
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this))
+			if (jexc != 0) {
+				break
+			}
+		}
+		break
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		mut l_e := i64(jexc)
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_put_4__hSOSU(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_FAILED_SQL_STATEMENT(this)), jm_toString_0(l_stringBuffer)), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this), l_e)
+			if (jexc != 0) {
+				return 0
+			}
+		}
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn AbSqlRow__m_insert_1__pO(this i64, p_values i64) i64 {
+	mut l_values := i64(p_values)
+	mut l_stringBuffer := i64(StringMaker__new_0())
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_INSERT_INTO(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_VALUES(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	for {
+		{
+			mut l_i := i64(0)
+			mut jfirst_N78403 := true
+			for {
+				if (!jfirst_N78403) {
+					l_i = ji((l_i + 1))
+				}
+				jfirst_N78403 = false
+				if (!jt(jb((l_i < ji((jm_size_0(l_values) - 1)))))) {
+					break
+				}
+				mut l_value := i64(jm_getValue_1__hO(this, jm_get_1__hI(l_values, l_i)))
+				if (jexc != 0) {
+					break
+				}
+				l_value = jm_all_1__hS(Replace__new_2(jgetf_ESCAPE(AbSqlRow__uget_sqlStrings(this)), jgetf_DOUBLE_ESCAPE(AbSqlRow__uget_sqlStrings(this))), l_value)
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, l_value)
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, jgetf_SINGLE_QUOTE_COMMA_SEP(AbSqlRow__uget_sqlStrings(this)))
+				if (jexc != 0) {
+					break
+				}
+			}
+		}
+		if (jexc != 0) {
+			break
+		}
+		mut l_value_d1 := i64(jm_getValue_1__hO(this, jm_get_1__hI(l_values, ji((jm_size_0(l_values) - 1)))))
+		if (jexc != 0) {
+			break
+		}
+		l_value_d1 = jm_all_1__hS(Replace__new_2(jgetf_ESCAPE(AbSqlRow__uget_sqlStrings(this)), jgetf_DOUBLE_ESCAPE(AbSqlRow__uget_sqlStrings(this))), l_value_d1)
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, l_value_d1)
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, AbSqlRow__uget_INSERT_END(this))
+		if (jexc != 0) {
+			break
+		}
+		mut l_sqlStatement := i64(jm_toString_0(l_stringBuffer))
+		if (jexc != 0) {
+			break
+		}
+		jm_executeSQLStatement_1__hS(this, l_sqlStatement)
+		if (jexc != 0) {
+			break
+		}
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_putF_3__hSOU(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlRow__uget_INSERT(this))
+			if (jexc != 0) {
+				break
+			}
+		}
+		break
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		mut l_e := i64(jexc)
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_put_4__hSOUU(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_FAILED_SQL_STATEMENT(this)), jm_toString_0(l_stringBuffer)), this, AbSqlRow__uget_INSERT(this), l_e)
+			if (jexc != 0) {
+				return 0
+			}
+		}
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn AbSqlRow__m_getRow_1__pO(this i64, p_keysAndValues i64) i64 {
+	mut l_keysAndValues := i64(p_keysAndValues)
+	mut l_stringBuffer := i64(StringMaker__new_0())
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_SELECT_ALL_FROM(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	for {
+		mut l_result := i64(0)
+		mut l_set := i64(jm_keySet_0(l_keysAndValues))
+		if (jexc != 0) {
+			break
+		}
+		mut l_keyArray := i64(jm_toArray_0(l_set))
+		if (jexc != 0) {
+			break
+		}
+		mut l_size := i64(jr_alen(l_keyArray))
+		{
+			mut l_index := i64(0)
+			mut jfirst_N79760 := true
+			for {
+				if (!jfirst_N79760) {
+					l_index = ji((l_index + 1))
+				}
+				jfirst_N79760 = false
+				if (!jt(jb((l_index < l_size)))) {
+					break
+				}
+				mut l_key := i64(jr_aget(l_keyArray, l_index))
+				if (jexc != 0) {
+					break
+				}
+				mut l_value := i64(jr_newString1(jm_get_1__hS(l_keysAndValues, l_key)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, l_key)
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, jgetf_EQUAL_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+				if (jexc != 0) {
+					break
+				}
+				if jt(jb((l_index < ji((l_size - 1))))) {
+					jm_append_1__hS(l_stringBuffer, jgetf_AND(AbSqlRow__uget_sqlStrings(this)))
+					if (jexc != 0) {
+						break
+					}
+				}
+			}
+		}
+		if (jexc != 0) {
+			break
+		}
+		mut l_sqlStatement := i64(jm_toString_0(l_stringBuffer))
+		if (jexc != 0) {
+			break
+		}
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jgetf_SQL_STATEMENT_LABEL(AbSqlRow__uget_sqlStrings(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_GET_ROW(this))
+			if (jexc != 0) {
+				break
+			}
+		}
+		mut l_rset := i64(jm_executeSQLStatement_1__hS(this, l_sqlStatement))
+		if (jexc != 0) {
+			break
+		}
+		mut l_resultSetMetaData := i64(jm_getMetaData_0(l_rset))
+		if (jexc != 0) {
+			break
+		}
+		for jt(jm_next_0(l_rset)) {
+			l_result = jm_createHashMap_0(AbSqlRow__uget_stdUtil(this))
+			if (jexc != 0) {
+				break
+			}
+			mut l_columnCount := i64(jm_getColumnCount_0(l_resultSetMetaData))
+			if (jexc != 0) {
+				break
+			}
+			{
+				mut l_index_d1 := i64(1)
+				mut jfirst_N80608 := true
+				for {
+					if (!jfirst_N80608) {
+						l_index_d1 = ji((l_index_d1 + 1))
+					}
+					jfirst_N80608 = false
+					if (!jt(jb((l_index_d1 <= l_columnCount)))) {
+						break
+					}
+					mut l_columnName := i64(jm_getColumnName_1__hI(l_resultSetMetaData, l_index_d1))
+					if (jexc != 0) {
+						break
+					}
+					mut l_field := i64(jm_getString_1__hS(l_rset, l_columnName))
+					if (jexc != 0) {
+						break
+					}
+					jm_put_2__hSS(l_result, l_columnName, l_field)
+					if (jexc != 0) {
+						break
+					}
+				}
+			}
+			if (jexc != 0) {
+				break
+			}
+			if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+				jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_ROW_VALUE_LABEL(this), jm_toString_0(l_result)), this, AbSqlRow__uget_METHOD_GET_ROW(this))
+				if (jexc != 0) {
+					break
+				}
+			}
+			return l_result
+		}
+		if (jexc != 0) {
+			break
+		}
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), AbSqlRow__uget_NO_RESULTS_IN_RESULT_SET(this), this, AbSqlRow__uget_METHOD_GET_ROW(this))
+			if (jexc != 0) {
+				break
+			}
+		}
+		return 0
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		mut l_e := i64(jexc)
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROW(this), l_e)
+			if (jexc != 0) {
+				return 0
+			}
+		}
+		return 0
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn AbSqlRow__m_getRows_1__pO(this i64, p_keysAndValues i64) i64 {
+	mut l_keysAndValues := i64(p_keysAndValues)
+	return jm_getRows_2__hOS(this, l_keysAndValues, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+}
+fn AbSqlRow__m_getRows_2__pOS(this i64, p_keysAndValues i64, p_more i64) i64 {
+	mut l_keysAndValues := i64(p_keysAndValues)
+	mut l_more := i64(p_more)
+	mut l_stringBuffer := i64(StringMaker__new_0())
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_SELECT_ALL_FROM(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	for {
+		mut l_rows := i64(BasicArrayListD__new_0())
+		if (jexc != 0) {
+			break
+		}
+		mut l_set := i64(jm_keySet_0(l_keysAndValues))
+		if (jexc != 0) {
+			break
+		}
+		mut l_keyArray := i64(jm_toArray_0(l_set))
+		if (jexc != 0) {
+			break
+		}
+		mut l_size := i64(jr_alen(l_keyArray))
+		{
+			mut l_index := i64(0)
+			mut jfirst_N81822 := true
+			for {
+				if (!jfirst_N81822) {
+					l_index = ji((l_index + 1))
+				}
+				jfirst_N81822 = false
+				if (!jt(jb((l_index < l_size)))) {
+					break
+				}
+				mut l_key := i64(jr_aget(l_keyArray, l_index))
+				if (jexc != 0) {
+					break
+				}
+				mut l_value := i64(jr_newString1(jm_get_1__hS(l_keysAndValues, l_key)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, l_key)
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, jgetf_EQUAL_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+				if (jexc != 0) {
+					break
+				}
+				if jt(jb((l_index < ji((l_size - 1))))) {
+					jm_append_1__hS(l_stringBuffer, jgetf_AND(AbSqlRow__uget_sqlStrings(this)))
+					if (jexc != 0) {
+						break
+					}
+				}
+			}
+		}
+		if (jexc != 0) {
+			break
+		}
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jgetf_SQL_STATEMENT_LABEL(AbSqlRow__uget_sqlStrings(this)), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_GET_ROWS(this))
+			if (jexc != 0) {
+				break
+			}
+		}
+		jm_append_1__hS(l_stringBuffer, l_more)
+		if (jexc != 0) {
+			break
+		}
+		mut l_sqlStatement := i64(jm_toString_0(l_stringBuffer))
+		if (jexc != 0) {
+			break
+		}
+		mut l_rset := i64(jm_executeSQLStatement_1__hS(this, l_sqlStatement))
+		if (jexc != 0) {
+			break
+		}
+		mut l_resultSetMetaData := i64(jm_getMetaData_0(l_rset))
+		if (jexc != 0) {
+			break
+		}
+		for jt(jm_next_0(l_rset)) {
+			mut l_result := i64(jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)))
+			if (jexc != 0) {
+				break
+			}
+			mut l_columnCount := i64(jm_getColumnCount_0(l_resultSetMetaData))
+			if (jexc != 0) {
+				break
+			}
+			{
+				mut l_index_d1 := i64(1)
+				mut jfirst_N82725 := true
+				for {
+					if (!jfirst_N82725) {
+						l_index_d1 = ji((l_index_d1 + 1))
+					}
+					jfirst_N82725 = false
+					if (!jt(jb((l_index_d1 <= l_columnCount)))) {
+						break
+					}
+					mut l_columnName := i64(jm_getColumnName_1__hI(l_resultSetMetaData, l_index_d1))
+					if (jexc != 0) {
+						break
+					}
+					mut l_field := i64(jm_getString_1__hS(l_rset, l_columnName))
+					if (jexc != 0) {
+						break
+					}
+					jm_put_2__hSS(l_result, l_columnName, l_field)
+					if (jexc != 0) {
+						break
+					}
+				}
+			}
+			if (jexc != 0) {
+				break
+			}
+			mut l_resultAsString := i64(jm_toString_0(l_result))
+			if (jexc != 0) {
+				break
+			}
+			if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+				jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_GET_ROW(this), l_resultAsString), this, AbSqlRow__uget_METHOD_GET_ROWS(this))
+				if (jexc != 0) {
+					break
+				}
+			}
+			jm_add_1__hO(l_rows, l_result)
+			if (jexc != 0) {
+				break
+			}
+		}
+		if (jexc != 0) {
+			break
+		}
+		return l_rows
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		mut l_e := i64(jexc)
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROWS(this), l_e)
+			if (jexc != 0) {
+				return 0
+			}
+		}
+		return 0
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn AbSqlRow__m_getAllRows_0(this i64) i64 {
+	mut l_stringBuffer := i64(StringMaker__new_0())
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_SELECT_ALL_FROM(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+	if (jexc != 0) {
+		return 0
+	}
+	for {
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jgetf_SQL_STATEMENT_LABEL(AbSqlRow__uget_sqlStrings(this)), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_GET_ALL_ROWS(this))
+			if (jexc != 0) {
+				break
+			}
+		}
+		mut l_rows := i64(BasicArrayListD__new_0())
+		if (jexc != 0) {
+			break
+		}
+		mut l_sqlStatement := i64(jm_toString_0(l_stringBuffer))
+		if (jexc != 0) {
+			break
+		}
+		mut l_rset := i64(jm_executeSQLStatement_1__hS(this, l_sqlStatement))
+		if (jexc != 0) {
+			break
+		}
+		mut l_resultSetMetaData := i64(jm_getMetaData_0(l_rset))
+		if (jexc != 0) {
+			break
+		}
+		for jt(jm_next_0(l_rset)) {
+			mut l_result := i64(jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)))
+			if (jexc != 0) {
+				break
+			}
+			mut l_columnCount := i64(jm_getColumnCount_0(l_resultSetMetaData))
+			if (jexc != 0) {
+				break
+			}
+			{
+				mut l_index := i64(1)
+				mut jfirst_N84028 := true
+				for {
+					if (!jfirst_N84028) {
+						l_index = ji((l_index + 1))
+					}
+					jfirst_N84028 = false
+					if (!jt(jb((l_index <= l_columnCount)))) {
+						break
+					}
+					mut l_columnName := i64(jm_getColumnName_1__hI(l_resultSetMetaData, l_index))
+					if (jexc != 0) {
+						break
+					}
+					mut l_field := i64(jm_getString_1__hS(l_rset, l_columnName))
+					if (jexc != 0) {
+						break
+					}
+					jm_put_2__hSS(l_result, l_columnName, l_field)
+					if (jexc != 0) {
+						break
+					}
+				}
+			}
+			if (jexc != 0) {
+				break
+			}
+			if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+				jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_ROW_VALUES_LABEL(this), jm_toString_0(l_result)), this, AbSqlRow__uget_METHOD_GET_ALL_ROWS(this))
+				if (jexc != 0) {
+					break
+				}
+			}
+			jm_add_1__hO(l_rows, l_result)
+			if (jexc != 0) {
+				break
+			}
+		}
+		if (jexc != 0) {
+			break
+		}
+		return l_rows
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		mut l_e := i64(jexc)
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ALL_ROWS(this), l_e)
+			if (jexc != 0) {
+				return 0
+			}
+		}
+		return 0
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn AbSqlRow__m_getRowsWhereBetween_4__pOSSS(this i64, p_whereKeyValuePairs i64, p_betweenColumn i64, p_smallest i64, p_largest i64) i64 {
+	mut l_whereKeyValuePairs := i64(p_whereKeyValuePairs)
+	mut l_betweenColumn := i64(p_betweenColumn)
+	mut l_smallest := i64(p_smallest)
+	mut l_largest := i64(p_largest)
+	mut l_stringBuffer := i64(StringMaker__new_0())
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_SELECT_ALL_FROM(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+	if (jexc != 0) {
+		return 0
+	}
+	for {
+		mut l_rows := i64(BasicArrayListD__new_0())
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlRow__uget_sqlStrings(this)))
+		if (jexc != 0) {
+			break
+		}
+		mut l_set := i64(jm_keySet_0(l_whereKeyValuePairs))
+		if (jexc != 0) {
+			break
+		}
+		mut l_key := i64(0)
+		mut l_value := i64(0)
+		mut l_keyArray := i64(jm_toArray_0(l_set))
+		if (jexc != 0) {
+			break
+		}
+		mut l_size := i64(jr_alen(l_keyArray))
+		{
+			mut l_index := i64(0)
+			mut jfirst_N85087 := true
+			for {
+				if (!jfirst_N85087) {
+					l_index = ji((l_index + 1))
+				}
+				jfirst_N85087 = false
+				if (!jt(jb((l_index < l_size)))) {
+					break
+				}
+				l_key = jr_aget(l_keyArray, l_index)
+				if (jexc != 0) {
+					break
+				}
+				l_value = jm_get_1__hS(l_whereKeyValuePairs, l_key)
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, l_key)
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, jgetf_EQUAL_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+				if (jexc != 0) {
+					break
+				}
+				jm_append_1__hS(l_stringBuffer, jgetf_AND(AbSqlRow__uget_sqlStrings(this)))
+				if (jexc != 0) {
+					break
+				}
+			}
+		}
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, l_betweenColumn)
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, jgetf_MORE_THAN_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, l_smallest)
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, jgetf_AND(AbSqlRow__uget_sqlStrings(this)))
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, l_betweenColumn)
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, jgetf_LESS_THAN_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, l_largest)
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+		if (jexc != 0) {
+			break
+		}
+		mut l_sqlStatement := i64(jm_toString_0(l_stringBuffer))
+		if (jexc != 0) {
+			break
+		}
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jgetf_SQL_STATEMENT_LABEL(AbSqlRow__uget_sqlStrings(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this))
+			if (jexc != 0) {
+				break
+			}
+		}
+		mut l_rset := i64(jm_executeSQLStatement_1__hS(this, l_sqlStatement))
+		if (jexc != 0) {
+			break
+		}
+		mut l_resultSetMetaData := i64(jm_getMetaData_0(l_rset))
+		if (jexc != 0) {
+			break
+		}
+		mut l_result := i64(0)
+		mut l_columnNames := i64(0)
+		mut l_columnCount := i64(0)
+		mut l_columnName := i64(0)
+		mut l_field := i64(0)
+		for jt(jm_next_0(l_rset)) {
+			l_result = jm_createHashMap_0(AbSqlRow__uget_stdUtil(this))
+			if (jexc != 0) {
+				break
+			}
+			l_columnNames = BasicArrayListD__new_0()
+			if (jexc != 0) {
+				break
+			}
+			l_columnCount = jm_getColumnCount_0(l_resultSetMetaData)
+			if (jexc != 0) {
+				break
+			}
+			{
+				mut l_index_d1 := i64(1)
+				mut jfirst_N86329 := true
+				for {
+					if (!jfirst_N86329) {
+						l_index_d1 = ji((l_index_d1 + 1))
+					}
+					jfirst_N86329 = false
+					if (!jt(jb((l_index_d1 <= l_columnCount)))) {
+						break
+					}
+					l_columnName = jm_getColumnName_1__hI(l_resultSetMetaData, l_index_d1)
+					if (jexc != 0) {
+						break
+					}
+					l_field = jm_getString_1__hS(l_rset, l_columnName)
+					if (jexc != 0) {
+						break
+					}
+					jm_put_2__hSS(l_result, l_columnName, l_field)
+					if (jexc != 0) {
+						break
+					}
+				}
+			}
+			if (jexc != 0) {
+				break
+			}
+			if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+				jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_ROW_VALUE_LABEL(this), jm_toString_0(l_result)), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this))
+				if (jexc != 0) {
+					break
+				}
+			}
+			jm_add_1__hO(l_rows, l_result)
+			if (jexc != 0) {
+				break
+			}
+		}
+		if (jexc != 0) {
+			break
+		}
+		return l_rows
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		mut l_e := i64(jexc)
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this), l_e)
+			if (jexc != 0) {
+				return 0
+			}
+		}
+		return 0
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn AbSqlRow__m_getRowsWhereBetween_3__pSSS(this i64, p_betweenColumn i64, p_smallest i64, p_largest i64) i64 {
+	mut l_betweenColumn := i64(p_betweenColumn)
+	mut l_smallest := i64(p_smallest)
+	mut l_largest := i64(p_largest)
+	mut l_stringBuffer := i64(StringMaker__new_0())
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_SELECT_ALL_FROM(AbSqlRow__uget_sqlStrings(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+	if (jexc != 0) {
+		return 0
+	}
+	for {
+		mut l_rows := i64(BasicArrayListD__new_0())
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlRow__uget_sqlStrings(this)))
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, l_betweenColumn)
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, jgetf_MORE_THAN_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, l_smallest)
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, jgetf_AND(AbSqlRow__uget_sqlStrings(this)))
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, l_betweenColumn)
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, jgetf_LESS_THAN_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, l_largest)
+		if (jexc != 0) {
+			break
+		}
+		jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+		if (jexc != 0) {
+			break
+		}
+		mut l_sqlStatement := i64(jm_toString_0(l_stringBuffer))
+		if (jexc != 0) {
+			break
+		}
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jgetf_SQL_STATEMENT_LABEL(AbSqlRow__uget_sqlStrings(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this))
+			if (jexc != 0) {
+				break
+			}
+		}
+		mut l_rset := i64(jm_executeSQLStatement_1__hS(this, l_sqlStatement))
+		if (jexc != 0) {
+			break
+		}
+		mut l_resultSetMetaData := i64(jm_getMetaData_0(l_rset))
+		if (jexc != 0) {
+			break
+		}
+		mut l_columnName := i64(0)
+		mut l_field := i64(0)
+		mut l_result := i64(0)
+		mut l_columnNames := i64(0)
+		mut l_columnCount := i64(0)
+		for jt(jm_next_0(l_rset)) {
+			l_result = jm_createHashMap_0(AbSqlRow__uget_stdUtil(this))
+			if (jexc != 0) {
+				break
+			}
+			l_columnNames = BasicArrayListD__new_0()
+			if (jexc != 0) {
+				break
+			}
+			l_columnCount = jm_getColumnCount_0(l_resultSetMetaData)
+			if (jexc != 0) {
+				break
+			}
+			{
+				mut l_index := i64(1)
+				mut jfirst_N88110 := true
+				for {
+					if (!jfirst_N88110) {
+						l_index = ji((l_index + 1))
+					}
+					jfirst_N88110 = false
+					if (!jt(jb((l_index <= l_columnCount)))) {
+						break
+					}
+					l_columnName = jm_getColumnName_1__hI(l_resultSetMetaData, l_index)
+					if (jexc != 0) {
+						break
+					}
+					l_field = jm_getString_1__hS(l_rset, l_columnName)
+					if (jexc != 0) {
+						break
+					}
+					jm_put_2__hSS(l_result, l_columnName, l_field)
+					if (jexc != 0) {
+						break
+					}
+				}
+			}
+			if (jexc != 0) {
+				break
+			}
+			if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+				jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_ROW_VALUE_LABEL(this), jm_toString_0(l_result)), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this))
+				if (jexc != 0) {
+					break
+				}
+			}
+			jm_add_1__hO(l_rows, l_result)
+			if (jexc != 0) {
+				break
+			}
+		}
+		if (jexc != 0) {
+			break
+		}
+		return l_rows
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		mut l_e := i64(jexc)
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this), l_e)
+			if (jexc != 0) {
+				return 0
+			}
+		}
+		return 0
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+

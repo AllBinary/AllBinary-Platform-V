@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass BasicGroupItemsHelperFactory extends Object implements TagHelperFactoryInterface
+__global BasicGroupItemsHelperFactory__sinit = i64(0)
+__global BasicGroupItemsHelperFactory__sv_CLASSNAME = i64(0)
+fn BasicGroupItemsHelperFactory__sget_CLASSNAME() i64 {
+	BasicGroupItemsHelperFactory__clinit()
+	return BasicGroupItemsHelperFactory__sv_CLASSNAME
+}
+fn BasicGroupItemsHelperFactory__sset_CLASSNAME(v i64) i64 {
+	BasicGroupItemsHelperFactory__clinit()
+	BasicGroupItemsHelperFactory__sv_CLASSNAME = v
+	return v
+}
+__global BasicGroupItemsHelperFactory__sv_FACTORYNAME = i64(0)
+fn BasicGroupItemsHelperFactory__sget_FACTORYNAME() i64 {
+	BasicGroupItemsHelperFactory__clinit()
+	return BasicGroupItemsHelperFactory__sv_FACTORYNAME
+}
+fn BasicGroupItemsHelperFactory__sset_FACTORYNAME(v i64) i64 {
+	BasicGroupItemsHelperFactory__clinit()
+	BasicGroupItemsHelperFactory__sv_FACTORYNAME = v
+	return v
+}
+fn BasicGroupItemsHelperFactory__clinit() i64 {
+	if (BasicGroupItemsHelperFactory__sinit != 0) {
+		return 0
+	}
+	BasicGroupItemsHelperFactory__sinit = 1
+	Object__clinit()
+	BasicGroupItemsHelperFactory__sv_CLASSNAME = jr_str('admin.taghelpers.BasicGroupItemsHelper')
+	BasicGroupItemsHelperFactory__sv_FACTORYNAME = jr_str('BasicGroupItemsHelperFactory')
+	return 0
+}
+fn BasicGroupItemsHelperFactory__initFields(this i64) i64 {
+	return 0
+}
+fn BasicGroupItemsHelperFactory__init_0(this i64) i64 {
+	Object__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	BasicGroupItemsHelperFactory__initFields(this)
+	return 0
+}
+fn BasicGroupItemsHelperFactory__new_0() i64 {
+	BasicGroupItemsHelperFactory__clinit()
+	this := i64(jnew(jcid_BasicGroupItemsHelperFactory, jsize_BasicGroupItemsHelperFactory))
+	BasicGroupItemsHelperFactory__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+}
+fn BasicGroupItemsHelperFactory__m_getInstance_2__pOO(this i64, p_hashMap i64, p_pageContext i64) i64 {
+	mut l_hashMap := i64(p_hashMap)
+	mut l_pageContext := i64(p_pageContext)
+	return HelperFactory__s_getInstance_4__hSSOO(BasicGroupItemsHelperFactory__uget_FACTORYNAME(this), BasicGroupItemsHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+}
+

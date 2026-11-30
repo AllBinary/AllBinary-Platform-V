@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass BasketRequestHelperFactory extends Object implements TagHelperFactoryInterface
+__global BasketRequestHelperFactory__sinit = i64(0)
+__global BasketRequestHelperFactory__sv_CLASSNAME = i64(0)
+fn BasketRequestHelperFactory__sget_CLASSNAME() i64 {
+	BasketRequestHelperFactory__clinit()
+	return BasketRequestHelperFactory__sv_CLASSNAME
+}
+fn BasketRequestHelperFactory__sset_CLASSNAME(v i64) i64 {
+	BasketRequestHelperFactory__clinit()
+	BasketRequestHelperFactory__sv_CLASSNAME = v
+	return v
+}
+__global BasketRequestHelperFactory__sv_FACTORYNAME = i64(0)
+fn BasketRequestHelperFactory__sget_FACTORYNAME() i64 {
+	BasketRequestHelperFactory__clinit()
+	return BasketRequestHelperFactory__sv_FACTORYNAME
+}
+fn BasketRequestHelperFactory__sset_FACTORYNAME(v i64) i64 {
+	BasketRequestHelperFactory__clinit()
+	BasketRequestHelperFactory__sv_FACTORYNAME = v
+	return v
+}
+fn BasketRequestHelperFactory__clinit() i64 {
+	if (BasketRequestHelperFactory__sinit != 0) {
+		return 0
+	}
+	BasketRequestHelperFactory__sinit = 1
+	Object__clinit()
+	BasketRequestHelperFactory__sv_CLASSNAME = jr_str('admin.taghelpers.BasketRequestHelper')
+	BasketRequestHelperFactory__sv_FACTORYNAME = jr_str('BasketRequestHelperFactory')
+	return 0
+}
+fn BasketRequestHelperFactory__initFields(this i64) i64 {
+	return 0
+}
+fn BasketRequestHelperFactory__init_0(this i64) i64 {
+	Object__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	BasketRequestHelperFactory__initFields(this)
+	return 0
+}
+fn BasketRequestHelperFactory__new_0() i64 {
+	BasketRequestHelperFactory__clinit()
+	this := i64(jnew(jcid_BasketRequestHelperFactory, jsize_BasketRequestHelperFactory))
+	BasketRequestHelperFactory__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+}
+fn BasketRequestHelperFactory__m_getInstance_2__pOO(this i64, p_hashMap i64, p_pageContext i64) i64 {
+	mut l_hashMap := i64(p_hashMap)
+	mut l_pageContext := i64(p_pageContext)
+	return HelperFactory__s_getInstance_4__hSSOO(BasketRequestHelperFactory__uget_FACTORYNAME(this), BasketRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+}
+

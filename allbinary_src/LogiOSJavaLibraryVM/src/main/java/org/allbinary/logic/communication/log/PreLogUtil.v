@@ -1,0 +1,104 @@
+// jpackage org.allbinary.logic.communication.log
+// jclass PreLogUtil extends Object
+__global PreLogUtil__sinit = i64(0)
+__global PreLogUtil__sv_LOG_SUCCESS = i64(0)
+fn PreLogUtil__sget_LOG_SUCCESS() i64 {
+	PreLogUtil__clinit()
+	return PreLogUtil__sv_LOG_SUCCESS
+}
+fn PreLogUtil__sset_LOG_SUCCESS(v i64) i64 {
+	PreLogUtil__clinit()
+	PreLogUtil__sv_LOG_SUCCESS = v
+	return v
+}
+fn PreLogUtil__clinit() i64 {
+	if (PreLogUtil__sinit != 0) {
+		return 0
+	}
+	PreLogUtil__sinit = 1
+	Object__clinit()
+	PreLogUtil__sv_LOG_SUCCESS = jr_str('org.allbinary: ')
+	return 0
+}
+fn PreLogUtil__initFields(this i64) i64 {
+	return 0
+}
+fn PreLogUtil__init_0(this i64) i64 {
+	Object__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	PreLogUtil__initFields(this)
+	return 0
+}
+fn PreLogUtil__new_0() i64 {
+	PreLogUtil__clinit()
+	this := i64(jnew(jcid_PreLogUtil, jsize_PreLogUtil))
+	PreLogUtil__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+}
+fn PreLogUtil__s_put_3__pSOS(p_specialMessage i64, p_anyType i64, p_functionName i64) i64 {
+	PreLogUtil__clinit()
+	mut l_specialMessage := i64(p_specialMessage)
+	mut l_anyType := i64(p_anyType)
+	mut l_functionName := i64(p_functionName)
+	PreLogUtil__s_putOE_4__hSOSU(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn PreLogUtil__s_putOE_4__pSOSO(p_specialMessage i64, p_anyType i64, p_functionName i64, p_exception i64) i64 {
+	PreLogUtil__clinit()
+	mut l_specialMessage := i64(p_specialMessage)
+	mut l_anyType := i64(p_anyType)
+	mut l_functionName := i64(p_functionName)
+	mut l_exception := i64(p_exception)
+	mut l_className := i64(jgetf_EMPTY(CommonStrings__s_getInstance_0()))
+	if (jexc != 0) {
+		return 0
+	}
+	if jt(jb((jr_classNameOf(l_anyType) != 0))) {
+		l_className = jr_newString1(jr_classNameOf(l_anyType))
+		if (jexc != 0) {
+			return 0
+		}
+	}
+	mut l_message := i64(jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception))
+	if (jexc != 0) {
+		return 0
+	}
+	jr_print(PreLogUtil__uget_LOG_SUCCESS(0))
+	if (jexc != 0) {
+		return 0
+	}
+	jr_println(l_message)
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn PreLogUtil__s_putSE_4__pSSSO(p_specialMessage i64, p_className i64, p_functionName i64, p_exception i64) i64 {
+	PreLogUtil__clinit()
+	mut l_specialMessage := i64(p_specialMessage)
+	mut l_className := i64(p_className)
+	mut l_functionName := i64(p_functionName)
+	mut l_exception := i64(p_exception)
+	mut l_message := i64(jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception))
+	if (jexc != 0) {
+		return 0
+	}
+	jr_print(PreLogUtil__uget_LOG_SUCCESS(0))
+	if (jexc != 0) {
+		return 0
+	}
+	jr_println(l_message)
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+

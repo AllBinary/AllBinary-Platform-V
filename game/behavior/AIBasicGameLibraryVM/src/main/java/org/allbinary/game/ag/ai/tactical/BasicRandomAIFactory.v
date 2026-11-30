@@ -1,0 +1,51 @@
+// jpackage org.allbinary.game.ag.ai.tactical
+// jclass BasicRandomAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
+__global BasicRandomAIFactory__sinit = i64(0)
+fn BasicRandomAIFactory__clinit() i64 {
+	if (BasicRandomAIFactory__sinit != 0) {
+		return 0
+	}
+	BasicRandomAIFactory__sinit = 1
+	Object__clinit()
+	return 0
+}
+fn BasicRandomAIFactory__initFields(this i64) i64 {
+	return 0
+}
+fn BasicRandomAIFactory__init_0(this i64) i64 {
+	Object__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return BasicRandomAIFactory__initFields(this)
+}
+fn BasicRandomAIFactory__new_0() i64 {
+	BasicRandomAIFactory__clinit()
+	this := i64(jnew(jcid_BasicRandomAIFactory, jsize_BasicRandomAIFactory))
+	BasicRandomAIFactory__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+}
+fn BasicRandomAIFactory__m_getInstance_3__pOOO(this i64, p_hashtable i64, p_ownerLayerInterface i64, p_gameInput i64) i64 {
+	mut l_hashtable := i64(p_hashtable)
+	mut l_ownerLayerInterface := i64(p_ownerLayerInterface)
+	mut l_gameInput := i64(p_gameInput)
+	mut l_visitor := i64(jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR()))
+	if (jexc != 0) {
+		return 0
+	}
+	if jt(jb((l_visitor == 0))) {
+		jthrow(Exception__new_1(jr_str('No Visitor Provided')))
+		if (jexc != 0) {
+			return 0
+		}
+	}
+	mut l_inputProbability := i64(jm_get_1__hO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY()))
+	if (jexc != 0) {
+		return 0
+	}
+	return BasicRandomAI__new_4(l_ownerLayerInterface, l_gameInput, l_inputProbability, l_visitor)
+}
+

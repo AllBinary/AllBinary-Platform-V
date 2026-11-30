@@ -1,0 +1,67 @@
+// jpackage org.allbinary.logic.communication.log
+// jclass PreLogUtil extends Object
+__global PreLogUtil__sinit = i64(0)
+fn PreLogUtil__clinit() i64 {
+	if (PreLogUtil__sinit != 0) {
+		return 0
+	}
+	PreLogUtil__sinit = 1
+	Object__clinit()
+	return 0
+}
+fn PreLogUtil__initFields(this i64) i64 {
+	return 0
+}
+fn PreLogUtil__init_0(this i64) i64 {
+	Object__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	PreLogUtil__initFields(this)
+	return 0
+}
+fn PreLogUtil__new_0() i64 {
+	PreLogUtil__clinit()
+	this := i64(jnew(jcid_PreLogUtil, jsize_PreLogUtil))
+	PreLogUtil__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+}
+fn PreLogUtil__s_put_3__pSOS(p_specialMessage i64, p_anyType i64, p_functionName i64) i64 {
+	PreLogUtil__clinit()
+	mut l_specialMessage := i64(p_specialMessage)
+	mut l_anyType := i64(p_anyType)
+	mut l_functionName := i64(p_functionName)
+	PreLogUtil__s_putOE_4__hSOSU(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn PreLogUtil__s_putOE_4__pSOSO(p_specialMessage i64, p_anyType i64, p_functionName i64, p_exception i64) i64 {
+	PreLogUtil__clinit()
+	mut l_specialMessage := i64(p_specialMessage)
+	mut l_anyType := i64(p_anyType)
+	mut l_functionName := i64(p_functionName)
+	mut l_exception := i64(p_exception)
+	jthrow(RuntimeException__new_0())
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn PreLogUtil__s_putSE_4__pSSSO(p_specialMessage i64, p_className i64, p_functionName i64, p_exception i64) i64 {
+	PreLogUtil__clinit()
+	mut l_specialMessage := i64(p_specialMessage)
+	mut l_className := i64(p_className)
+	mut l_functionName := i64(p_functionName)
+	mut l_exception := i64(p_exception)
+	jthrow(RuntimeException__new_0())
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+

@@ -1,0 +1,31 @@
+// jpackage org.allbinary.graphics.form.item
+// jclass TextFieldItemHelper extends Object
+__global TextFieldItemHelper__sinit = i64(0)
+fn TextFieldItemHelper__clinit() i64 {
+	if (TextFieldItemHelper__sinit != 0) {
+		return 0
+	}
+	TextFieldItemHelper__sinit = 1
+	Object__clinit()
+	return 0
+}
+fn TextFieldItemHelper__initFields(this i64) i64 {
+	return 0
+}
+fn TextFieldItemHelper__init_0(this i64) i64 {
+	Object__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return TextFieldItemHelper__initFields(this)
+}
+fn TextFieldItemHelper__new_0() i64 {
+	TextFieldItemHelper__clinit()
+	this := i64(jnew(jcid_TextFieldItemHelper, jsize_TextFieldItemHelper))
+	TextFieldItemHelper__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+}
+

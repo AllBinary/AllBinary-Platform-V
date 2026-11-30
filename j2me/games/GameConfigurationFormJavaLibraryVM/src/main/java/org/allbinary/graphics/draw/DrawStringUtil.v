@@ -1,0 +1,162 @@
+// jpackage org.allbinary.graphics.draw
+// jclass DrawStringUtil extends Object
+// jfield DrawStringUtil EMPTY_STRING anchor
+__global DrawStringUtil__sinit = i64(0)
+__global DrawStringUtil__sv_instance = i64(0)
+fn DrawStringUtil__sget_instance() i64 {
+	DrawStringUtil__clinit()
+	return DrawStringUtil__sv_instance
+}
+fn DrawStringUtil__sset_instance(v i64) i64 {
+	DrawStringUtil__clinit()
+	DrawStringUtil__sv_instance = v
+	return v
+}
+fn DrawStringUtil__clinit() i64 {
+	if (DrawStringUtil__sinit != 0) {
+		return 0
+	}
+	DrawStringUtil__sinit = 1
+	Object__clinit()
+	DrawStringUtil__sv_instance = DrawStringUtil__new_0()
+	return 0
+}
+fn DrawStringUtil__initFields(this i64) i64 {
+	DrawStringUtil__uset_EMPTY_STRING(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+	if (jexc != 0) {
+		return 0
+	}
+	DrawStringUtil__uset_anchor(this, Anchor__sget_TOP_LEFT())
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn DrawStringUtil__init_0(this i64) i64 {
+	Object__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return DrawStringUtil__initFields(this)
+}
+fn DrawStringUtil__new_0() i64 {
+	DrawStringUtil__clinit()
+	this := i64(jnew(jcid_DrawStringUtil, jsize_DrawStringUtil))
+	DrawStringUtil__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+}
+fn DrawStringUtil__s_getInstance_0() i64 {
+	DrawStringUtil__clinit()
+	return DrawStringUtil__sget_instance()
+}
+fn DrawStringUtil__m_drawCenterString_6__pOSIIII(this i64, p_graphics i64, p_string i64, p_offset i64, p_length i64, p_x i64, p_y i64) i64 {
+	mut l_graphics := i64(p_graphics)
+	mut l_string := i64(p_string)
+	mut l_offset := i64(p_offset)
+	mut l_length := i64(p_length)
+	mut l_x := i64(p_x)
+	mut l_y := i64(p_y)
+	mut l_width := i64((jishr(jm_substringWidth_3__hSII(jm_getFont_0(l_graphics), l_string, l_offset, l_length), 1)))
+	if (jexc != 0) {
+		return 0
+	}
+	for {
+		jm_drawSubstring_6__hSIIIII(l_graphics, l_string, l_offset, l_length, ji((l_x - l_width)), l_y, DrawStringUtil__uget_anchor(this))
+		if (jexc != 0) {
+			break
+		}
+		break
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		mut l_e := i64(jexc)
+		jexc = 0
+		PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str('Exception: stringLength: ')), jm_length_0(l_string)), jr_str(' offset: ')), l_offset), jr_str(' currentLength: ')), l_length)), this, jr_str('drawCenterString'))
+		if (jexc != 0) {
+			return 0
+		}
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+fn DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this i64, p_graphics i64, p_stringArray i64, p_maxWidth i64, p_charHeight i64, p_x i64, p_y i64) i64 {
+	mut l_graphics := i64(p_graphics)
+	mut l_stringArray := i64(p_stringArray)
+	mut l_maxWidth := i64(p_maxWidth)
+	mut l_charHeight := i64(p_charHeight)
+	mut l_x := i64(p_x)
+	mut l_y := i64(p_y)
+	mut l_extraLines := i64(0)
+	{
+		mut l_index := i64(0)
+		mut jfirst_N69122 := true
+		for {
+			if (!jfirst_N69122) {
+				l_index = ji((l_index + 1))
+			}
+			jfirst_N69122 = false
+			if (!jt(jb((l_index < jr_alen(l_stringArray))))) {
+				break
+			}
+			mut l_string := i64(jr_aget(l_stringArray, l_index))
+			if (jexc != 0) {
+				break
+			}
+			if jt(jb((l_string != DrawStringUtil__uget_EMPTY_STRING(this)))) {
+				mut l_width := i64(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), l_string))
+				if (jexc != 0) {
+					break
+				}
+				mut l_minTotalLines := i64(1)
+				if jt(jb((l_width > l_maxWidth))) {
+					l_minTotalLines = ji(((jidiv(l_width, l_maxWidth)) + 1))
+				}
+				mut l_linePortion := i64(jidiv(jm_length_0(l_string), l_minTotalLines))
+				if (jexc != 0) {
+					break
+				}
+				mut l_offset := i64(0)
+				mut l_currentLength := i64(l_linePortion)
+				mut l_size := i64(jm_length_0(l_string))
+				if (jexc != 0) {
+					break
+				}
+				for jt(jb((l_offset < l_size))) {
+					if jt(jb((ji((l_offset + l_currentLength)) > l_size))) {
+						l_currentLength = ji((l_size - l_offset))
+					}
+					if jt(jb((ji((l_offset + l_currentLength)) != l_size))) {
+						for jt(jb((jt(jb((l_currentLength > 0))) && jt(jb((jm_charAt_1__hI(jr_aget(l_stringArray, l_index), ji((l_offset + l_currentLength))) != 32)))))) {
+							l_currentLength = ji((l_currentLength - 1))
+						}
+						if (jexc != 0) {
+							break
+						}
+						if jt(jb((l_currentLength <= 4))) {
+							l_currentLength = l_linePortion
+						}
+					}
+					jm_drawCenterString_6__hOSIIII(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(((ji((l_index + jr_postinc(&l_extraLines)))) * l_charHeight))))))
+					if (jexc != 0) {
+						break
+					}
+					l_offset = ji((l_offset + l_currentLength))
+					l_currentLength = l_linePortion
+				}
+				if (jexc != 0) {
+					break
+				}
+				l_extraLines = ji((l_extraLines - 1))
+			}
+		}
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+}
+
