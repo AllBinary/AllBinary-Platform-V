@@ -6,7 +6,10 @@
 # module main: class ids, the runtime, every file, method dispatchers, field accessors, and a main that runs the static
 # initializer of every class; classes of dependencies Maven does not add are reported). v -check type checks it (an
 # undefined name, a type or argument count error fails the project), then v builds it with its bundled tcc and the program
-# runs (an uncaught exception in a static initializer fails the project).
+# runs. An exception a static initializer leaves is reported ("V static initializer X__clinit left exception: ...") and
+# reset, not fatal (Tier 3, the GNU Awk/C3/Nelua/Daslang/Gravity precedent: microemu Alert, List, DateField, Launcher and
+# PushRegistry throw without a device); a compile error, crash, nonzero exit or a missing last line ("V static
+# initializers run:") still fails the project.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # V_EXE in the environment overrides the compiler (v.exe can move); VCACHE the V build cache folder.
@@ -135,7 +138,12 @@ if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
     if [ "$run_status" = "0" ] && [ -f "$exe" ]; then
         run="$(timeout 120 "./$exe" 2>&1)"
         run_status=$?
+        echo "$run" | grep -E '^V static initializer .* left exception' | head -50
         echo "$run" | tail -5
+        if [ "$run_status" = "0" ] && ! echo "$run" | grep -q -E '^V static initializers run: [0-9]+'; then
+            echo "V run failed: no 'V static initializers run:' line"
+            run_status=1
+        fi
         [ "$run_status" != "0" ] && echo "V run failed: exit $run_status"
     else
         echo "$build" | grep -v -E '^\s*$' | tail -20
