@@ -131,9 +131,10 @@ errors=$((errors + stubbed))
 run_status=0
 if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
     # The program built with the bundled tcc (a distinctive executable name in the temporary tree) and run: it sets up the
-    # runtime and runs the static initializer of every class
+    # runtime and runs the static initializer of every class. V_CC in the environment (off by default) names another C
+    # compiler for this build (msvc when the v.exe was rebuilt without its bundled tcc, ownconv b5 2026-12-05)
     exe="allbinary_v_${artifact}_clinits.exe"
-    build="$("$compiler" "${compiler_flags[@]}" -cc tcc -o "$exe" jprogram.v 2>&1)"
+    build="$("$compiler" "${compiler_flags[@]}" -cc "${V_CC:-tcc}" -o "$exe" jprogram.v 2>&1)"
     run_status=$?
     if [ "$run_status" = "0" ] && [ -f "$exe" ]; then
         run="$(timeout 120 "./$exe" 2>&1)"
