@@ -1,51 +1,65 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//   
+// Generated Code Do Not Modify
 // jpackage org.allbinary.game.gd.resource
+
 // jclass GDResources extends Object
 // jfield GDResources resourceStringArray currentLayoutRequiredTotal
 __global GDResources__sinit = i64(0)
 __global GDResources__sv_instance = i64(0)
 fn GDResources__sget_instance() i64 {
-	GDResources__clinit()
-	return GDResources__sv_instance
+    GDResources__clinit()
+    return GDResources__sv_instance
 }
 fn GDResources__sset_instance(v i64) i64 {
-	GDResources__clinit()
-	GDResources__sv_instance = v
-	return v
+    GDResources__clinit()
+    GDResources__sv_instance = v
+    return v
 }
 fn GDResources__clinit() i64 {
-	if (GDResources__sinit != 0) {
-		return 0
-	}
-	GDResources__sinit = 1
-	Object__clinit()
-	GDResources__sv_instance = GDResources__new_0()
-	return 0
+    if (GDResources__sinit != 0) {
+        return 0
+    }
+    GDResources__sinit = 1
+    Object__clinit()
+    GDResources__sv_instance = GDResources__new_0()
+    return 0
 }
 fn GDResources__initFields(this i64) i64 {
-	GDResources__uset_resourceStringArray(this, jr_newArray(0))
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
+    GDResources__uset_resourceStringArray(this, jr_newArray(0))
+    if (jexc != 0) {
+        return 0
+    }
+    return 0
 }
 fn GDResources__init_0(this i64) i64 {
-	Object__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return GDResources__initFields(this)
+    Object__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return GDResources__initFields(this)
 }
 fn GDResources__new_0() i64 {
-	GDResources__clinit()
-	this := i64(jnew(jcid_GDResources, jsize_GDResources))
-	GDResources__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
+    GDResources__clinit()
+    this := i64(jnew(jcid_GDResources, jsize_GDResources))
+    GDResources__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
 }
 fn GDResources__s_getInstance_0() i64 {
-	GDResources__clinit()
-	return GDResources__sget_instance()
+    GDResources__clinit()
+        return GDResources__sget_instance()
 }
 

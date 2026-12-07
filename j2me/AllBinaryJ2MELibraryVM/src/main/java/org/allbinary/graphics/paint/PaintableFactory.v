@@ -1,34 +1,48 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.paint
+
 // jclass PaintableFactory extends Object
 __global PaintableFactory__sinit = i64(0)
 fn PaintableFactory__clinit() i64 {
-	if (PaintableFactory__sinit != 0) {
-		return 0
-	}
-	PaintableFactory__sinit = 1
-	Object__clinit()
-	return 0
+    if (PaintableFactory__sinit != 0) {
+        return 0
+    }
+    PaintableFactory__sinit = 1
+    Object__clinit()
+    return 0
 }
 fn PaintableFactory__initFields(this i64) i64 {
-	return 0
+    return 0
 }
 fn PaintableFactory__init_0(this i64) i64 {
-	Object__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return PaintableFactory__initFields(this)
+    Object__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return PaintableFactory__initFields(this)
 }
 fn PaintableFactory__new_0() i64 {
-	PaintableFactory__clinit()
-	this := i64(jnew(jcid_PaintableFactory, jsize_PaintableFactory))
-	PaintableFactory__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
+    PaintableFactory__clinit()
+    this := i64(jnew(jcid_PaintableFactory, jsize_PaintableFactory))
+    PaintableFactory__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
 }
 fn PaintableFactory__m_getInstance_0(this i64) i64 {
-	return NullPaintable__s_getInstance_0()
+        return NullPaintable__s_getInstance_0()
 }
 
