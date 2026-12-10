@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
-# Checks, builds and runs the V files the V converter generated. The V files are the Goose converter's output translated
+# Own converter and runtime (2026-12): the V files now come from the V converter's own XSL (converter/v),
+# not from the Goose output translated as said below, and the runtime class files in workv J2SEForVLibraryVM are
+# V source (the Goose route that first made them is retired: planned_language_build/v/retired_goose_route).
+# Checks, builds and runs the V files the V converter generated. The V files were once the Goose converter's output translated
 # to V, so a project is one program like Goose: the hand written runtime, the V sources of the dependencies
 # (META-INF/v/src of their jars) and this project are copied to one tree and VProgramGenerator writes jprogram.v (one
 # module main: class ids, the runtime, every file, method dispatchers, field accessors, and a main that runs the static
@@ -8,8 +11,8 @@
 # undefined name, a type or argument count error fails the project), then v builds it with its bundled tcc and the program
 # runs. An exception a static initializer leaves is reported ("V static initializer X__clinit left exception: ...") and
 # reset, not fatal (Tier 3, the GNU Awk/C3/Nelua/Daslang/Gravity precedent: microemu Alert, List, DateField, Launcher and
-# PushRegistry throw without a device); a compile error, crash, nonzero exit or a missing last line ("V static
-# initializers run:") still fails the project.
+# PushRegistry throw without a device); a compile error, V panic, crash, nonzero exit, timeout or a last line that is not
+# "V static initializers run: N (K left an exception)" with the generator's N still fails the project.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # V_EXE in the environment overrides the compiler (v.exe can move); VCACHE the V build cache folder.
@@ -137,13 +140,27 @@ if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
     build="$("$compiler" "${compiler_flags[@]}" -cc "${V_CC:-tcc}" -o "$exe" jprogram.v 2>&1)"
     run_status=$?
     if [ "$run_status" = "0" ] && [ -f "$exe" ]; then
-        run="$(timeout 120 "./$exe" 2>&1)"
+        # pipefail: the status is the program's (or timeout's 124) when it fails
+        run="$(timeout 120 "./$exe" 2>&1 | tr -d '\r')"
         run_status=$?
+        # V integration s1 (2026-12-10, C3/Teal check standard): only a Java throwable a static initializer leaves is
+        # reported and the run goes on; a V panic, crash, nonzero exit or timeout fails, and so does a run whose LAST line
+        # is not exactly "V static initializers run: N (K left an exception)" with the N the generator counted (an
+        # initializer that ends the program early, or prints a count line itself, can not pass).
+        expected="$(echo "$generated" | grep -E '^V static initializers to run: [0-9]+$' | tail -1)"
+        expected="${expected##* }"
         echo "$run" | grep -E '^V static initializer .* left exception' | head -50
-        echo "$run" | tail -5
-        if [ "$run_status" = "0" ] && ! echo "$run" | grep -q -E '^V static initializers run: [0-9]+'; then
-            echo "V run failed: no 'V static initializers run:' line"
-            run_status=1
+        echo "$run" | grep -E '^(V panic|panic)' | head -5
+        echo "$run" | grep -v -E '^V static initializer .* left exception' | tail -5
+        last="$(echo "$run" | grep -v -E '^\s*$' | tail -1)"
+        if [ "$run_status" = "0" ]; then
+            if [ -z "$expected" ]; then
+                echo "V run failed: the generator printed no 'V static initializers to run:' line"
+                run_status=1
+            elif ! echo "$last" | grep -q -E "^V static initializers run: $expected \\([0-9]+ left an exception\\)\$"; then
+                echo "V run failed: the last line is not 'V static initializers run: $expected (K left an exception)'"
+                run_status=1
+            fi
         fi
         [ "$run_status" != "0" ] && echo "V run failed: exit $run_status"
     else
