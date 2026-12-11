@@ -67,7 +67,7 @@ fn AllBinaryLayer__init_3(this i64, p_name i64, p_rectangle i64, p_viewPosition 
     }
         AllBinaryLayer__initFields(this)
         mut l_localName := i64(0)
-        l_localName = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))))
+        l_localName = jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))))
         if (jexc != 0) {
     return 0
     }

@@ -69,7 +69,7 @@ fn BasicArrayList__m_addAt_2__pIO(this i64, p_index i64, p_element i64) i64 {
             if (jexc != 0) {
     return 0
     }
-            jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE())
+            jm_append_1(l_stringBuffer, jr_strOf(BasicArrayList__sget_SIZE()))
             if (jexc != 0) {
     return 0
     }
@@ -124,7 +124,7 @@ fn BasicArrayList__m_removeAt_1__pI(this i64, p_index i64) i64 {
             if (jexc != 0) {
     return 0
     }
-            jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE())
+            jm_append_1(l_stringBuffer, jr_strOf(BasicArrayList__sget_SIZE()))
             if (jexc != 0) {
     return 0
     }
@@ -159,12 +159,12 @@ fn BasicArrayList__m_remove_1__pO(this i64, p_anyType i64) i64 {
         if jt(jb(l_anyType == 0)) {
             {
                 mut l_index := i64(0)
-                mut jfirst_N69308 := true
+                mut jfirst_N68532 := true
                 for {
-                    if (!jfirst_N69308) {
+                    if (!jfirst_N68532) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N69308 = false
+                    jfirst_N68532 = false
                     if (!jt(jb(l_index < BasicArrayList__uget_currentIndex(this)))) {
                         break
                     }
@@ -190,12 +190,12 @@ fn BasicArrayList__m_remove_1__pO(this i64, p_anyType i64) i64 {
         } else {
             {
                 mut l_index := i64(0)
-                mut jfirst_N68906 := true
+                mut jfirst_N68130 := true
                 for {
-                    if (!jfirst_N68906) {
+                    if (!jfirst_N68130) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N68906 = false
+                    jfirst_N68130 = false
                     if (!jt(jb(l_index < BasicArrayList__uget_currentIndex(this)))) {
                         break
                     }
@@ -230,12 +230,12 @@ fn BasicArrayList__m_removeAll2_1__pO(this i64, p_list i64) i64 {
     }
         {
             mut l_index := i64(0)
-            mut jfirst_N69795 := true
+            mut jfirst_N69019 := true
             for {
-                if (!jfirst_N69795) {
+                if (!jfirst_N69019) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N69795 = false
+                jfirst_N69019 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -259,12 +259,12 @@ fn BasicArrayList__m_addAll2_1__pO(this i64, p_list i64) i64 {
         mut l_listSize := i64(jgetf_currentIndex(l_list))
         {
             mut l_index := i64(0)
-            mut jfirst_N70110 := true
+            mut jfirst_N69334 := true
             for {
-                if (!jfirst_N70110) {
+                if (!jfirst_N69334) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N70110 = false
+                jfirst_N69334 = false
                 if (!jt(jb(l_index < l_listSize))) {
                     break
                 }
@@ -285,7 +285,7 @@ fn BasicArrayList__m_addAllList_1__pO(this i64, p_list i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        return jm_addAll_1__hA(this, l_newObjectArray)
+        return jm_addAll_1__hA__xAnyA(this, l_newObjectArray)
 }
 fn BasicArrayList__m_addAll_1__pA(this i64, p_newObjectArray i64) i64 {
     mut l_newObjectArray := i64(p_newObjectArray)
@@ -331,12 +331,12 @@ fn BasicArrayList__m_indexOf_1__pO(this i64, p_anyType i64) i64 {
         if jt(jb(l_anyType == 0)) {
             {
                 mut l_i := i64(0)
-                mut jfirst_N71421 := true
+                mut jfirst_N70645 := true
                 for {
-                    if (!jfirst_N71421) {
+                    if (!jfirst_N70645) {
                         l_i = ji(l_i + 1)
                     }
-                    jfirst_N71421 = false
+                    jfirst_N70645 = false
                     if (!jt(jb(l_i < BasicArrayList__uget_currentIndex(this)))) {
                         break
                     }
@@ -351,12 +351,12 @@ fn BasicArrayList__m_indexOf_1__pO(this i64, p_anyType i64) i64 {
         } else {
             {
                 mut l_i := i64(0)
-                mut jfirst_N71272 := true
+                mut jfirst_N70496 := true
                 for {
-                    if (!jfirst_N71272) {
+                    if (!jfirst_N70496) {
                         l_i = ji(l_i + 1)
                     }
-                    jfirst_N71272 = false
+                    jfirst_N70496 = false
                     if (!jt(jb(l_i < BasicArrayList__uget_currentIndex(this)))) {
                         break
                     }
@@ -376,12 +376,12 @@ fn BasicArrayList__m_lastIndexOf_1__pO(this i64, p_anyType i64) i64 {
         if jt(jb(l_anyType == 0)) {
             {
                 mut l_i := i64(ji(BasicArrayList__uget_currentIndex(this) - 1))
-                mut jfirst_N71814 := true
+                mut jfirst_N71038 := true
                 for {
-                    if (!jfirst_N71814) {
+                    if (!jfirst_N71038) {
                         l_i = ji(l_i - 1)
                     }
-                    jfirst_N71814 = false
+                    jfirst_N71038 = false
                     if (!jt(jb(l_i >= 0))) {
                         break
                     }
@@ -396,12 +396,12 @@ fn BasicArrayList__m_lastIndexOf_1__pO(this i64, p_anyType i64) i64 {
         } else {
             {
                 mut l_i := i64(ji(BasicArrayList__uget_currentIndex(this) - 1))
-                mut jfirst_N71656 := true
+                mut jfirst_N70880 := true
                 for {
-                    if (!jfirst_N71656) {
+                    if (!jfirst_N70880) {
                         l_i = ji(l_i - 1)
                     }
-                    jfirst_N71656 = false
+                    jfirst_N70880 = false
                     if (!jt(jb(l_i >= 0))) {
                         break
                     }
@@ -431,7 +431,7 @@ fn BasicArrayList__m_get_1__pI(this i64, p_index i64) i64 {
             if (jexc != 0) {
     return 0
     }
-            jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE())
+            jm_append_1(l_stringBuffer, jr_strOf(BasicArrayList__sget_SIZE()))
             if (jexc != 0) {
     return 0
     }
@@ -462,7 +462,7 @@ fn BasicArrayList__m_set_2__pIO(this i64, p_index i64, p_element i64) i64 {
             if (jexc != 0) {
     return 0
     }
-            jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE())
+            jm_append_1(l_stringBuffer, jr_strOf(BasicArrayList__sget_SIZE()))
             if (jexc != 0) {
     return 0
     }
@@ -488,12 +488,12 @@ fn BasicArrayList__m_set_2__pIO(this i64, p_index i64, p_element i64) i64 {
 fn BasicArrayList__m_clear_0(this i64) i64 {
         {
             mut l_i := i64(0)
-            mut jfirst_N72856 := true
+            mut jfirst_N72080 := true
             for {
-                if (!jfirst_N72856) {
+                if (!jfirst_N72080) {
                     l_i = ji(l_i + 1)
                 }
-                jfirst_N72856 = false
+                jfirst_N72080 = false
                 if (!jt(jb(l_i < BasicArrayList__uget_currentIndex(this)))) {
                     break
                 }
@@ -525,7 +525,7 @@ fn BasicArrayList__m_toArray_0(this i64) i64 {
 fn BasicArrayList__m_toArrayType_1__pA(this i64, p_objectArray i64) i64 {
     mut l_objectArray := i64(p_objectArray)
         if jt(jb(jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(this))) {
-            return jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), jr_classNameOf(l_objectArray))
+            return jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), Object__m_getClass_0(l_objectArray))
         }
         jr_arraycopy(BasicArrayList__uget_objectArray(this), 0, l_objectArray, 0, BasicArrayList__uget_currentIndex(this))
         if (jexc != 0) {
@@ -551,12 +551,12 @@ fn BasicArrayList__m_clone_0(this i64) i64 {
         mut l_anyType := i64(0)
         {
             mut l_index := i64(0)
-            mut jfirst_N73795 := true
+            mut jfirst_N73019 := true
             for {
-                if (!jfirst_N73795) {
+                if (!jfirst_N73019) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N73795 = false
+                jfirst_N73019 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -586,12 +586,12 @@ fn BasicArrayList__m_toString_0(this i64) i64 {
     }
         {
             mut l_index := i64(0)
-            mut jfirst_N74097 := true
+            mut jfirst_N73321 := true
             for {
-                if (!jfirst_N74097) {
+                if (!jfirst_N73321) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N74097 = false
+                jfirst_N73321 = false
                 if (!jt(jb(l_index < BasicArrayList__uget_currentIndex(this)))) {
                     break
                 }

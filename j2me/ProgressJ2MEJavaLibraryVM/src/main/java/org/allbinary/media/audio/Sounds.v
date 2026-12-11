@@ -91,12 +91,12 @@ fn Sounds__m_init_0(this i64) i64 {
     }
         {
             mut l_i := i64(0)
-            mut jfirst_N82500 := true
+            mut jfirst_N84822 := true
             for {
-                if (!jfirst_N82500) {
+                if (!jfirst_N84822) {
                     l_i = ji(l_i + 1)
                 }
-                jfirst_N82500 = false
+                jfirst_N84822 = false
                 if (!jt(jb(l_i < jr_alen(l_soundInterfaceArray)))) {
                     break
                 }
@@ -129,7 +129,7 @@ fn Sounds__m_init_0(this i64) i64 {
                 if (jexc != 0) {
     break
     }
-                jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_soundInterface))
+                jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(l_soundInterface)))
                 if (jexc != 0) {
     break
     }
@@ -177,12 +177,12 @@ fn Sounds__m_stopAll_0(this i64) i64 {
         mut l_player := i64(0)
         {
             mut l_index := i64(0)
-            mut jfirst_N83457 := true
+            mut jfirst_N85779 := true
             for {
-                if (!jfirst_N83457) {
+                if (!jfirst_N85779) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N83457 = false
+                jfirst_N85779 = false
                 if (!jt(jb(l_index < jr_alen(l_soundInterfaceArray)))) {
                     break
                 }
@@ -225,12 +225,12 @@ fn Sounds__m_closeAll_0(this i64) i64 {
         mut l_player := i64(0)
         {
             mut l_index := i64(0)
-            mut jfirst_N83962 := true
+            mut jfirst_N86284 := true
             for {
-                if (!jfirst_N83962) {
+                if (!jfirst_N86284) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N83962 = false
+                jfirst_N86284 = false
                 if (!jt(jb(l_index < jr_alen(l_soundInterfaceArray)))) {
                     break
                 }

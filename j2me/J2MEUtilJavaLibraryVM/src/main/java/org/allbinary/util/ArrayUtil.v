@@ -53,7 +53,7 @@ fn ArrayUtil__s_getInstance_0() i64 {
 fn ArrayUtil__m_copyOf_2__pAI(this i64, p_original i64, p_newLength i64) i64 {
     mut l_original := i64(p_original)
     mut l_newLength := i64(p_newLength)
-        return jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classNameOf(l_original))
+        return jm_copyOfType_3__hAIU(this, l_original, l_newLength, Object__m_getClass_0(l_original))
 }
 fn ArrayUtil__m_copyOfType_3__pAIO(this i64, p_original i64, p_newLength i64, p_newType i64) i64 {
     mut l_original := i64(p_original)
@@ -180,12 +180,12 @@ fn ArrayUtil__m_reverse_1__pA(this i64, p_intArray i64) i64 {
         mut l_size := i64(jidiv(l_length, 2))
         {
             mut l_index := i64(0)
-            mut jfirst_N70021 := true
+            mut jfirst_N69027 := true
             for {
-                if (!jfirst_N70021) {
+                if (!jfirst_N69027) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N70021 = false
+                jfirst_N69027 = false
                 if (!jt(jb(l_index <= l_size))) {
                     break
                 }
@@ -218,23 +218,23 @@ fn ArrayUtil__m_flip_3__pAII(this i64, p_intArray i64, p_width i64, p_height i64
         mut l_rowIndex := i64(0)
         {
             mut l_y := i64(0)
-            mut jfirst_N70424 := true
+            mut jfirst_N69430 := true
             for {
-                if (!jfirst_N70424) {
+                if (!jfirst_N69430) {
                     l_y = ji(l_y + 1)
                 }
-                jfirst_N70424 = false
+                jfirst_N69430 = false
                 if (!jt(jb(l_y <= jidiv(l_length, 2)))) {
                     break
                 }
             {
                 mut l_x := i64(0)
-                mut jfirst_N70432 := true
+                mut jfirst_N69438 := true
                 for {
-                    if (!jfirst_N70432) {
+                    if (!jfirst_N69438) {
                         l_x = ji(l_x + 1)
                     }
-                    jfirst_N70432 = false
+                    jfirst_N69438 = false
                     if (!jt(jb(l_x < l_width))) {
                         break
                     }
@@ -281,12 +281,12 @@ fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this i64, p_twoDimensionalI
     }
         {
             mut l_index := i64(0)
-            mut jfirst_N71144 := true
+            mut jfirst_N70150 := true
             for {
-                if (!jfirst_N71144) {
+                if (!jfirst_N70150) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N71144 = false
+                jfirst_N70150 = false
                 if (!jt(jb(l_index < l_endIndex))) {
                     break
                 }
@@ -296,12 +296,12 @@ fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this i64, p_twoDimensionalI
     }
             {
                 mut l_index2 := i64(0)
-                mut jfirst_N71191 := true
+                mut jfirst_N70197 := true
                 for {
-                    if (!jfirst_N71191) {
+                    if (!jfirst_N70197) {
                         l_index2 = ji(l_index2 + 1)
                     }
-                    jfirst_N71191 = false
+                    jfirst_N70197 = false
                     if (!jt(jb(l_index2 < l_endIndex2))) {
                         break
                     }
@@ -345,12 +345,12 @@ fn ArrayUtil__m_toStringFromObjectArray_1__pA(this i64, p_objectArray i64) i64 {
     }
         {
             mut l_index := i64(0)
-            mut jfirst_N71693 := true
+            mut jfirst_N70699 := true
             for {
-                if (!jfirst_N71693) {
+                if (!jfirst_N70699) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N71693 = false
+                jfirst_N70699 = false
                 if (!jt(jb(l_index < jr_alen(l_objectArray)))) {
                     break
                 }
@@ -381,12 +381,12 @@ fn ArrayUtil__m_toStringFromByteArray_1__pA(this i64, p_byteArray i64) i64 {
     }
         {
             mut l_index := i64(0)
-            mut jfirst_N72073 := true
+            mut jfirst_N71079 := true
             for {
-                if (!jfirst_N72073) {
+                if (!jfirst_N71079) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N72073 = false
+                jfirst_N71079 = false
                 if (!jt(jb(l_index < jr_alen(l_byteArray)))) {
                     break
                 }

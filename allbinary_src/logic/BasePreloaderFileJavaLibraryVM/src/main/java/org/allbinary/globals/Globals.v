@@ -102,7 +102,7 @@ fn Globals__m_init_2__pOS(this i64, p_classLoader i64, p_pathString i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader))
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(l_classLoader)))
         if (jexc != 0) {
     return 0
     }

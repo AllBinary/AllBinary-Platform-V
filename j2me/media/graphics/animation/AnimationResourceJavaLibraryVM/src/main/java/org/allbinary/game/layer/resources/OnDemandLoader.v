@@ -86,9 +86,9 @@ fn OnDemandLoader__m_initAll_2__pOS(this i64, p_imageCache i64, p_loadingString 
         mut l_onDemandResources := i64(0)
         {
             mut l_onDemandIndex := i64(jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this)))
-            mut jfirst_N70714 := true
+            mut jfirst_N69161 := true
             for {
-                jfirst_N70714 = false
+                jfirst_N69161 = false
                 if (!jt(jb(jr_predec(&l_onDemandIndex) >= 0))) {
                     break
                 }
@@ -131,9 +131,9 @@ fn OnDemandLoader__m_initLevel_4__pOOIS(this i64, p_layerPlacementInterfaceBasic
         mut l_onDemandResources := i64(0)
         {
             mut l_onDemandIndex := i64(jr_alen(l_onDemandArray))
-            mut jfirst_N71338 := true
+            mut jfirst_N69785 := true
             for {
-                jfirst_N71338 = false
+                jfirst_N69785 = false
                 if (!jt(jb(jr_predec(&l_onDemandIndex) >= 0))) {
                     break
                 }

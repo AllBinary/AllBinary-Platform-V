@@ -89,7 +89,7 @@ fn TsUtil__m_getRecord_2__pOI(this i64, p_anyType i64, p_recordId i64) i64 {
             if (jexc != 0) {
     return 0
     }
-            jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0)
+            jm_getRecord_3__hIAI__xint_byteA_int(l_recordStore, l_recordId, l_data, 0)
             if (jexc != 0) {
     return 0
     }
@@ -113,7 +113,7 @@ fn TsUtil__m_equalsNotstring_2__pOO(this i64, p_anyType i64, p_object2 i64) i64 
 }
 fn TsUtil__m_getClassClassLoader_1__pO(this i64, p_anyType i64) i64 {
     mut l_anyType := i64(p_anyType)
-        return jm_getClassLoader_0(jr_classNameOf(l_anyType))
+        return jm_getClassLoader_0(Object__m_getClass_0(l_anyType))
 }
 fn TsUtil__m_toNumberFromChar_1__pC(this i64, p_value i64) i64 {
     mut l_value := i64(p_value)

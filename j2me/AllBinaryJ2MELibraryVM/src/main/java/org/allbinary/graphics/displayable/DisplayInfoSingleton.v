@@ -179,12 +179,12 @@ fn DisplayInfoSingleton__init_0(this i64) i64 {
         mut l_size := i64(jr_alen(DisplayInfoSingleton__uget_last(this)))
         {
             mut l_index := i64(0)
-            mut jfirst_N78942 := true
+            mut jfirst_N73227 := true
             for {
-                if (!jfirst_N78942) {
+                if (!jfirst_N73227) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N78942 = false
+                jfirst_N73227 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

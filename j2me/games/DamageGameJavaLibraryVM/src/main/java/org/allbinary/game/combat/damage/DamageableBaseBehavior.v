@@ -58,7 +58,7 @@ fn DamageableBaseBehavior__s_getInstance_0() i64 {
         return DamageableBaseBehavior__sget_instance()
 }
 fn DamageableBaseBehavior__m_getName_0(this i64) i64 {
-        return jr_classNameOf(this)
+        return jm_getName_0(Object__m_getClass_0(this))
 }
 fn DamageableBaseBehavior__m_damage_2__pII(this i64, p_damage i64, p_damageType i64) i64 {
     mut l_damage := i64(p_damage)

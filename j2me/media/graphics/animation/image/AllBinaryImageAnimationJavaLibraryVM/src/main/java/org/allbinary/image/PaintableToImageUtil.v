@@ -58,7 +58,7 @@ fn PaintableToImageUtil__s_getImage_3__pOII(p_paintableInterface i64, p_width i6
     mut l_paintableInterface := i64(p_paintableInterface)
     mut l_width := i64(p_width)
     mut l_height := i64(p_height)
-        mut l_image := i64(jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(PaintableToImageUtil__sget_instance()), l_width, l_height))
+        mut l_image := i64(jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(Object__m_getClass_0(PaintableToImageUtil__sget_instance())), l_width, l_height))
         if (jexc != 0) {
     return 0
     }

@@ -147,7 +147,7 @@ fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfA
 fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA(this i64, p_resource i64, p_rectangleArrayOfArrays i64) i64 {
     mut l_resource := i64(p_resource)
     mut l_rectangleArrayOfArrays := i64(p_rectangleArrayOfArrays)
-        jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays)
+        jm_put_2__hSA__xString_RectangleAA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays)
         if (jexc != 0) {
     return 0
     }
@@ -170,7 +170,7 @@ fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI
     return 0
 }
 fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0(this i64) i64 {
-        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)))
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(Object__m_getClass_0(this))), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)))
 }
 fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getHashtable_0(this i64) i64 {
         return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)

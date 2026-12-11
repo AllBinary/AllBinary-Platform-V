@@ -61,7 +61,7 @@ fn AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this i64, p_width i
     mut l_width := i64(p_width)
     mut l_height := i64(p_height)
     mut l_animationInterface := i64(p_animationInterface)
-        mut l_image := i64(jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), (jishr((ji(l_width * 3)), 1)), (jishr((ji(l_height * 3)), 1))))
+        mut l_image := i64(jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(Object__m_getClass_0(AnimationFrameToImageUtil__sget_instance())), (jishr((ji(l_width * 3)), 1)), (jishr((ji(l_height * 3)), 1))))
         if (jexc != 0) {
     return 0
     }
@@ -89,7 +89,7 @@ fn AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this i64, p_width i64, p_h
     mut l_width := i64(p_width)
     mut l_height := i64(p_height)
     mut l_animationInterface := i64(p_animationInterface)
-        mut l_image := i64(jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), l_width, l_height))
+        mut l_image := i64(jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(Object__m_getClass_0(AnimationFrameToImageUtil__sget_instance())), l_width, l_height))
         if (jexc != 0) {
     return 0
     }

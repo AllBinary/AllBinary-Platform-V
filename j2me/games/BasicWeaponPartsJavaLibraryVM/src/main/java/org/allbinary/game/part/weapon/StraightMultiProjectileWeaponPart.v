@@ -95,12 +95,12 @@ fn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this i64, p_allbi
         mut l_next := i64(ji(0 - l_halfWidth))
         {
             mut l_index := i64(0)
-            mut jfirst_N74354 := true
+            mut jfirst_N75768 := true
             for {
-                if (!jfirst_N74354) {
+                if (!jfirst_N75768) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N74354 = false
+                jfirst_N75768 = false
                 if (!jt(jb(l_index < StraightMultiProjectileWeaponPart__uget_total(this)))) {
                     break
                 }

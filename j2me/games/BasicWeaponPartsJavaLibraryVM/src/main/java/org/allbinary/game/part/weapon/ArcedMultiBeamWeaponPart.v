@@ -69,12 +69,12 @@ fn ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this i64, p_allbinaryLayer
         mut l_weaponLayer := i64(0)
         {
             mut l_index := i64(0)
-            mut jfirst_N73847 := true
+            mut jfirst_N75261 := true
             for {
-                if (!jfirst_N73847) {
+                if (!jfirst_N75261) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N73847 = false
+                jfirst_N75261 = false
                 if (!jt(jb(l_index < ArcedMultiBeamWeaponPart__uget_total(this)))) {
                     break
                 }

@@ -66,7 +66,7 @@ fn CollidableBaseBehavior__m_update_0(this i64) i64 {
     return 0
 }
 fn CollidableBaseBehavior__m_getName_0(this i64) i64 {
-        return jr_classNameOf(this)
+        return jm_getName_0(Object__m_getClass_0(this))
 }
 fn CollidableBaseBehavior__m_setCollidable_1__pZ(this i64, p_collidable i64) i64 {
     mut l_collidable := i64(p_collidable)
@@ -80,7 +80,7 @@ fn CollidableBaseBehavior__m_isCollidable_1__pO(this i64, p_ownerLayer i64) i64 
 fn CollidableBaseBehavior__m_collide_2__pOO(this i64, p_ownerLayer i64, p_allbinaryCollidableLayer i64) i64 {
     mut l_ownerLayer := i64(p_ownerLayer)
     mut l_allbinaryCollidableLayer := i64(p_allbinaryCollidableLayer)
-        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(this)))))
+        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jm_getName_0(Object__m_getClass_0(this))))))
         if (jexc != 0) {
     return 0
     }

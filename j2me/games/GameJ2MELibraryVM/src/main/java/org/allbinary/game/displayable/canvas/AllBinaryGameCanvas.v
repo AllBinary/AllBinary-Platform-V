@@ -695,12 +695,12 @@ fn AllBinaryGameCanvas__m_updateMenu2_0(this i64) i64 {
         mut l_size := i64(jr_alen(l_items))
         {
             mut l_index := i64(0)
-            mut jfirst_N112445 := true
+            mut jfirst_N113055 := true
             for {
-                if (!jfirst_N112445) {
+                if (!jfirst_N113055) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N112445 = false
+                jfirst_N113055 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -1507,12 +1507,12 @@ fn AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this i64) i64 {
     }
         {
             mut l_index := i64(ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-            mut jfirst_N121286 := true
+            mut jfirst_N121896 := true
             for {
-                if (!jfirst_N121286) {
+                if (!jfirst_N121896) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N121286 = false
+                jfirst_N121896 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -1759,12 +1759,12 @@ fn AllBinaryGameCanvas__m_buildGame2_0(this i64) i64 {
         mut l_playerGameInput := i64(0)
         {
             mut l_index := i64(ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-            mut jfirst_N123882 := true
+            mut jfirst_N124492 := true
             for {
-                if (!jfirst_N123882) {
+                if (!jfirst_N124492) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N123882 = false
+                jfirst_N124492 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -2517,12 +2517,12 @@ fn AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this i64) i64 {
         mut l_playerGameInput := i64(0)
         {
             mut l_index := i64(ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-            mut jfirst_N133281 := true
+            mut jfirst_N133891 := true
             for {
-                if (!jfirst_N133281) {
+                if (!jfirst_N133891) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N133281 = false
+                jfirst_N133891 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

@@ -73,7 +73,7 @@ fn Log__m_toString_0(this i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        mut l_clazz := i64(jr_classNameOf(Log__uget_anyType(this)))
+        mut l_clazz := i64(Object__m_getClass_0(Log__uget_anyType(this)))
         if (jexc != 0) {
     return 0
     }

@@ -77,12 +77,12 @@ fn BasicInputMappingHelpPaintable__m_update_2__pOO(this i64, p_selectedGameKey i
         mut l_list := i64(0)
         {
             mut l_index := i64(0)
-            mut jfirst_N69665 := true
+            mut jfirst_N69264 := true
             for {
-                if (!jfirst_N69665) {
+                if (!jfirst_N69264) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N69665 = false
+                jfirst_N69264 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -111,7 +111,7 @@ fn BasicInputMappingHelpPaintable__m_update_2__pOO(this i64, p_selectedGameKey i
         if (jexc != 0) {
     return 0
     }
-        HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo)
+        HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo)
         if (jexc != 0) {
     return 0
     }
@@ -135,12 +135,12 @@ fn BasicInputMappingHelpPaintable__m_get_1__pO(this i64, p_keyList i64) i64 {
     }
         {
             mut l_index := i64(0)
-            mut jfirst_N70340 := true
+            mut jfirst_N69939 := true
             for {
-                if (!jfirst_N70340) {
+                if (!jfirst_N69939) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N70340 = false
+                jfirst_N69939 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
