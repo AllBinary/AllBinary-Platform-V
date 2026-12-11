@@ -60,7 +60,7 @@ fn CustomTextBoxIndexedAnimation__new_1(p_customTextBox i64) i64 {
 }
 fn CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO(this i64, p_basicColor i64) i64 {
     mut l_basicColor := i64(p_basicColor)
-        jm_setForegroundBasicColorP_1__hO(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor)
+        jm_setForegroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor)
         if (jexc != 0) {
     return 0
     }
@@ -68,7 +68,7 @@ fn CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO(this i64, p_basicColor 
 }
 fn CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO(this i64, p_basicColor i64) i64 {
     mut l_basicColor := i64(p_basicColor)
-        jm_setBackgroundBasicColorP_1__hO(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor)
+        jm_setBackgroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor)
         if (jexc != 0) {
     return 0
     }
@@ -132,7 +132,7 @@ fn CustomTextBoxIndexedAnimation__m_paintXY_3__pOII(this i64, p_graphics i64, p_
     mut l_graphics := i64(p_graphics)
     mut l_x := i64(p_x)
     mut l_y := i64(p_y)
-        jm_paintXY_3__hOII(CustomTextBoxIndexedAnimation__uget_customTextBox(this), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBoxIndexedAnimation__uget_customTextBox(this), l_graphics, l_x, l_y)
         if (jexc != 0) {
     return 0
     }

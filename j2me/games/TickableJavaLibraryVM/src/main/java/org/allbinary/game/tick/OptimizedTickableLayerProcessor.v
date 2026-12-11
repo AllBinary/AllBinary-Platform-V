@@ -48,7 +48,7 @@ fn OptimizedTickableLayerProcessor__m_processAt_3__pOOI(this i64, p_allBinaryLay
     mut l_layerInterface := i64(p_layerInterface)
     mut l_index := i64(p_index)
         mut l_tickableInterface := i64(l_layerInterface)
-        jm_processTick_1__hO(l_tickableInterface, l_allBinaryLayerManager)
+        jm_processTick_1__hO__xAllBinaryLayerManager(l_tickableInterface, l_allBinaryLayerManager)
         if (jexc != 0) {
     return 0
     }

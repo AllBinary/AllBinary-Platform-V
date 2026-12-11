@@ -1,12 +1,14 @@
+// Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map
+
 // jinterface GeographicMapCellPositionTrackingCompositeInterface
 // jabstract GeographicMapCellPositionTrackingCompositeInterface getGeographicMapCellPositionTracking_0
 __global GeographicMapCellPositionTrackingCompositeInterface__sinit = i64(0)
 fn GeographicMapCellPositionTrackingCompositeInterface__clinit() i64 {
-	if (GeographicMapCellPositionTrackingCompositeInterface__sinit != 0) {
-		return 0
-	}
-	GeographicMapCellPositionTrackingCompositeInterface__sinit = 1
-	return 0
+    if (GeographicMapCellPositionTrackingCompositeInterface__sinit != 0) {
+        return 0
+    }
+    GeographicMapCellPositionTrackingCompositeInterface__sinit = 1
+    return 0
 }
 

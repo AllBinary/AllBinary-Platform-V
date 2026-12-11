@@ -152,7 +152,7 @@ fn ClientInformation__m_toHashtable_0(this i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        mut l_hardwareInterface := i64(jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem))
+        mut l_hardwareInterface := i64(jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem))
         if (jexc != 0) {
     return 0
     }

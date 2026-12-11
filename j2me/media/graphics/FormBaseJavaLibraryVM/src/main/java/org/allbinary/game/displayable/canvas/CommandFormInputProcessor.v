@@ -130,7 +130,7 @@ fn CommandFormInputProcessor__m_processCommand_0(this i64) i64 {
     return 0
     }
         } else {
-            jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command))
+            jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command))
             if (jexc != 0) {
     return 0
     }
@@ -222,7 +222,7 @@ fn CommandFormInputProcessor__m_processMotionInputs_0(this i64) i64 {
             if (jexc != 0) {
     return 0
     }
-            jm_processMotionInput_1__hO(this, l_motionGestureEvent)
+            jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
             if (jexc != 0) {
     return 0
     }
@@ -248,8 +248,8 @@ fn CommandFormInputProcessor__m_processMotionInput_1__pO(this i64, p_motionGestu
             if (jexc != 0) {
     return 0
     }
-            if jt(jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(this), l_point)) {
-                mut l_index := i64(jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(this), l_point))
+            if jt(jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point)) {
+                mut l_index := i64(jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point))
                 if (jexc != 0) {
     return 0
     }

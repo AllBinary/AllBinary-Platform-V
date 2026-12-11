@@ -119,7 +119,7 @@ fn HighScoresCanvasLevelChangeInputProcessor__m_update_0(this i64) i64 {
             if (jexc != 0) {
     break
     }
-            mut l_key := i64(GameKeyEventUtil__s_getKey_1__hO(l_anyType))
+            mut l_key := i64(GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType))
             if (jexc != 0) {
     break
     }
@@ -151,7 +151,7 @@ fn HighScoresCanvasLevelChangeInputProcessor__m_update_0(this i64) i64 {
 }
 fn HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(this i64, p_graphics i64) i64 {
     mut l_graphics := i64(p_graphics)
-        jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) {
     return 0
     }

@@ -81,7 +81,7 @@ fn TouchButtonsPaintable__m_paint_1__pO(this i64, p_graphics i64) i64 {
             if (jexc != 0) {
     break
     }
-            jm_paint_1__hO(l_touchButton, l_graphics)
+            jm_paint_1__hO__xGraphics(l_touchButton, l_graphics)
             if (jexc != 0) {
     break
     }
@@ -102,7 +102,7 @@ fn TouchButtonsPaintable__m_paint_1__pO(this i64, p_graphics i64) i64 {
             if (jexc != 0) {
     break
     }
-            jm_paintHint_1__hO(l_touchButton, l_graphics)
+            jm_paintHint_1__hO__xGraphics(l_touchButton, l_graphics)
             if (jexc != 0) {
     break
     }

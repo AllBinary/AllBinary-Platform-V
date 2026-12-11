@@ -81,7 +81,7 @@ fn PreLogUtil__s_putOE_4__pSOSO(p_specialMessage i64, p_anyType i64, p_functionN
     return 0
     }
         }
-        mut l_message := i64(jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception))
+        mut l_message := i64(jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception))
         if (jexc != 0) {
     return 0
     }
@@ -112,7 +112,7 @@ fn PreLogUtil__s_putSE_4__pSSSO(p_specialMessage i64, p_className i64, p_functio
     mut l_className := i64(p_className)
     mut l_functionName := i64(p_functionName)
     mut l_exception := i64(p_exception)
-        mut l_message := i64(jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception))
+        mut l_message := i64(jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception))
         if (jexc != 0) {
     return 0
     }

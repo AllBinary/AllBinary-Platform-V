@@ -94,7 +94,7 @@ fn CheatGameInputProcessor__m_update_0(this i64) i64 {
                 if (jexc != 0) {
     break
     }
-                mut l_key := i64(GameKeyEventUtil__s_getKey_1__hO(l_anyType))
+                mut l_key := i64(GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType))
                 if (jexc != 0) {
     break
     }

@@ -59,7 +59,7 @@ fn DelayedConstantVelocityMovement__m_init_3__pOII(this i64, p_speedBasicDecimal
 fn DelayedConstantVelocityMovement__m_process_1__pO(this i64, p_layer i64) i64 {
     mut l_layer := i64(p_layer)
         if jt(jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) {
-            BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+            BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
             if (jexc != 0) {
     return 0
     }

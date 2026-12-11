@@ -95,7 +95,7 @@ fn InputMapping__m_remove_2__pOO(this i64, p_input i64, p_mappedToInput i64) i64
         if (jexc != 0) {
     return 0
     }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input))
         if (jexc != 0) {
     return 0
     }
@@ -103,7 +103,7 @@ fn InputMapping__m_remove_2__pOO(this i64, p_input i64, p_mappedToInput i64) i64
         if (jexc != 0) {
     return 0
     }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput))
         if (jexc != 0) {
     return 0
     }
@@ -111,16 +111,16 @@ fn InputMapping__m_remove_2__pOO(this i64, p_input i64, p_mappedToInput i64) i64
         if (jexc != 0) {
     return 0
     }
-        mut l_list := i64(jm_getMappedInput_1__hO(this, l_input))
+        mut l_list := i64(jm_getMappedInput_1__hO__xInput(this, l_input))
         if (jexc != 0) {
     return 0
     }
-        if jt(jm_contains_1__hO(l_list, l_mappedToInput)) {
-            jm_remove_1__hO(l_list, l_mappedToInput)
+        if jt(jm_contains_1__hO__xInput(l_list, l_mappedToInput)) {
+            jm_remove_1__hO__xInput(l_list, l_mappedToInput)
             if (jexc != 0) {
     return 0
     }
-            jm_remove_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput)
+            jm_remove_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput)
             if (jexc != 0) {
     return 0
     }
@@ -132,7 +132,7 @@ fn InputMapping__m_remove_2__pOO(this i64, p_input i64, p_mappedToInput i64) i64
             if (jexc != 0) {
     return 0
     }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input))
             if (jexc != 0) {
     return 0
     }
@@ -140,7 +140,7 @@ fn InputMapping__m_remove_2__pOO(this i64, p_input i64, p_mappedToInput i64) i64
             if (jexc != 0) {
     return 0
     }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput))
             if (jexc != 0) {
     return 0
     }
@@ -157,7 +157,7 @@ fn InputMapping__m_remove_2__pOO(this i64, p_input i64, p_mappedToInput i64) i64
             if (jexc != 0) {
     return 0
     }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input))
             if (jexc != 0) {
     return 0
     }
@@ -165,7 +165,7 @@ fn InputMapping__m_remove_2__pOO(this i64, p_input i64, p_mappedToInput i64) i64
             if (jexc != 0) {
     return 0
     }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput))
             if (jexc != 0) {
     return 0
     }
@@ -187,16 +187,16 @@ fn InputMapping__m_addMapping_1__pO(this i64, p_inputToGameKeyMapping i64) i64 {
 fn InputMapping__m_add_2__pOO(this i64, p_input i64, p_mappedToInput i64) i64 {
     mut l_input := i64(p_input)
     mut l_mappedToInput := i64(p_mappedToInput)
-        mut l_list := i64(jm_getMappedInput_1__hO(this, l_input))
+        mut l_list := i64(jm_getMappedInput_1__hO__xInput(this, l_input))
         if (jexc != 0) {
     return 0
     }
-        if jt(jnot(jm_contains_1__hO(l_list, l_mappedToInput))) {
-            jm_add_1__hO(l_list, l_mappedToInput)
+        if jt(jnot(jm_contains_1__hO__xInput(l_list, l_mappedToInput))) {
+            jm_add_1__hO__xInput(l_list, l_mappedToInput)
             if (jexc != 0) {
     return 0
     }
-            jm_add_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput)
+            jm_add_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput)
             if (jexc != 0) {
     return 0
     }
@@ -205,11 +205,11 @@ fn InputMapping__m_add_2__pOO(this i64, p_input i64, p_mappedToInput i64) i64 {
 }
 fn InputMapping__m_isMapped_1__pO(this i64, p_input i64) i64 {
     mut l_input := i64(p_input)
-        return jm_contains_1__hO(InputMapping__uget_mappedList(this), l_input)
+        return jm_contains_1__hO__xInput(InputMapping__uget_mappedList(this), l_input)
 }
 fn InputMapping__m_getMappedInput_1__pO(this i64, p_id i64) i64 {
     mut l_id := i64(p_id)
-        mut l_mappingInputCanBeNullList := i64(jm_get_1__hO(InputMapping__uget_hashtable(this), l_id))
+        mut l_mappingInputCanBeNullList := i64(jm_get_1__hO__xInput(InputMapping__uget_hashtable(this), l_id))
         if (jexc != 0) {
     return 0
     }
@@ -218,7 +218,7 @@ fn InputMapping__m_getMappedInput_1__pO(this i64, p_id i64) i64 {
             if (jexc != 0) {
     return 0
     }
-            jm_put_2__hOO(InputMapping__uget_hashtable(this), l_id, l_list)
+            jm_put_2__hOO__xInput_BasicArrayList(InputMapping__uget_hashtable(this), l_id, l_list)
             if (jexc != 0) {
     return 0
     }

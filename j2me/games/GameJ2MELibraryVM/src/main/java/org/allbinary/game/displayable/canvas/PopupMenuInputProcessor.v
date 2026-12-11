@@ -161,7 +161,7 @@ fn PopupMenuInputProcessor__m_processMotionInputs_0(this i64) i64 {
             if (jexc != 0) {
     return 0
     }
-            jm_processMotionInput_1__hO(this, l_motionGestureEvent)
+            jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
             if (jexc != 0) {
     return 0
     }

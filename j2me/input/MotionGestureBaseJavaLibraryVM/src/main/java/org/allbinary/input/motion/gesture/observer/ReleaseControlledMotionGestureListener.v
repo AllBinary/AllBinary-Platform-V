@@ -80,7 +80,7 @@ fn ReleaseControlledMotionGestureListener__m_onEvent_1__pO(this i64, p_eventObje
 }
 fn ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this i64, p_ev i64) i64 {
     mut l_ev := i64(p_ev)
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc != 0) {
     return 0
     }
@@ -88,7 +88,7 @@ fn ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this i
 }
 fn ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this i64, p_ev i64) i64 {
     mut l_ev := i64(p_ev)
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc != 0) {
     return 0
     }
@@ -96,7 +96,7 @@ fn ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this
 }
 fn ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this i64, p_ev i64) i64 {
     mut l_ev := i64(p_ev)
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc != 0) {
     return 0
     }
@@ -104,7 +104,7 @@ fn ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this
 }
 fn ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO(this i64, p_ev i64) i64 {
     mut l_ev := i64(p_ev)
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc != 0) {
     return 0
     }
@@ -112,7 +112,7 @@ fn ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO(thi
 }
 fn ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(this i64, p_ev i64) i64 {
     mut l_ev := i64(p_ev)
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc != 0) {
     return 0
     }
@@ -120,7 +120,7 @@ fn ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEve
 }
 fn ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(this i64, p_ev i64) i64 {
     mut l_ev := i64(p_ev)
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc != 0) {
     return 0
     }
@@ -128,7 +128,7 @@ fn ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEven
 }
 fn ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(this i64, p_ev i64) i64 {
     mut l_ev := i64(p_ev)
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc != 0) {
     return 0
     }
@@ -136,7 +136,7 @@ fn ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent
 }
 fn ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(this i64, p_ev i64) i64 {
     mut l_ev := i64(p_ev)
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc != 0) {
     return 0
     }
@@ -149,7 +149,7 @@ fn ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(t
         if (jexc != 0) {
     return 0
     }
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc != 0) {
     return 0
     }
@@ -199,12 +199,12 @@ fn ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO(this i64
     return 0
     }
         if jt(jb(l_motionGestureInput == jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0()))) {
-            jm_onPressedMotionGestureEvent_1__hO(this, l_ev)
+            jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
             if (jexc != 0) {
     return 0
     }
         } else if jt(jb(l_motionGestureInput == jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0()))) {
-            jm_released_1__hO(this, l_ev)
+            jm_released_1__hO__xMotionGestureEvent(this, l_ev)
             if (jexc != 0) {
     return 0
     }

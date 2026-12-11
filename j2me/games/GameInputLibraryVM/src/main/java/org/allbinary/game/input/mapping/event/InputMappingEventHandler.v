@@ -62,7 +62,7 @@ fn InputMappingEventHandler__m_process_2__pOO(this i64, p_eventObject i64, p_eve
     mut l_eventObject := i64(p_eventObject)
     mut l_eventListenerInterface := i64(p_eventListenerInterface)
         mut l_inputMappingEventListenerInterface := i64(l_eventListenerInterface)
-        jm_onInputMappingEvent_1__hO(l_inputMappingEventListenerInterface, l_eventObject)
+        jm_onInputMappingEvent_1__hO__xInputMappingEvent(l_inputMappingEventListenerInterface, l_eventObject)
         if (jexc != 0) {
     return 0
     }

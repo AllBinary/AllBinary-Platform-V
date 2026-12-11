@@ -63,7 +63,7 @@ fn CollidableDamageWeaponBehavior__m_init_1__pO(this i64, p_sourceLayerInterface
         if (jexc != 0) {
     return 0
     }
-        jm_setOwnerLayerInterface_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_sourceLayerInterface)
+        jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_sourceLayerInterface)
         if (jexc != 0) {
     return 0
     }
@@ -72,9 +72,9 @@ fn CollidableDamageWeaponBehavior__m_init_1__pO(this i64, p_sourceLayerInterface
 fn CollidableDamageWeaponBehavior__m_isCollision_2__pOO(this i64, p_ownerLayer i64, p_collisionLayer i64) i64 {
     mut l_ownerLayer := i64(p_ownerLayer)
     mut l_collisionLayer := i64(p_collisionLayer)
-        if jt(jm_isCollidable_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collisionLayer)) {
+        if jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collisionLayer)) {
             if jt(jb(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0))) {
-                return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collisionLayer)
+                return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer)
             }
         }
         return 0
@@ -82,7 +82,7 @@ fn CollidableDamageWeaponBehavior__m_isCollision_2__pOO(this i64, p_ownerLayer i
 fn CollidableDamageWeaponBehavior__m_collide_2__pOO(this i64, p_ownerLayer i64, p_collisionLayer i64) i64 {
     mut l_ownerLayer := i64(p_ownerLayer)
     mut l_collisionLayer := i64(p_collisionLayer)
-        CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collisionLayer)
+        CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer)
         if (jexc != 0) {
     return 0
     }
@@ -92,10 +92,10 @@ fn CollidableDamageWeaponBehavior__m_collide_2__pOO(this i64, p_ownerLayer i64, 
 fn CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO(this i64, p_ownerLayer i64, p_collidableInterfaceCompositeInterface i64) i64 {
     mut l_ownerLayer := i64(p_ownerLayer)
     mut l_collidableInterfaceCompositeInterface := i64(p_collidableInterfaceCompositeInterface)
-        if jt(jm_isCollidable_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface)) {
+        if jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface)) {
             mut l_layerInterface := i64(l_collidableInterfaceCompositeInterface)
             if jt(jb(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_layerInterface), 0))) {
-                if jt(jm_isCollision_2__hOO(CollidableDamageWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface)) {
+                if jt(jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableDamageWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface)) {
                     return 1
                 }
             }
@@ -105,7 +105,7 @@ fn CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO(this i64, p_own
 fn CollidableDamageWeaponBehavior__m_collideInterface_2__pOO(this i64, p_ownerLayer i64, p_collidableInterfaceCompositeInterface i64) i64 {
     mut l_ownerLayer := i64(p_ownerLayer)
     mut l_collidableInterfaceCompositeInterface := i64(p_collidableInterfaceCompositeInterface)
-        jm_process_2__hOO(CollidableDamageWeaponBehavior__uget_damageUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        jm_process_2__hOO__xDamageableInterface_DamageableInterface(CollidableDamageWeaponBehavior__uget_damageUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface)
         if (jexc != 0) {
     return 0
     }

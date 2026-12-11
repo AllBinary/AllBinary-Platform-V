@@ -53,7 +53,7 @@ fn TerrainEventHandler__s_init_0() i64 {
 fn TerrainEventHandler__s_getInstance_1__pO(p_anyType i64) i64 {
     TerrainEventHandler__clinit()
     mut l_anyType := i64(p_anyType)
-        mut l_eventHandlerCanBeNull := i64(jm_get_1__hO(TerrainEventHandler__sget_hashtable(), l_anyType))
+        mut l_eventHandlerCanBeNull := i64(jm_get_1__hO__xAny(TerrainEventHandler__sget_hashtable(), l_anyType))
         if (jexc != 0) {
     return 0
     }
@@ -62,7 +62,7 @@ fn TerrainEventHandler__s_getInstance_1__pO(p_anyType i64) i64 {
             if (jexc != 0) {
     return 0
     }
-            jm_put_2__hOO(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull)
+            jm_put_2__hOO__xAny_Any(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull)
             if (jexc != 0) {
     return 0
     }
@@ -88,8 +88,8 @@ fn TerrainEventHandler__new_0() i64 {
 }
 fn TerrainEventHandler__m_addListener_1__pO(this i64, p_terrainEventListener i64) i64 {
     mut l_terrainEventListener := i64(p_terrainEventListener)
-        if jt(jnot(jm_contains_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener))) {
-            jm_add_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener)
+        if jt(jnot(jm_contains_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener))) {
+            jm_add_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener)
             if (jexc != 0) {
     return 0
     }
@@ -109,11 +109,11 @@ fn TerrainEventHandler__m_removeAllListeners_0(this i64) i64 {
 }
 fn TerrainEventHandler__m_removeListener_1__pO(this i64, p_eventListenerInterface i64) i64 {
     mut l_eventListenerInterface := i64(p_eventListenerInterface)
-        jm_remove_1__hO(TerrainEventHandler__uget_list(this), l_eventListenerInterface)
+        jm_remove_1__hO__xEventListenerInterface(TerrainEventHandler__uget_list(this), l_eventListenerInterface)
         if (jexc != 0) {
     return 0
     }
-        BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+        BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if (jexc != 0) {
     return 0
     }
@@ -134,7 +134,7 @@ fn TerrainEventHandler__m_fireEvent_1__pO(this i64, p_eventObject i64) i64 {
                 if (jexc != 0) {
     break
     }
-                jm_onTerrainEvent_1__hO(l_terrainEventListener, l_eventObject)
+                jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListener, l_eventObject)
                 if (jexc != 0) {
     break
     }
@@ -156,7 +156,7 @@ fn TerrainEventHandler__m_fireEvent_1__pO(this i64, p_eventObject i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+        BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
         if (jexc != 0) {
     return 0
     }
@@ -166,7 +166,7 @@ fn TerrainEventHandler__m_process_2__pOO(this i64, p_eventObject i64, p_eventLis
     mut l_eventObject := i64(p_eventObject)
     mut l_eventListenerInterface := i64(p_eventListenerInterface)
         mut l_terrainEventListenerInterface := i64(l_eventListenerInterface)
-        jm_onTerrainEvent_1__hO(l_terrainEventListenerInterface, l_eventObject)
+        jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListenerInterface, l_eventObject)
         if (jexc != 0) {
     return 0
     }

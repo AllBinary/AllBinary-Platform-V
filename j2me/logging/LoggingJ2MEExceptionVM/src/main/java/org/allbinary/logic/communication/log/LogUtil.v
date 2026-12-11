@@ -91,7 +91,7 @@ fn LogUtil__m_putL_1__pO(this i64, p_log i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception)
+        jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, l_exception)
         if (jexc != 0) {
     return 0
     }
@@ -124,7 +124,7 @@ fn LogUtil__m_put_4__pSOSO(this i64, p_specialMessage i64, p_anyType i64, p_func
     return 0
     }
         }
-        mut l_message := i64(jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception))
+        mut l_message := i64(jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception))
         if (jexc != 0) {
     return 0
     }

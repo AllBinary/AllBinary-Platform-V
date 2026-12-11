@@ -51,18 +51,18 @@ fn CollidableCharacterBehavior__m_collide_2__pOO(this i64, p_ownerLayer i64, p_c
         if (jexc != 0) {
     return 0
     }
-        mut l_collisionType := i64(jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer))
+        mut l_collisionType := i64(jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer))
         if (jexc != 0) {
     return 0
     }
         if jt(jb(l_collisionType == jgetf_PICKUP(l_collisionTypeFactory))) {
             mut l_collidableDestroyableDamageableLayer := i64(l_ownerLayer)
-            jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface)
+            jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface)
             if (jexc != 0) {
     return 0
     }
         } else {
-            CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+            CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
             if (jexc != 0) {
     return 0
     }

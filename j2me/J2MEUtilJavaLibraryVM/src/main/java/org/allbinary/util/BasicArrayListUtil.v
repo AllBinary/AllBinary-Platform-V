@@ -72,7 +72,7 @@ fn BasicArrayListUtil__s_getInstance_0() i64 {
 }
 fn BasicArrayListUtil__m_getRandom_1__pO(this i64, p_list i64) i64 {
     mut l_list := i64(p_list)
-        mut l_i_random := i64(jm_getRandomIndex_1__hO(this, l_list))
+        mut l_i_random := i64(jm_getRandomIndex_1__hO__xBasicArrayList(this, l_list))
         if (jexc != 0) {
     return 0
     }
@@ -111,7 +111,7 @@ fn BasicArrayListUtil__m_reverse_1__pO(this i64, p_list i64) i64 {
             if (jexc != 0) {
     break
     }
-            jm_addAt_2__hIO(l_list, ji(l_secondSwapIndex + 1), l_temp)
+            jm_addAt_2__hIO__xint_Any(l_list, ji(l_secondSwapIndex + 1), l_temp)
             if (jexc != 0) {
     break
     }
@@ -221,7 +221,7 @@ fn BasicArrayListUtil__s_main_1__pA(p_args i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        jm_reverse_1__hO(BasicArrayListUtil__s_getInstance_0(), l_list)
+        jm_reverse_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_list)
         if (jexc != 0) {
     return 0
     }

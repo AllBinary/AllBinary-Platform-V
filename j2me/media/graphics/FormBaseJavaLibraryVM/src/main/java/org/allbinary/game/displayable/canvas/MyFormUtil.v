@@ -92,7 +92,7 @@ fn MyFormUtil__m_updateMeasurement_1__pO(this i64, p_graphics i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        mut l_width := i64(MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_TOTAL_CHAR_WIDTH))
+        mut l_width := i64(MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_TOTAL_CHAR_WIDTH))
         if (jexc != 0) {
     return 0
     }

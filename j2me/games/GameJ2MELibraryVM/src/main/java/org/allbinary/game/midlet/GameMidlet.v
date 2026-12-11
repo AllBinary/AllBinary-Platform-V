@@ -463,7 +463,7 @@ fn GameMidlet__m_commandAction_2__pOO(this i64, p_command i64, p_displayable i64
             mut l_gameCanvasRunnableInterface := i64(l_allbinaryGameCanvasRunnableInterface)
             if jt(jb(l_command == jgetf_SHOW_GAME_CANVAS(l_gameCommandsFactory))) {
                 if jt(jb(jt(jb(jm_getCurrent_0(jm_getDisplay_0(this)) != l_gameCanvasRunnableInterface)) && jt(jb(jm_getType_0(l_allbinaryGameCanvasRunnableInterface) != jm_getType_0(NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()))))) {
-                    jm_setDisplay_1__hO(this, l_gameCanvasRunnableInterface)
+                    jm_setDisplay_1__hO__xDisplayable(this, l_gameCanvasRunnableInterface)
                     if (jexc != 0) {
     break
     }
@@ -478,7 +478,7 @@ fn GameMidlet__m_commandAction_2__pOO(this i64, p_command i64, p_displayable i64
                 if (jexc != 0) {
     break
     }
-                jm_setDisplay_1__hO(this, l_gameCanvasRunnableInterface)
+                jm_setDisplay_1__hO__xDisplayable(this, l_gameCanvasRunnableInterface)
                 if (jexc != 0) {
     break
     }
@@ -493,7 +493,7 @@ fn GameMidlet__m_commandAction_2__pOO(this i64, p_command i64, p_displayable i64
     break
     }
                 }
-                jm_fireEvent_1__hO(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())))
+                jm_fireEvent_1__hO__xDemoGameMidletEvent(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())))
                 if (jexc != 0) {
     break
     }
@@ -546,8 +546,8 @@ fn GameMidlet__m_commandAction_2__pOO(this i64, p_command i64, p_displayable i64
                 if (jexc != 0) {
     break
     }
-                if jt(jb(jt(jb(jm_size_0(l_list) > 0)) && jt(jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature))))) {
-                    jm_purchase_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature)
+                if jt(jb(jt(jb(jm_size_0(l_list) > 0)) && jt(jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature))))) {
+                    jm_purchase_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature)
                     if (jexc != 0) {
     break
     }
@@ -594,7 +594,7 @@ fn GameMidlet__m_commandAction_2__pOO(this i64, p_command i64, p_displayable i64
                 if (jexc != 0) {
     break
     }
-                jm_setDisplay_1__hO(this, l_displayable)
+                jm_setDisplay_1__hO__xDisplayable(this, l_displayable)
                 if (jexc != 0) {
     break
     }
@@ -608,7 +608,7 @@ fn GameMidlet__m_commandAction_2__pOO(this i64, p_command i64, p_displayable i64
                 if (jexc != 0) {
     break
     }
-                jm_setDisplay_1__hO(this, l_displayable)
+                jm_setDisplay_1__hO__xDisplayable(this, l_displayable)
                 if (jexc != 0) {
     break
     }
@@ -651,7 +651,7 @@ fn GameMidlet__m_commandAction_2__pOO(this i64, p_command i64, p_displayable i64
             } else if jt(jb(l_command == jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory))) {
                 mut l_tempDisplayable := i64(l_displayable)
                 if jt(jb(jisa(jclass(l_tempDisplayable), jcid_GameOptionsForm))) {
-                    jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable)
+                    jm_setDefault_1__hO__xCommandForm(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable)
                     if (jexc != 0) {
     break
     }
@@ -669,11 +669,11 @@ fn GameMidlet__m_commandAction_2__pOO(this i64, p_command i64, p_displayable i64
                 if (jexc != 0) {
     break
     }
-            } else if jt(jm_isHighScoreCommand_1__hO(HighScoreCommandsFactory__s_getInstance_0(), l_command)) {
+            } else if jt(jm_isHighScoreCommand_1__hO__xCommand(HighScoreCommandsFactory__s_getInstance_0(), l_command)) {
                 mut l_tempDisplayable := i64(l_displayable)
                 if jt(jb(jisa(jclass(l_tempDisplayable), jcid_HighScoresCanvas))) {
                     mut l_highScoresCanvas := i64(l_tempDisplayable)
-                    jm_updateCommand_1__hO(l_highScoresCanvas, l_command)
+                    jm_updateCommand_1__hO__xCommand(l_highScoresCanvas, l_command)
                     if (jexc != 0) {
     break
     }
@@ -742,7 +742,7 @@ fn GameMidlet__m_commandAction_2__pOO(this i64, p_command i64, p_displayable i64
                 if (jexc != 0) {
     break
     }
-                jm_setItemStateListener_1__hO(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface)
+                jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface)
                 if (jexc != 0) {
     break
     }
@@ -755,7 +755,7 @@ fn GameMidlet__m_commandAction_2__pOO(this i64, p_command i64, p_displayable i64
                 if (jexc != 0) {
     break
     }
-                jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm)
+                jm_setDefault_1__hO__xInGameOptionsForm(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm)
                 if (jexc != 0) {
     break
     }
@@ -857,7 +857,7 @@ fn GameMidlet__m_commandAction_2__pOO(this i64, p_command i64, p_displayable i64
                     if (jexc != 0) {
     break
     }
-                    jm_setLoadGameForm_1__hO(this, LoadGameForm__new_4(this, jr_str('Load Game'), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)))
+                    jm_setLoadGameForm_1__hO__xLoadGameForm(this, LoadGameForm__new_4(this, jr_str('Load Game'), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)))
                     if (jexc != 0) {
     break
     }
@@ -1230,12 +1230,12 @@ fn GameMidlet__m_getCurrentStateHashtable_0(this i64) i64 {
     return 0
     }
             mut l_key := i64(0)
-            for jt(jm_hasMoreElements_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration)) {
-                l_key = jm_nextElement_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration)
+            for jt(jm_hasMoreElements_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration)) {
+                l_key = jm_nextElement_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration)
                 if (jexc != 0) {
     break
     }
-                jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO(l_currentHashtable, l_key))
+                jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO__xAny(l_currentHashtable, l_key))
                 if (jexc != 0) {
     break
     }

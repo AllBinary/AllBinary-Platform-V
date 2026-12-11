@@ -51,7 +51,7 @@ fn GameDifficultyOptions__init_5(this i64, p_commandListener i64, p_title i64, p
         if (jexc != 0) {
     return 0
     }
-        jm_initCommands_1__hO(this, l_commandListener)
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
         if (jexc != 0) {
     return 0
     }
@@ -117,7 +117,7 @@ fn GameDifficultyOptions__m_initCommands_1__pO(this i64, p_cmdListener i64) i64 
         if (jexc != 0) {
     return 0
     }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if (jexc != 0) {
     return 0
     }
@@ -142,7 +142,7 @@ fn GameDifficultyOptions__m_add_3__pOSI(this i64, p_list i64, p_name i64, p_opti
     mut l_list := i64(p_list)
     mut l_name := i64(p_name)
     mut l_option := i64(p_option)
-        mut l_choiceGroup := i64(jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option))
+        mut l_choiceGroup := i64(jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option))
         if (jexc != 0) {
     return 0
     }

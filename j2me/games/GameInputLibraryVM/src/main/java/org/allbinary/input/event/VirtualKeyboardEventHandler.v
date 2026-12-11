@@ -71,7 +71,7 @@ fn VirtualKeyboardEventHandler__m_process_2__pOO(this i64, p_eventObject i64, p_
     mut l_eventObject := i64(p_eventObject)
     mut l_eventListenerInterface := i64(p_eventListenerInterface)
         mut l_virtualKeyboardEventListenerInterface := i64(l_eventListenerInterface)
-        jm_onVirtualKeyboardEvent_1__hO(l_virtualKeyboardEventListenerInterface, l_eventObject)
+        jm_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent(l_virtualKeyboardEventListenerInterface, l_eventObject)
         if (jexc != 0) {
     return 0
     }

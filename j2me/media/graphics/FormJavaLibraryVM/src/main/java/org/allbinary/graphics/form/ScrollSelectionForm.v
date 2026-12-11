@@ -118,7 +118,7 @@ fn ScrollSelectionForm__s_createForm_6__pSAOIOO(p_title i64, p_items i64, p_form
                 if (jexc != 0) {
     break
     }
-                jm_putF_3__hSOS(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings))
+                jm_putF_3__hSOS__xString_LogUtil_String(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings))
                 if (jexc != 0) {
     break
     }
@@ -203,7 +203,7 @@ fn ScrollSelectionForm__new_7(p_title i64, p_items i64, p_formPaintableFactory i
 fn ScrollSelectionForm__m_init_2__pOO(this i64, p_rectangle i64, p_formType i64) i64 {
     mut l_rectangle := i64(p_rectangle)
     mut l_formType := i64(p_formType)
-        PaintableForm__m_init_2__hOO(this, l_rectangle, l_formType)
+        PaintableForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
         if (jexc != 0) {
     return 0
     }
@@ -291,22 +291,22 @@ fn ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII(this i64, 
     mut l_item := i64(p_item)
     mut l_dx := i64(p_dx)
     mut l_dy := i64(p_dy)
-        return ji(l_dx + jm_getDiffX_1__hO(this, l_item))
+        return ji(l_dx + jm_getDiffX_1__hO__xABCustomItem(this, l_item))
 }
 fn ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII(this i64, p_index i64, p_item i64, p_dx i64, p_dy i64) i64 {
     mut l_index := i64(p_index)
     mut l_item := i64(p_item)
     mut l_dx := i64(p_dx)
     mut l_dy := i64(p_dy)
-        return ji(l_dx + jm_getDiffX_1__hO(this, l_item))
+        return ji(l_dx + jm_getDiffX_1__hO__xABCustomItem(this, l_item))
 }
 fn ScrollSelectionForm__m_append_1__pO(this i64, p_item i64) i64 {
     mut l_item := i64(p_item)
-        return PaintableForm__m_append_1__hO(this, l_item)
+        return PaintableForm__m_append_1__hO__xABCustomItem(this, l_item)
 }
 fn ScrollSelectionForm__m_getSelectedItem_1__pO(this i64, p_point i64) i64 {
     mut l_point := i64(p_point)
-        mut l_index := i64(jm_getSelectedIndexForPoint_1__hO(this, l_point))
+        mut l_index := i64(jm_getSelectedIndexForPoint_1__hO__xGPoint(this, l_point))
         if (jexc != 0) {
     return 0
     }
@@ -433,7 +433,7 @@ fn ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(this i64, p_point i64) 
             if (jexc != 0) {
     break
     }
-            l_diffX = jm_getDx_4__hIOII(ScrollSelectionForm__uget_formTypeItemIndexDx(this), l_index, l_item, l_dx, l_dy)
+            l_diffX = jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollSelectionForm__uget_formTypeItemIndexDx(this), l_index, l_item, l_dx, l_dy)
             if (jexc != 0) {
     break
     }
@@ -549,7 +549,7 @@ fn ScrollSelectionForm__m_processInputKey_1__pI(this i64, p_gameKeyCode i64) i64
 fn ScrollSelectionForm__m_isInForm_1__pO(this i64, p_point i64) i64 {
     mut l_point := i64(p_point)
         if jt(jm_isInside_6__hUUIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(this), ScrollSelectionForm__uget_x(this), ji(ScrollSelectionForm__uget_y(this) - ScrollSelectionForm__uget_halfBorder(this)), ji(jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this)), ji(jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this)), jm_getX_0(l_point), jm_getY_0(l_point))) {
-            jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this, ScrollSelectionForm__sget_IS_IN_FORM())
+            jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this, ScrollSelectionForm__sget_IS_IN_FORM())
             if (jexc != 0) {
     return 0
     }
@@ -563,7 +563,7 @@ fn ScrollSelectionForm__m_paintItem_5__pOIOII(this i64, p_graphics i64, p_index 
     mut l_item := i64(p_item)
     mut l_x := i64(p_x)
     mut l_y := i64(p_y)
-        jm_paintXY_3__hOII(l_item, l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(l_item, l_graphics, l_x, l_y)
         if (jexc != 0) {
     return 0
     }
@@ -584,7 +584,7 @@ fn ScrollSelectionForm__m_paintItem_5__pOIOII(this i64, p_graphics i64, p_index 
         if (jexc != 0) {
     return 0
     }
-        return jm_paint_5__hOIOII(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y)
+        return jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y)
 }
 fn ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII(this i64, p_graphics i64, p_index i64, p_item i64, p_x i64, p_y i64) i64 {
     mut l_graphics := i64(p_graphics)
@@ -596,11 +596,11 @@ fn ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII(this i64, p_graphics i64
         if (jexc != 0) {
     return 0
     }
-        jm_paintUnselected_3__hOII(l_item, l_graphics, l_x, l_y)
+        jm_paintUnselected_3__hOII__xGraphics_int_int(l_item, l_graphics, l_x, l_y)
         if (jexc != 0) {
     return 0
     }
-        return jm_paint_5__hOIOII(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y)
+        return jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y)
 }
 fn ScrollSelectionForm__m_getDiffX_1__pO(this i64, p_item i64) i64 {
     mut l_item := i64(p_item)

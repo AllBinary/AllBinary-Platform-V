@@ -62,7 +62,7 @@ fn OpenGLESImageTranslate__m_translate_4__pOODD(this i64, p_gl i64, p_openGLESIm
     mut l_openGLESImage := i64(p_openGLESImage)
     mut l_x := i64(p_x)
     mut l_y := i64(p_y)
-        jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y)
+        jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y)
         if (jexc != 0) {
     return 0
     }

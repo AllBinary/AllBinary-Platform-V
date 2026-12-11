@@ -101,7 +101,7 @@ fn CountedLayersHudPaintable__m_updateMeasurement_1__pO(this i64, p_graphics i64
 }
 fn CountedLayersHudPaintable__m_paint_1__pO(this i64, p_graphics i64) i64 {
     mut l_graphics := i64(p_graphics)
-        jm_process_1__hO(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) {
     return 0
     }
@@ -146,7 +146,7 @@ fn CountedLayersHudPaintable__m_paint_1__pO(this i64, p_graphics i64) i64 {
                 if (jexc != 0) {
     break
     }
-                jm_paint_1__hO(l_layerInterface, l_graphics)
+                jm_paint_1__hO__xGraphics(l_layerInterface, l_graphics)
                 if (jexc != 0) {
     break
     }
@@ -154,7 +154,7 @@ fn CountedLayersHudPaintable__m_paint_1__pO(this i64, p_graphics i64) i64 {
                 if (jexc != 0) {
     break
     }
-                jm_paint_1__hO(l_countedLayerInterfaceFactory, l_graphics)
+                jm_paint_1__hO__xGraphics(l_countedLayerInterfaceFactory, l_graphics)
                 if (jexc != 0) {
     break
     }

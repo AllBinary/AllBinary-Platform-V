@@ -48,7 +48,7 @@ fn TerrainPatrolAI__init_3(this i64, p_hashtable i64, p_ownerLayerInterface i64,
     return 0
     }
         TerrainPatrolAI__initFields(this)
-        jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this))
+        jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this))
         if (jexc != 0) {
     return 0
     }

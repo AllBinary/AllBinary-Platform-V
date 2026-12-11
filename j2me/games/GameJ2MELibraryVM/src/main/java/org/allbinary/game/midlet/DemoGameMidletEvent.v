@@ -49,7 +49,7 @@ fn DemoGameMidletEvent__new_2(p_anyType i64, p_demoGameMidletState i64) i64 {
 }
 fn DemoGameMidletEvent__m_init_1__pO(this i64, p_anyType i64) i64 {
     mut l_anyType := i64(p_anyType)
-        jm_setSource_1__hO(this, l_anyType)
+        jm_setSource_1__hO__xAny(this, l_anyType)
         if (jexc != 0) {
     return 0
     }

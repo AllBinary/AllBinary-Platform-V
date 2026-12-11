@@ -94,12 +94,12 @@ fn AllBinaryLayerManager__m_log_0(this i64) i64 {
 }
 fn AllBinaryLayerManager__m_append_1__pO(this i64, p_layerInterface i64) i64 {
     mut l_layerInterface := i64(p_layerInterface)
-        if jt(jnot(jm_contains_1__hO(this, l_layerInterface))) {
-            jm_appendProcessors_1__hO(this, l_layerInterface)
+        if jt(jnot(jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface))) {
+            jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface)
             if (jexc != 0) {
     return 0
     }
-            LayerManager__m_append_1__hO(this, l_layerInterface)
+            LayerManager__m_append_1__hO__xAllBinaryLayer(this, l_layerInterface)
             if (jexc != 0) {
     return 0
     }
@@ -109,12 +109,12 @@ fn AllBinaryLayerManager__m_append_1__pO(this i64, p_layerInterface i64) i64 {
 fn AllBinaryLayerManager__m_appendAt_2__pOI(this i64, p_layerInterface i64, p_index i64) i64 {
     mut l_layerInterface := i64(p_layerInterface)
     mut l_index := i64(p_index)
-        if jt(jnot(jm_contains_1__hO(this, l_layerInterface))) {
-            jm_appendProcessors_1__hO(this, l_layerInterface)
+        if jt(jnot(jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface))) {
+            jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface)
             if (jexc != 0) {
     return 0
     }
-            LayerManager__m_appendAt_2__hOI(this, l_layerInterface, l_index)
+            LayerManager__m_appendAt_2__hOI__xAllBinaryLayer_int(this, l_layerInterface, l_index)
             if (jexc != 0) {
     return 0
     }
@@ -123,7 +123,7 @@ fn AllBinaryLayerManager__m_appendAt_2__pOI(this i64, p_layerInterface i64, p_in
 }
 fn AllBinaryLayerManager__m_appendProcessors_1__pO(this i64, p_layerInterface i64) i64 {
     mut l_layerInterface := i64(p_layerInterface)
-        jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface)
+        jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface)
         if (jexc != 0) {
     return 0
     }
@@ -144,8 +144,8 @@ fn AllBinaryLayerManager__m_appendProcessors_1__pO(this i64, p_layerInterface i6
             if (jexc != 0) {
     break
     }
-            if jt(jm_isProcessorLayer_1__hO(l_layerProcessorInterface, l_layerInterface)) {
-                jm_append_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
+            if jt(jm_isProcessorLayer_1__hO__xAllBinaryLayer(l_layerProcessorInterface, l_layerInterface)) {
+                jm_append_1__hO__xAllBinaryLayer(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
                 if (jexc != 0) {
     break
     }
@@ -159,7 +159,7 @@ fn AllBinaryLayerManager__m_appendProcessors_1__pO(this i64, p_layerInterface i6
 }
 fn AllBinaryLayerManager__m_remove_1__pO(this i64, p_layerInterface i64) i64 {
     mut l_layerInterface := i64(p_layerInterface)
-        jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface)
+        jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface)
         if (jexc != 0) {
     return 0
     }
@@ -180,7 +180,7 @@ fn AllBinaryLayerManager__m_remove_1__pO(this i64, p_layerInterface i64) i64 {
             if (jexc != 0) {
     break
     }
-            jm_remove_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
+            jm_remove_1__hO__xAllBinaryLayer(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
             if (jexc != 0) {
     break
     }
@@ -189,7 +189,7 @@ fn AllBinaryLayerManager__m_remove_1__pO(this i64, p_layerInterface i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        LayerManager__m_remove_1__hO(this, l_layerInterface)
+        LayerManager__m_remove_1__hO__xAllBinaryLayer(this, l_layerInterface)
         if (jexc != 0) {
     return 0
     }

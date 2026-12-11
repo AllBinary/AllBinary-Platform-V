@@ -55,7 +55,7 @@ fn BasicPaintablesCanvas__new_4(p_cmdListener i64, p_name i64, p_allBinaryGameLa
 }
 fn BasicPaintablesCanvas__m_paint_1__pO(this i64, p_graphics i64) i64 {
     mut l_graphics := i64(p_graphics)
-        jm_paint_1__hO(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics)
         if (jexc != 0) {
     return 0
     }
@@ -74,7 +74,7 @@ fn BasicPaintablesCanvas__m_paint_1__pO(this i64, p_graphics i64) i64 {
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
-            jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics)
+            jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics)
             if (jexc != 0) {
     break
     }
@@ -83,7 +83,7 @@ fn BasicPaintablesCanvas__m_paint_1__pO(this i64, p_graphics i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+        GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
         if (jexc != 0) {
     return 0
     }

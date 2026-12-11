@@ -96,15 +96,15 @@ fn BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO(this
     mut l_magnitudeBasicDecimal := i64(p_magnitudeBasicDecimal)
     mut l_direction := i64(p_direction)
     mut l_otherDirection := i64(p_otherDirection)
-        mut l_angle := i64(jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction))
+        mut l_angle := i64(jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction))
         if (jexc != 0) {
     return 0
     }
-        mut l_otherAngle := i64(jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection))
+        mut l_otherAngle := i64(jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection))
         if (jexc != 0) {
     return 0
     }
-        jm_setVelocityWithBigDecimal_3__hOOO(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle)
+        jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle)
         if (jexc != 0) {
     return 0
     }
@@ -114,15 +114,15 @@ fn BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(this i64, p_magni
     mut l_magnitude := i64(p_magnitude)
     mut l_direction := i64(p_direction)
     mut l_otherDirection := i64(p_otherDirection)
-        mut l_angle := i64(jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction))
+        mut l_angle := i64(jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction))
         if (jexc != 0) {
     return 0
     }
-        mut l_otherAngle := i64(jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection))
+        mut l_otherAngle := i64(jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection))
         if (jexc != 0) {
     return 0
     }
-        jm_setVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle)
+        jm_setVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle)
         if (jexc != 0) {
     return 0
     }
@@ -132,15 +132,15 @@ fn BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO(this
     mut l_magnitudeBasicDecimal := i64(p_magnitudeBasicDecimal)
     mut l_direction := i64(p_direction)
     mut l_otherDirection := i64(p_otherDirection)
-        mut l_angle := i64(jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction))
+        mut l_angle := i64(jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction))
         if (jexc != 0) {
     return 0
     }
-        mut l_otherAngle := i64(jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection))
+        mut l_otherAngle := i64(jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection))
         if (jexc != 0) {
     return 0
     }
-        jm_addVelocityWithBigDecimal_3__hOOO(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle)
+        jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle)
         if (jexc != 0) {
     return 0
     }
@@ -150,15 +150,15 @@ fn BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(this i64, p_magni
     mut l_magnitude := i64(p_magnitude)
     mut l_direction := i64(p_direction)
     mut l_otherDirection := i64(p_otherDirection)
-        mut l_angle := i64(jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction))
+        mut l_angle := i64(jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction))
         if (jexc != 0) {
     return 0
     }
-        mut l_otherAngle := i64(jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection))
+        mut l_otherAngle := i64(jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection))
         if (jexc != 0) {
     return 0
     }
-        jm_addVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle)
+        jm_addVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle)
         if (jexc != 0) {
     return 0
     }
@@ -172,7 +172,7 @@ fn BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(this i64, p_magn
         if (jexc != 0) {
     return 0
     }
-        jm_setVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle)
+        jm_setVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle)
         if (jexc != 0) {
     return 0
     }
@@ -186,7 +186,7 @@ fn BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(this i64, p_magn
         if (jexc != 0) {
     return 0
     }
-        jm_addVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle)
+        jm_addVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle)
         if (jexc != 0) {
     return 0
     }

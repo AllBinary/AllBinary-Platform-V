@@ -45,7 +45,7 @@ fn ResolveCompleteMotionGestureListener__init_0(this i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0())
+        jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0())
         if (jexc != 0) {
     return 0
     }
@@ -89,12 +89,12 @@ fn ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(this i
             if (jexc != 0) {
     break
     }
-            if jt(jb(jm_isMotionGestureArrayEquals_1__hO(l_association, l_list) == 1)) {
+            if jt(jb(jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(l_association, l_list) == 1)) {
                 mut l_completeMotionGestureInputEvent := i64(jm_getCommandAction_0(l_association))
                 if (jexc != 0) {
     break
     }
-                jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent)
+                jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent)
                 if (jexc != 0) {
     break
     }

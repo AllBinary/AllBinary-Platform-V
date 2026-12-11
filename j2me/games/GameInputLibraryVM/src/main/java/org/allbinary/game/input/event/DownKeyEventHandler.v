@@ -115,7 +115,7 @@ fn DownKeyEventHandler__m_removeAllListeners_0(this i64) i64 {
 }
 fn DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this i64, p_eventListenerInterface i64) i64 {
     mut l_eventListenerInterface := i64(p_eventListenerInterface)
-        DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface)
+        DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if (jexc != 0) {
     return 0
     }
@@ -130,7 +130,7 @@ fn DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this i64, p_eventLi
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
-            jm_removeListenerSingleThreaded_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+            jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
             if (jexc != 0) {
     break
     }
@@ -143,7 +143,7 @@ fn DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this i64, p_eventLi
 }
 fn DownKeyEventHandler__m_removeListener_1__pO(this i64, p_eventListenerInterface i64) i64 {
     mut l_eventListenerInterface := i64(p_eventListenerInterface)
-        DownKeyEventHandlerBase__m_removeListener_1__hO(this, l_eventListenerInterface)
+        DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if (jexc != 0) {
     return 0
     }
@@ -158,7 +158,7 @@ fn DownKeyEventHandler__m_removeListener_1__pO(this i64, p_eventListenerInterfac
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
-            jm_removeListener_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+            jm_removeListener_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
             if (jexc != 0) {
     break
     }

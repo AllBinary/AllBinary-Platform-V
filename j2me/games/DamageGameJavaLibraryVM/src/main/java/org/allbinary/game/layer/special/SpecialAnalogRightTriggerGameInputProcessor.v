@@ -48,7 +48,7 @@ fn SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI(this i64
     mut l_allbinaryLayerManager := i64(p_allbinaryLayerManager)
     mut l_gameKeyEvent := i64(p_gameKeyEvent)
     mut l_yAnalogValue := i64(p_yAnalogValue)
-        jm_rightTrigger_3__hOOI(SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue)
+        jm_rightTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int(SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue)
         if (jexc != 0) {
     return 0
     }

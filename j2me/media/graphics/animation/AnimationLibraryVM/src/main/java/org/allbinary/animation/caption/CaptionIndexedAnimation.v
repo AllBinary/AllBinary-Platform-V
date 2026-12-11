@@ -132,11 +132,11 @@ fn CaptionIndexedAnimation__m_paintXY_3__pOII(this i64, p_graphics i64, p_x i64,
     mut l_graphics := i64(p_graphics)
     mut l_x := i64(p_x)
     mut l_y := i64(p_y)
-        jm_paintXY_3__hOII(CaptionIndexedAnimation__uget_animationInterface(this), l_graphics, ji(l_x + CaptionIndexedAnimation__uget_captionDx(this)), ji(l_y + CaptionIndexedAnimation__uget_captionDy(this)))
+        jm_paintXY_3__hOII__xGraphics_int_int(CaptionIndexedAnimation__uget_animationInterface(this), l_graphics, ji(l_x + CaptionIndexedAnimation__uget_captionDx(this)), ji(l_y + CaptionIndexedAnimation__uget_captionDy(this)))
         if (jexc != 0) {
     return 0
     }
-        jm_paintXY_3__hOII(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this), l_graphics, ji(ji(l_x + CaptionIndexedAnimation__uget_captionDx(this)) + CaptionIndexedAnimation__uget_dx(this)), ji(ji(l_y + CaptionIndexedAnimation__uget_captionDy(this)) + CaptionIndexedAnimation__uget_dy(this)))
+        jm_paintXY_3__hOII__xGraphics_int_int(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this), l_graphics, ji(ji(l_x + CaptionIndexedAnimation__uget_captionDx(this)) + CaptionIndexedAnimation__uget_dx(this)), ji(ji(l_y + CaptionIndexedAnimation__uget_captionDy(this)) + CaptionIndexedAnimation__uget_dy(this)))
         if (jexc != 0) {
     return 0
     }
@@ -147,11 +147,11 @@ fn CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII(this i64, p_graphics i64, 
     mut l_x := i64(p_x)
     mut l_y := i64(p_y)
     mut l_z := i64(p_z)
-        jm_paintThreedXYZ_4__hOIII(CaptionIndexedAnimation__uget_animationInterface(this), l_graphics, ji(l_x + CaptionIndexedAnimation__uget_captionDx(this)), ji(l_y + CaptionIndexedAnimation__uget_captionDy(this)), l_z)
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(CaptionIndexedAnimation__uget_animationInterface(this), l_graphics, ji(l_x + CaptionIndexedAnimation__uget_captionDx(this)), ji(l_y + CaptionIndexedAnimation__uget_captionDy(this)), l_z)
         if (jexc != 0) {
     return 0
     }
-        jm_paintThreedXYZ_4__hOIII(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this), l_graphics, ji(ji(l_x + CaptionIndexedAnimation__uget_captionDx(this)) + CaptionIndexedAnimation__uget_dx(this)), ji(ji(l_y + CaptionIndexedAnimation__uget_captionDy(this)) + CaptionIndexedAnimation__uget_dy(this)), l_z)
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this), l_graphics, ji(ji(l_x + CaptionIndexedAnimation__uget_captionDx(this)) + CaptionIndexedAnimation__uget_dx(this)), ji(ji(l_y + CaptionIndexedAnimation__uget_captionDy(this)) + CaptionIndexedAnimation__uget_dy(this)), l_z)
         if (jexc != 0) {
     return 0
     }

@@ -77,11 +77,11 @@ fn NumberStringHud__m_updateMeasurement_1__pO(this i64, p_graphics i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        NumberStringHud__uset_offset(this, ji(jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO(l_font)))
+        NumberStringHud__uset_offset(this, ji(jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)))
         if (jexc != 0) {
     return 0
     }
-        BasicHud__m_updateMeasurement_1__hO(this, l_graphics)
+        BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if (jexc != 0) {
     return 0
     }
@@ -134,7 +134,7 @@ fn NumberStringHud__m_paintXY_3__pOII(this i64, p_graphics i64, p_x i64, p_y i64
     mut l_graphics := i64(p_graphics)
     mut l_x := i64(p_x)
     mut l_y := i64(p_y)
-        jm_process_1__hO(NumberStringHud__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(NumberStringHud__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) {
     return 0
     }

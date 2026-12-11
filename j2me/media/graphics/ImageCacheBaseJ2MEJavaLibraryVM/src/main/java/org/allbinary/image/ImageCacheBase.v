@@ -126,7 +126,7 @@ fn ImageCacheBase__new_0() i64 {
 }
 fn ImageCacheBase__m_getImage_1__pO(this i64, p_resourceId i64) i64 {
     mut l_resourceId := i64(p_resourceId)
-        mut l_imageCanBeNull := i64(jm_get_1__hO(ImageCacheBase__uget_hashtable(this), l_resourceId))
+        mut l_imageCanBeNull := i64(jm_get_1__hO__xAny(ImageCacheBase__uget_hashtable(this), l_resourceId))
         if (jexc != 0) {
     return 0
     }
@@ -235,7 +235,7 @@ fn ImageCacheBase__m_createImage_3__pSII(this i64, p_caller i64, p_width i64, p_
 fn ImageCacheBase__m_createImageFromInputStream_2__pOO(this i64, p_key i64, p_inputStream i64) i64 {
     mut l_key := i64(p_key)
     mut l_inputStream := i64(p_inputStream)
-        return jm_createImageFromInputStream_2__hOO(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream)
+        return jm_createImageFromInputStream_2__hOO__xAny_InputStream(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream)
 }
 fn ImageCacheBase__m_toString_0(this i64) i64 {
         mut l_stringBuffer := i64(StringMaker__new_0())

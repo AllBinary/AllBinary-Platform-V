@@ -71,7 +71,7 @@ fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0() i64
 }
 fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO(this i64, p_hashtable i64) i64 {
     mut l_hashtable := i64(p_hashtable)
-        mut l_typeInteger := i64(jm_get_1__hO(l_hashtable, BasicAI__sget_ID()))
+        mut l_typeInteger := i64(jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_ID()))
         if (jexc != 0) {
     return 0
     }
@@ -87,7 +87,7 @@ fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromColl
 }
 fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO(this i64, p_artificialIntelligenceInterfaceFactoryInterface i64) i64 {
     mut l_artificialIntelligenceInterfaceFactoryInterface := i64(p_artificialIntelligenceInterfaceFactoryInterface)
-        jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface)
+        jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface)
         if (jexc != 0) {
     return 0
     }

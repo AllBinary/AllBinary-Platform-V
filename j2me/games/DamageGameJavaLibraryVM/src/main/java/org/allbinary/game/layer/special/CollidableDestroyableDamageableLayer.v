@@ -131,7 +131,7 @@ fn CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(this i64, p_x
 }
 fn CollidableDestroyableDamageableLayer__m_paint_1__pO(this i64, p_graphics i64) i64 {
     mut l_graphics := i64(p_graphics)
-        CollidableCompositeLayer__m_paint_1__hO(this, l_graphics)
+        CollidableCompositeLayer__m_paint_1__hO__xGraphics(this, l_graphics)
         if (jexc != 0) {
     return 0
     }
@@ -310,7 +310,7 @@ fn CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this i64, p_stri
         if (jexc != 0) {
     return 0
     }
-        CollidableCompositeLayer__m_toStringAppend_1__hO(this, l_stringBuffer)
+        CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
         if (jexc != 0) {
     return 0
     }
@@ -416,7 +416,7 @@ fn CollidableDestroyableDamageableLayer__m_toString_0(this i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        jm_toStringAppend_1__hO(this, l_stringBuffer)
+        jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
         if (jexc != 0) {
     return 0
     }

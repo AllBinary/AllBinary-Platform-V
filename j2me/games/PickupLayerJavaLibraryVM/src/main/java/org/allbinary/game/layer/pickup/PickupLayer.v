@@ -60,7 +60,7 @@ fn PickupLayer__init_7(this i64, p_name i64, p_remoteInfo i64, p_total i64, p_pi
         if (jexc != 0) {
     return 0
     }
-        jm_init_2__hOO(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface)
+        jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface)
         if (jexc != 0) {
     return 0
     }
@@ -110,7 +110,7 @@ fn PickupLayer__m_paint_1__pO(this i64, p_graphics i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        jm_paintXY_3__hOII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
+        jm_paintXY_3__hOII__xGraphics_int_int(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
         if (jexc != 0) {
     return 0
     }
@@ -130,7 +130,7 @@ fn PickupLayer__m_paintThreed_1__pO(this i64, p_graphics i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        jm_paintThreedXYZ_4__hOIII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3)
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3)
         if (jexc != 0) {
     return 0
     }
@@ -172,7 +172,7 @@ fn PickupLayer__m_getDamage_1__pI(this i64, p_damageType i64) i64 {
 fn PickupLayer__m_set_1__pO(this i64, p_gl i64) i64 {
     mut l_gl := i64(p_gl)
         mut l_openGLSurfaceChangedInterface := i64(PickupLayer__uget_animationInterface(this))
-        jm_set_1__hO(l_openGLSurfaceChangedInterface, l_gl)
+        jm_set_1__hO__xGL(l_openGLSurfaceChangedInterface, l_gl)
         if (jexc != 0) {
     return 0
     }

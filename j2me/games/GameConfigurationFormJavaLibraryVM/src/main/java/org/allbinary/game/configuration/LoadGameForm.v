@@ -49,7 +49,7 @@ fn LoadGameForm__init_4(this i64, p_commandListener i64, p_title i64, p_backgrou
         if (jexc != 0) {
     return 0
     }
-        jm_initCommands_1__hO(this, l_commandListener)
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
         if (jexc != 0) {
     return 0
     }
@@ -86,7 +86,7 @@ fn LoadGameForm__m_initCommands_1__pO(this i64, p_cmdListener i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if (jexc != 0) {
     return 0
     }
@@ -102,7 +102,7 @@ fn LoadGameForm__m_update_0(this i64) i64 {
     return 0
     }
         if jt(jb(jm_size_0(l_list) > 0)) {
-            jm_add_3__hOSI(this, l_list, jr_str('Select A Saved Game'), Choice__sget_EXCLUSIVE())
+            jm_add_3__hOSI__xBasicArrayList_String_int(this, l_list, jr_str('Select A Saved Game'), Choice__sget_EXCLUSIVE())
             if (jexc != 0) {
     return 0
     }
@@ -124,7 +124,7 @@ fn LoadGameForm__m_add_3__pOSI(this i64, p_list i64, p_name i64, p_option i64) i
     mut l_list := i64(p_list)
     mut l_name := i64(p_name)
     mut l_option := i64(p_option)
-        mut l_choiceGroup := i64(jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option))
+        mut l_choiceGroup := i64(jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option))
         if (jexc != 0) {
     return 0
     }
@@ -156,12 +156,12 @@ fn LoadGameForm__m_getChoiceGroup_3__pOSI(this i64, p_list i64, p_name i64, p_op
     }
         {
             mut l_index := i64(0)
-            mut jfirst_N80747 := true
+            mut jfirst_N81117 := true
             for {
-                if (!jfirst_N80747) {
+                if (!jfirst_N81117) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N80747 = false
+                jfirst_N81117 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

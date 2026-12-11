@@ -100,7 +100,7 @@ fn RecordStoreHighScores__s_getInstance_6__pOOSSSO(p_abeClientInformation i64, p
     mut l_heading := i64(p_heading)
     mut l_columnTwoHeading := i64(p_columnTwoHeading)
     mut l_recordComparatorInterface := i64(p_recordComparatorInterface)
-        mut l_highScoresCanBeNull := i64(jm_get_1__hO(RecordStoreHighScores__sget_hashTable(), l_highScoreName))
+        mut l_highScoresCanBeNull := i64(jm_get_1__hO__xAny(RecordStoreHighScores__sget_hashTable(), l_highScoreName))
         if (jexc != 0) {
     return 0
     }
@@ -109,7 +109,7 @@ fn RecordStoreHighScores__s_getInstance_6__pOOSSSO(p_abeClientInformation i64, p
             if (jexc != 0) {
     return 0
     }
-            jm_put_2__hSO(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores)
+            jm_put_2__hSO__xString_HighScores(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores)
             if (jexc != 0) {
     return 0
     }
@@ -119,7 +119,7 @@ fn RecordStoreHighScores__s_getInstance_6__pOOSSSO(p_abeClientInformation i64, p
 }
 fn RecordStoreHighScores__m_getRecordId_1__pO(this i64, p_abeClientInformation i64) i64 {
     mut l_abeClientInformation := i64(p_abeClientInformation)
-        return jm_getRecordId_2__hOS(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))))
+        return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))))
 }
 fn RecordStoreHighScores__m_addHighScore_1__pO(this i64, p_newHighScore i64) i64 {
     mut l_newHighScore := i64(p_newHighScore)
@@ -239,7 +239,7 @@ fn RecordStoreHighScores__m_removeLowestHighScore_0(this i64) i64 {
                 if (jexc != 0) {
     break
     }
-                l_recordAsBytes = jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
+                l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
                 if (jexc != 0) {
     break
     }
@@ -342,7 +342,7 @@ fn RecordStoreHighScores__m_load_0(this i64) i64 {
             if (jexc != 0) {
     break
     }
-            jm_setList_1__hO(this, BasicArrayListD__new_0())
+            jm_setList_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0())
             if (jexc != 0) {
     break
     }
@@ -358,7 +358,7 @@ fn RecordStoreHighScores__m_load_0(this i64) i64 {
                 if (jexc != 0) {
     break
     }
-                l_recordAsBytes = jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
+                l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
                 if (jexc != 0) {
     break
     }
@@ -417,7 +417,7 @@ fn RecordStoreHighScores__m_load_0(this i64) i64 {
                         if (jexc != 0) {
     break
     }
-                        jm_addAt_2__hIO(l_list, l_lastIndex, l_newHighScore)
+                        jm_addAt_2__hIO__xint_HighScore(l_list, l_lastIndex, l_newHighScore)
                         if (jexc != 0) {
     break
     }

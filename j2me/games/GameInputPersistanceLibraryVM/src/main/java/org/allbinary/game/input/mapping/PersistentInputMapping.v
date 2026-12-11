@@ -113,7 +113,7 @@ fn PersistentInputMapping__m_setDefault_1__pO(this i64, p_abeClientInformation i
         if (jexc != 0) {
     return 0
     }
-        jm_save_1__hO(this, l_abeClientInformation)
+        jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         if (jexc != 0) {
     return 0
     }
@@ -121,11 +121,11 @@ fn PersistentInputMapping__m_setDefault_1__pO(this i64, p_abeClientInformation i
 }
 fn PersistentInputMapping__m_update_1__pO(this i64, p_abeClientInformation i64) i64 {
     mut l_abeClientInformation := i64(p_abeClientInformation)
-        jm_deleteAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+        jm_deleteAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
         if (jexc != 0) {
     return 0
     }
-        jm_save_1__hO(this, l_abeClientInformation)
+        jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         if (jexc != 0) {
     return 0
     }
@@ -156,7 +156,7 @@ fn PersistentInputMapping__m_init_1__pO(this i64, p_abeClientInformation i64) i6
     return 0
     }
         for {
-            jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+            jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
             if (jexc != 0) {
     break
     }
@@ -169,15 +169,15 @@ fn PersistentInputMapping__m_init_1__pO(this i64, p_abeClientInformation i64) i6
             if (jexc != 0) {
     return 0
     }
-            jm_deleteRecoreStore_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+            jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
             if (jexc != 0) {
     return 0
     }
-            jm_setDefault_1__hO(this, l_abeClientInformation)
+            jm_setDefault_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
             if (jexc != 0) {
     return 0
     }
-            jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+            jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
             if (jexc != 0) {
     return 0
     }
@@ -217,17 +217,17 @@ fn PersistentInputMapping__m_init_1__pO(this i64, p_abeClientInformation i64) i6
             if (jexc != 0) {
     break
     }
-            for jt(jm_hasMoreElements_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)) {
-                l_mappedToInput = jm_nextElement_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)
+            for jt(jm_hasMoreElements_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)) {
+                l_mappedToInput = jm_nextElement_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)
                 if (jexc != 0) {
     break
     }
-                l_gameActionInput = jm_get_1__hO(l_hashtable, l_mappedToInput)
+                l_gameActionInput = jm_get_1__hO__xInput(l_hashtable, l_mappedToInput)
                 if (jexc != 0) {
     break
     }
                 l_totalMappedTo = ji(l_totalMappedTo + 1)
-                jm_add_2__hOO(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput)
+                jm_add_2__hOO__xInput_Input(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput)
                 if (jexc != 0) {
     break
     }

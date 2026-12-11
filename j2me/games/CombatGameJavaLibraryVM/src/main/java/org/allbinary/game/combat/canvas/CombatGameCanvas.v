@@ -76,7 +76,7 @@ fn CombatGameCanvas__m_initApp_1__pO(this i64, p_abeClientInformation i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        AllBinaryGameCanvas__m_initApp_1__hO(this, l_abeClientInformation)
+        AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         if (jexc != 0) {
     return 0
     }

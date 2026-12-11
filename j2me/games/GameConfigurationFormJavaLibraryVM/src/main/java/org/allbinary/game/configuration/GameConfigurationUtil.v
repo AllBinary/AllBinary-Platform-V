@@ -85,7 +85,7 @@ fn GameConfigurationUtil__s_getInstance_0() i64 {
 fn GameConfigurationUtil__m_change_2__pOO(this i64, p_gameOptionsForm i64, p_gauge i64) i64 {
     mut l_gameOptionsForm := i64(p_gameOptionsForm)
     mut l_gauge := i64(p_gauge)
-        jm_update_1__hO(this, l_gauge)
+        jm_update_1__hO__xGameConfigurationGauge(this, l_gauge)
         if (jexc != 0) {
     return 0
     }
@@ -97,7 +97,7 @@ fn GameConfigurationUtil__m_change_2__pOO(this i64, p_gameOptionsForm i64, p_gau
         if (jexc != 0) {
     return 0
     }
-        jm_updateChallange_2__hOO(this, l_gameOptionsForm, l_gameConfiguration)
+        jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(this, l_gameOptionsForm, l_gameConfiguration)
         if (jexc != 0) {
     return 0
     }
@@ -153,7 +153,7 @@ fn GameConfigurationUtil__m_update_1__pO(this i64, p_gauge i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        jm_setValue_1__hO(l_gameConfiguration, l_value)
+        jm_setValue_1__hO__xInteger(l_gameConfiguration, l_value)
         if (jexc != 0) {
     return 0
     }
@@ -241,12 +241,12 @@ fn GameConfigurationUtil__m_updateChallange_2__pOO(this i64, p_gameOptionsForm i
     }
             {
                 mut l_index := i64(0)
-                mut jfirst_N79827 := true
+                mut jfirst_N80197 := true
                 for {
-                    if (!jfirst_N79827) {
+                    if (!jfirst_N80197) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N79827 = false
+                    jfirst_N80197 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }

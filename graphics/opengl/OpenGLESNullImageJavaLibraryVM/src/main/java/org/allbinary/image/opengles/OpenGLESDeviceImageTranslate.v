@@ -64,7 +64,7 @@ fn OpenGLESDeviceImageTranslate__m_translate_4__pOODD(this i64, p_gl i64, p_open
     mut l_openGLESImage := i64(p_openGLESImage)
     mut l_x := i64(p_x)
     mut l_y := i64(p_y)
-        jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, jd2f(jd(jf(OpenGLESDeviceImageTranslate__uget_translateX(this)) + jf((jd2f(jd(jf(jgetf_scaleX(jgetf_openGLESImageProperties(l_openGLESImage))) * jf(l_x))))))), jd2f(jd(jf(OpenGLESDeviceImageTranslate__uget_translateY(this)) + jf((jd2f(jd(jf(jgetf_scaleY(jgetf_openGLESImageProperties(l_openGLESImage))) * jf(l_y))))))))
+        jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage), l_gl, jd2f(jd(jf(OpenGLESDeviceImageTranslate__uget_translateX(this)) + jf((jd2f(jd(jf(jgetf_scaleX(jgetf_openGLESImageProperties(l_openGLESImage))) * jf(l_x))))))), jd2f(jd(jf(OpenGLESDeviceImageTranslate__uget_translateY(this)) + jf((jd2f(jd(jf(jgetf_scaleY(jgetf_openGLESImageProperties(l_openGLESImage))) * jf(l_y))))))))
         if (jexc != 0) {
     return 0
     }
@@ -73,7 +73,7 @@ fn OpenGLESDeviceImageTranslate__m_translate_4__pOODD(this i64, p_gl i64, p_open
 fn OpenGLESDeviceImageTranslate__m_translate2_2__pOO(this i64, p_gl i64, p_openGLESImage i64) i64 {
     mut l_gl := i64(p_gl)
     mut l_openGLESImage := i64(p_openGLESImage)
-        jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, OpenGLESDeviceImageTranslate__uget_translateX2(this), OpenGLESDeviceImageTranslate__uget_translateY2(this))
+        jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage), l_gl, OpenGLESDeviceImageTranslate__uget_translateX2(this), OpenGLESDeviceImageTranslate__uget_translateY2(this))
         if (jexc != 0) {
     return 0
     }

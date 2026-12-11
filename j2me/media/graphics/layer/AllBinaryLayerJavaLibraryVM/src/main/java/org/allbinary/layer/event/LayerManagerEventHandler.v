@@ -73,8 +73,8 @@ fn LayerManagerEventHandler__new_0() i64 {
 }
 fn LayerManagerEventHandler__m_addListener_1__pO(this i64, p_layerManagerEventListener i64) i64 {
     mut l_layerManagerEventListener := i64(p_layerManagerEventListener)
-        if jt(jnot(jm_contains_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))) {
-            jm_add_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)
+        if jt(jnot(jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))) {
+            jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)
             if (jexc != 0) {
     return 0
     }
@@ -94,11 +94,11 @@ fn LayerManagerEventHandler__m_removeAllListeners_0(this i64) i64 {
 }
 fn LayerManagerEventHandler__m_removeListener_1__pO(this i64, p_eventListenerInterface i64) i64 {
     mut l_eventListenerInterface := i64(p_eventListenerInterface)
-        jm_remove_1__hO(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface)
+        jm_remove_1__hO__xEventListenerInterface(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface)
         if (jexc != 0) {
     return 0
     }
-        BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+        BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if (jexc != 0) {
     return 0
     }
@@ -119,7 +119,7 @@ fn LayerManagerEventHandler__m_fireEvent_1__pO(this i64, p_eventObject i64) i64 
                 if (jexc != 0) {
     break
     }
-                jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject)
+                jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject)
                 if (jexc != 0) {
     break
     }
@@ -141,7 +141,7 @@ fn LayerManagerEventHandler__m_fireEvent_1__pO(this i64, p_eventObject i64) i64 
         if (jexc != 0) {
     return 0
     }
-        BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+        BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
         if (jexc != 0) {
     return 0
     }
@@ -162,7 +162,7 @@ fn LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this i64, p_eventObject i64
                 if (jexc != 0) {
     break
     }
-                jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject)
+                jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject)
                 if (jexc != 0) {
     break
     }
@@ -195,7 +195,7 @@ fn LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this i64, p_eventObject i64
     break
     }
                 l_layerManagerEventListenerInterface = (l_eventListenerInterface)
-                jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject)
+                jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject)
                 if (jexc != 0) {
     break
     }
@@ -223,7 +223,7 @@ fn LayerManagerEventHandler__m_process_2__pOO(this i64, p_eventObject i64, p_eve
     mut l_eventObject := i64(p_eventObject)
     mut l_eventListenerInterface := i64(p_eventListenerInterface)
         mut l_layerManagerEventListenerInterface := i64((l_eventListenerInterface))
-        jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject)
+        jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject)
         if (jexc != 0) {
     return 0
     }

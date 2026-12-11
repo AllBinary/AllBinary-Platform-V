@@ -127,7 +127,7 @@ fn DiveAndDirectionalTrackingAI__m_processAI_1__pO(this i64, p_allBinaryLayerMan
     }
         }
         if jt(jnot(DiveAndDirectionalTrackingAI__uget_diveP(this))) {
-            jm_target_1__hO(this, l_allBinaryLayerManager)
+            jm_target_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
             if (jexc != 0) {
     return 0
     }
@@ -239,7 +239,7 @@ fn DiveAndDirectionalTrackingAI__m_target_1__pO(this i64, p_allBinaryLayerManage
     return 0
     }
             } else {
-                jm_processAI_1__hO(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager)
+                jm_processAI_1__hO__xAllBinaryLayerManager(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager)
                 if (jexc != 0) {
     return 0
     }
@@ -439,7 +439,7 @@ fn DiveAndDirectionalTrackingAI__m_onEvent_1__pO(this i64, p_eventObject i64) i6
 }
 fn DiveAndDirectionalTrackingAI__m_onMovement_1__pO(this i64, p_trackingEvent i64) i64 {
     mut l_trackingEvent := i64(p_trackingEvent)
-        jm_add_1__hO(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent)
+        jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent)
         if (jexc != 0) {
     return 0
     }

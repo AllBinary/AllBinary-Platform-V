@@ -54,11 +54,11 @@ fn PlayerGameInput__new_3(p_gameKeyEventList i64, p_removalGameKeyEventList i64,
 }
 fn PlayerGameInput__m_onPressGameKeyEvent_1__pO(this i64, p_gameKeyEvent i64) i64 {
     mut l_gameKeyEvent := i64(p_gameKeyEvent)
-        jm_add_1__hO(this, l_gameKeyEvent)
+        jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if (jexc != 0) {
     return 0
     }
-        jm_addForRemoval_1__hO(this, l_gameKeyEvent)
+        jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if (jexc != 0) {
     return 0
     }
@@ -66,7 +66,7 @@ fn PlayerGameInput__m_onPressGameKeyEvent_1__pO(this i64, p_gameKeyEvent i64) i6
 }
 fn PlayerGameInput__m_onDownGameKeyEvent_1__pO(this i64, p_gameKeyEvent i64) i64 {
     mut l_gameKeyEvent := i64(p_gameKeyEvent)
-        jm_add_1__hO(this, l_gameKeyEvent)
+        jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if (jexc != 0) {
     return 0
     }
@@ -74,11 +74,11 @@ fn PlayerGameInput__m_onDownGameKeyEvent_1__pO(this i64, p_gameKeyEvent i64) i64
 }
 fn PlayerGameInput__m_onDownKeyEvent_1__pO(this i64, p_gameKeyEvent i64) i64 {
     mut l_gameKeyEvent := i64(p_gameKeyEvent)
-        jm_add_1__hO(this, l_gameKeyEvent)
+        jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if (jexc != 0) {
     return 0
     }
-        jm_addForRemoval_1__hO(this, l_gameKeyEvent)
+        jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if (jexc != 0) {
     return 0
     }
@@ -94,7 +94,7 @@ fn PlayerGameInput__m_onDownKey_1__pO(this i64, p_gameKeyEvent i64) i64 {
 }
 fn PlayerGameInput__m_onUpGameKeyEvent_1__pO(this i64, p_gameKeyEvent i64) i64 {
     mut l_gameKeyEvent := i64(p_gameKeyEvent)
-        jm_addForRemoval_1__hO(this, l_gameKeyEvent)
+        jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if (jexc != 0) {
     return 0
     }

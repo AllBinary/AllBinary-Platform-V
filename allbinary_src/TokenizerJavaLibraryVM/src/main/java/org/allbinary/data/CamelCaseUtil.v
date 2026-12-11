@@ -81,7 +81,7 @@ fn CamelCaseUtil__m_getAsCamelCase_2__pSO(this i64, p_string i64, p_stringBuilde
         if (jexc != 0) {
     return 0
     }
-        jm_getTokensFromString_2__hSO(l_tokenizer, l_string, l_list)
+        jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_tokenizer, l_string, l_list)
         if (jexc != 0) {
     return 0
     }

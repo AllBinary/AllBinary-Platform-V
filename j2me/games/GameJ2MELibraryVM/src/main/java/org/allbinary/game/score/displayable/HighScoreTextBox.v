@@ -101,7 +101,7 @@ fn HighScoreTextBox__m_initCommands_1__pO(this i64, p_cmdListener i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if (jexc != 0) {
     return 0
     }
@@ -178,11 +178,11 @@ fn HighScoreTextBox__m_update_0(this i64) i64 {
 }
 fn HighScoreTextBox__m_paint_1__pO(this i64, p_graphics i64) i64 {
     mut l_graphics := i64(p_graphics)
-        CustomTextBox__m_paint_1__hO(this, l_graphics)
+        CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics)
         if (jexc != 0) {
     return 0
     }
-        jm_paint_1__hO(HighScoreTextBox__uget_paintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(HighScoreTextBox__uget_paintable(this), l_graphics)
         if (jexc != 0) {
     return 0
     }

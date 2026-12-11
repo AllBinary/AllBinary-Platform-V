@@ -158,8 +158,8 @@ fn GameFeatureUtil__m_setDefault_1__pO(this i64, p_choiceGroup i64) i64 {
             if (jexc != 0) {
     break
     }
-            if jt(jm_isDefault_1__hO(l_features, l_gameFeature)) {
-                jm_add_1__hO(l_features, l_gameFeature)
+            if jt(jm_isDefault_1__hO__xFeature(l_features, l_gameFeature)) {
+                jm_add_1__hO__xFeature(l_features, l_gameFeature)
                 if (jexc != 0) {
     break
     }
@@ -168,7 +168,7 @@ fn GameFeatureUtil__m_setDefault_1__pO(this i64, p_choiceGroup i64) i64 {
     break
     }
             } else {
-                jm_remove_1__hO(l_features, l_gameFeature)
+                jm_remove_1__hO__xFeature(l_features, l_gameFeature)
                 if (jexc != 0) {
     break
     }
@@ -264,13 +264,13 @@ fn GameFeatureUtil__m_updateMultiple_1__pO(this i64, p_choiceGroup i64) i64 {
             if (jexc != 0) {
     break
     }
-            if jt(jb(jt(jnot(l_isSelected)) && jt(jm_isFeature_1__hO(l_features, l_gameFeature)))) {
-                jm_remove_1__hO(l_features, l_gameFeature)
+            if jt(jb(jt(jnot(l_isSelected)) && jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)))) {
+                jm_remove_1__hO__xFeature(l_features, l_gameFeature)
                 if (jexc != 0) {
     break
     }
-            } else if jt(jb(jt(l_isSelected) && jt(jnot(jm_isFeature_1__hO(l_features, l_gameFeature))))) {
-                jm_add_1__hO(l_features, l_gameFeature)
+            } else if jt(jb(jt(l_isSelected) && jt(jnot(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature))))) {
+                jm_add_1__hO__xFeature(l_features, l_gameFeature)
                 if (jexc != 0) {
     break
     }
@@ -374,8 +374,8 @@ fn GameFeatureUtil__m_isExclusive_1__pS(this i64, p_itemLabel i64) i64 {
     return 0
     }
         mut l_name := i64(0)
-        for jt(jm_hasMoreElements_1__hO(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)) {
-            l_name = jm_nextElement_1__hO(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)
+        for jt(jm_hasMoreElements_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)) {
+            l_name = jm_nextElement_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)
             if (jexc != 0) {
     break
     }
@@ -402,7 +402,7 @@ fn GameFeatureUtil__m_updateExclusive_1__pS(this i64, p_selectedChoiceLabel i64)
         if (jexc != 0) {
     return 0
     }
-        mut l_objectArray := i64(jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable))
+        mut l_objectArray := i64(jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable))
         if (jexc != 0) {
     return 0
     }
@@ -424,11 +424,11 @@ fn GameFeatureUtil__m_updateExclusive_1__pS(this i64, p_selectedChoiceLabel i64)
             if (jexc != 0) {
     break
     }
-            l_basicArrayList = jm_get_1__hO(l_hashtable, l_anyType)
+            l_basicArrayList = jm_get_1__hO__xAny(l_hashtable, l_anyType)
             if (jexc != 0) {
     break
     }
-            jm_updateExclusiveList_2__hOO(this, l_gameFeature, l_basicArrayList)
+            jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList(this, l_gameFeature, l_basicArrayList)
             if (jexc != 0) {
     break
     }
@@ -442,12 +442,12 @@ fn GameFeatureUtil__m_updateExclusive_1__pS(this i64, p_selectedChoiceLabel i64)
 fn GameFeatureUtil__m_updateExclusiveList_2__pOO(this i64, p_gameFeature i64, p_list i64) i64 {
     mut l_gameFeature := i64(p_gameFeature)
     mut l_list := i64(p_list)
-        if jt(jm_contains_1__hO(l_list, l_gameFeature)) {
+        if jt(jm_contains_1__hO__xFeature(l_list, l_gameFeature)) {
             mut l_features := i64(Features__s_getInstance_0())
             if (jexc != 0) {
     return 0
     }
-            mut l_addIndex := i64(jm_indexOf_1__hO(l_list, l_gameFeature))
+            mut l_addIndex := i64(jm_indexOf_1__hO__xFeature(l_list, l_gameFeature))
             if (jexc != 0) {
     return 0
     }
@@ -467,12 +467,12 @@ fn GameFeatureUtil__m_updateExclusiveList_2__pOO(this i64, p_gameFeature i64, p_
                         break
                     }
                 if jt(jb(l_addIndex != l_index)) {
-                    jm_remove_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
+                    jm_remove_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
                     if (jexc != 0) {
     break
     }
                 } else {
-                    jm_add_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
+                    jm_add_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
                     if (jexc != 0) {
     break
     }

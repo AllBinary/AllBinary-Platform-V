@@ -83,7 +83,7 @@ fn StartIntermissionPaintable__init_4(this i64, p_gameCanvas i64, p_stringArray 
         if (jexc != 0) {
     return 0
     }
-        jm_setBasicColorP_1__hO(this, l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if (jexc != 0) {
     return 0
     }
@@ -125,7 +125,7 @@ fn StartIntermissionPaintable__m_updateMeasurement_1__pO(this i64, p_graphics i6
 }
 fn StartIntermissionPaintable__m_paint_1__pO(this i64, p_graphics i64) i64 {
     mut l_graphics := i64(p_graphics)
-        jm_process_1__hO(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) {
     return 0
     }
@@ -177,7 +177,7 @@ fn StartIntermissionPaintable__m_paint_1__pO(this i64, p_graphics i64) i64 {
     return 0
     }
         StartIntermissionPaintable__uset_hasChanged(this, 0)
-        jm_setFont_2__hOO(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics)
+        jm_setFont_2__hOO__xFont_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics)
         if (jexc != 0) {
     return 0
     }

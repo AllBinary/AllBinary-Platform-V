@@ -71,11 +71,11 @@ fn FileStreamFactory__m_getFileInputStreamInstance_2__pSS(this i64, p_path i64, 
         if (jexc != 0) {
     return 0
     }
-        mut l_file := i64(AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH))
+        mut l_file := i64(AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH))
         if (jexc != 0) {
     return 0
     }
-        return AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+        return AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
 }
 fn FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this i64, p_path i64, p_fileName i64) i64 {
     mut l_path := i64(p_path)
@@ -84,7 +84,7 @@ fn FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this i64, p_path i64,
         if (jexc != 0) {
     return 0
     }
-        mut l_file := i64(AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH))
+        mut l_file := i64(AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH))
         if (jexc != 0) {
     return 0
     }
@@ -98,7 +98,7 @@ fn FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this i64, p_path i64,
     return 0
     }
         }
-        return AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+        return AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
 }
 fn FileStreamFactory__m_delete_2__pSS(this i64, p_path i64, p_fileName i64) i64 {
     mut l_path := i64(p_path)
@@ -107,7 +107,7 @@ fn FileStreamFactory__m_delete_2__pSS(this i64, p_path i64, p_fileName i64) i64 
         if (jexc != 0) {
     return 0
     }
-        mut l_file := i64(AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH))
+        mut l_file := i64(AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH))
         if (jexc != 0) {
     return 0
     }

@@ -63,7 +63,7 @@ fn PathFindingThreadPool__new_3(p_poolName i64, p_numThreads i64, p_priority i64
 }
 fn PathFindingThreadPool__m_runTaskWithPriority_1__pO(this i64, p_task i64) i64 {
     mut l_task := i64(p_task)
-        ThreadPool__m_runTaskWithPriority_1__hO(this, l_task)
+        ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this, l_task)
         if (jexc != 0) {
     return 0
     }
@@ -71,7 +71,7 @@ fn PathFindingThreadPool__m_runTaskWithPriority_1__pO(this i64, p_task i64) i64 
 }
 fn PathFindingThreadPool__m_runTask_1__pO(this i64, p_task i64) i64 {
     mut l_task := i64(p_task)
-        ThreadPool__m_runTask_1__hO(this, l_task)
+        ThreadPool__m_runTask_1__hO__xRunnable(this, l_task)
         if (jexc != 0) {
     return 0
     }

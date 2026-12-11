@@ -106,7 +106,7 @@ fn DatabaseEncoder__s_decode_1__pS(p_value i64) i64 {
             if (jexc != 0) {
     break
     }
-            mut l_vector := i64(jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0()))
+            mut l_vector := i64(jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_value, BasicArrayListD__new_0()))
             if (jexc != 0) {
     break
     }

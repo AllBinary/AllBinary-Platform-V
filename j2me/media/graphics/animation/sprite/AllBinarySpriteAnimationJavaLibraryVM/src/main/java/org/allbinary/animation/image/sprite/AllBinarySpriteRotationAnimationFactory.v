@@ -51,7 +51,7 @@ fn AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO(p_image i64, p_ani
     AllBinarySpriteRotationAnimationFactory__clinit()
     mut l_image := i64(p_image)
     mut l_animationBehaviorFactory := i64(p_animationBehaviorFactory)
-        return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(l_image, 0, 0, l_animationBehaviorFactory)
+        return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(l_image, 0, 0, l_animationBehaviorFactory)
 }
 fn AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO(p_image i64, p_dx i64, p_dy i64, p_animationBehaviorFactory i64) i64 {
     AllBinarySpriteRotationAnimationFactory__clinit()

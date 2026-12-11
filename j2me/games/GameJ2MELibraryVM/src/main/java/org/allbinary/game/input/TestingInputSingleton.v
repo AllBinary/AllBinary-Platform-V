@@ -161,7 +161,7 @@ fn TestingInputSingleton__m_processInput_1__pO(this i64, p_allbinaryLayerManager
 }
 fn TestingInputSingleton__m_paint_1__pO(this i64, p_graphics i64) i64 {
     mut l_graphics := i64(p_graphics)
-        jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(this), l_graphics)
         if (jexc != 0) {
     return 0
     }

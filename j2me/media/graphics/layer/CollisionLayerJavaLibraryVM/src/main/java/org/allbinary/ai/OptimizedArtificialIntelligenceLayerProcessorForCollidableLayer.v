@@ -48,7 +48,7 @@ fn OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_processAt_
     mut l_layerInterface := i64(p_layerInterface)
     mut l_index := i64(p_index)
         mut l_artificialIntelligenceCompositeInterface := i64(l_layerInterface)
-        jm_processAI_1__hO(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager)
+        jm_processAI_1__hO__xAllBinaryLayerManager(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager)
         if (jexc != 0) {
     return 0
     }

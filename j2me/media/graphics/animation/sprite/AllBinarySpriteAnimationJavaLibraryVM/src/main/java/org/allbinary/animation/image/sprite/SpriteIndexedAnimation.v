@@ -108,7 +108,7 @@ fn SpriteIndexedAnimation__m_paintFrame_4__pOIII(this i64, p_graphics i64, p_fra
         if (jexc != 0) {
     return 0
     }
-        jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+        jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
         if (jexc != 0) {
     return 0
     }
@@ -122,7 +122,7 @@ fn SpriteIndexedAnimation__m_paintXY_3__pOII(this i64, p_graphics i64, p_x i64, 
         if (jexc != 0) {
     return 0
     }
-        jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+        jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
         if (jexc != 0) {
     return 0
     }
@@ -130,7 +130,7 @@ fn SpriteIndexedAnimation__m_paintXY_3__pOII(this i64, p_graphics i64, p_x i64, 
 }
 fn SpriteIndexedAnimation__m_paint_1__pO(this i64, p_graphics i64) i64 {
     mut l_graphics := i64(p_graphics)
-        jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+        jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
         if (jexc != 0) {
     return 0
     }

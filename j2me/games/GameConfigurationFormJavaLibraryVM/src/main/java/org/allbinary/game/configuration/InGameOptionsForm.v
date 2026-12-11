@@ -85,7 +85,7 @@ fn InGameOptionsForm__init_4(this i64, p_commandListener i64, p_title i64, p_bac
         if (jexc != 0) {
     return 0
     }
-        jm_initCommands_1__hO(this, l_commandListener)
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
         if (jexc != 0) {
     return 0
     }
@@ -114,7 +114,7 @@ fn InGameOptionsForm__m_initCommands_1__pO(this i64, p_cmdListener i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if (jexc != 0) {
     return 0
     }

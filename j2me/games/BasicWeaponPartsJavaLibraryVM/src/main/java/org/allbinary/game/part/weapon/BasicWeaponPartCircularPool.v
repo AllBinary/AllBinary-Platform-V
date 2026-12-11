@@ -71,7 +71,7 @@ fn BasicWeaponPartCircularPool__m_getInstance_4__pOOOO(this i64, p_sourceLayerIn
     mut l_weaponProperties := i64(p_weaponProperties)
     mut l_scoreableInterface := i64(p_scoreableInterface)
     mut l_relativeRelationship := i64(p_relativeRelationship)
-        jm_init_4__hOOOO(BasicWeaponPartCircularPool__uget_basicWeaponPart(this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
+        jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(BasicWeaponPartCircularPool__uget_basicWeaponPart(this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
         if (jexc != 0) {
     return 0
     }

@@ -62,7 +62,7 @@ fn DisplayChangeEventHandler__m_process_2__pOO(this i64, p_eventObject i64, p_ev
     mut l_eventObject := i64(p_eventObject)
     mut l_eventListenerInterface := i64(p_eventListenerInterface)
         mut l_displayChangeEventListener := i64((l_eventListenerInterface))
-        jm_onDisplayChangeEvent_1__hO(l_displayChangeEventListener, l_eventObject)
+        jm_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(l_displayChangeEventListener, l_eventObject)
         if (jexc != 0) {
     return 0
     }

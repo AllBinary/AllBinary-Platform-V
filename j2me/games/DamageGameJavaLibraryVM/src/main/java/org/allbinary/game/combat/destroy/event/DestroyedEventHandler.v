@@ -65,8 +65,8 @@ fn DestroyedEventHandler__new_0() i64 {
 }
 fn DestroyedEventHandler__m_addListener_1__pO(this i64, p_collidableDestroyableDamageableLayer i64) i64 {
     mut l_collidableDestroyableDamageableLayer := i64(p_collidableDestroyableDamageableLayer)
-        if jt(jnot(jm_contains_1__hO(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer))) {
-            jm_add_1__hO(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)
+        if jt(jnot(jm_contains_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer))) {
+            jm_add_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)
             if (jexc != 0) {
     return 0
     }
@@ -86,11 +86,11 @@ fn DestroyedEventHandler__m_removeAllListeners_0(this i64) i64 {
 }
 fn DestroyedEventHandler__m_removeListener_1__pO(this i64, p_eventListenerInterface i64) i64 {
     mut l_eventListenerInterface := i64(p_eventListenerInterface)
-        jm_remove_1__hO(DestroyedEventHandler__uget_list(this), l_eventListenerInterface)
+        jm_remove_1__hO__xEventListenerInterface(DestroyedEventHandler__uget_list(this), l_eventListenerInterface)
         if (jexc != 0) {
     return 0
     }
-        BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+        BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if (jexc != 0) {
     return 0
     }
@@ -111,7 +111,7 @@ fn DestroyedEventHandler__m_fireEvent_1__pO(this i64, p_eventObject i64) i64 {
                 if (jexc != 0) {
     break
     }
-                jm_onDestroyed_1__hO(l_collidableDestroyableDamageableLayer, l_eventObject)
+                jm_onDestroyed_1__hO__xDestroyedEvent(l_collidableDestroyableDamageableLayer, l_eventObject)
                 if (jexc != 0) {
     break
     }
@@ -133,7 +133,7 @@ fn DestroyedEventHandler__m_fireEvent_1__pO(this i64, p_eventObject i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+        BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
         if (jexc != 0) {
     return 0
     }
@@ -143,7 +143,7 @@ fn DestroyedEventHandler__m_process_2__pOO(this i64, p_eventObject i64, p_eventL
     mut l_eventObject := i64(p_eventObject)
     mut l_eventListenerInterface := i64(p_eventListenerInterface)
         mut l_destroyedEventListenerInterface := i64(l_eventListenerInterface)
-        jm_onDestroyed_1__hO(l_destroyedEventListenerInterface, l_eventObject)
+        jm_onDestroyed_1__hO__xDestroyedEvent(l_destroyedEventListenerInterface, l_eventObject)
         if (jexc != 0) {
     return 0
     }

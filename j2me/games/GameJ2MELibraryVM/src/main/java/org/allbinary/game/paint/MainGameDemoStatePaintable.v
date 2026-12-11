@@ -50,11 +50,11 @@ fn MainGameDemoStatePaintable__new_2(p_ownershipPaintableInterface i64, p_menuPa
 }
 fn MainGameDemoStatePaintable__m_paint_1__pO(this i64, p_graphics i64) i64 {
     mut l_graphics := i64(p_graphics)
-        jm_paint_1__hO(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics)
+        jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics)
         if (jexc != 0) {
     return 0
     }
-        jm_paint_1__hO(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics)
+        jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics)
         if (jexc != 0) {
     return 0
     }

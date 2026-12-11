@@ -110,7 +110,8 @@ short_tree="$(mktemp -d /tmp/vXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.v -clinits)" || { echo "$generated"; exit 1; }
+# (CR removed: java on Windows ends lines with CR LF and Cygwin bash keeps the CR; pipefail keeps java's exit status)
+generated="$(java "$generator" . jprogram.v -clinits | tr -d '\r')" || { echo "$generated"; exit 1; }
 echo "$generated" | grep -v 'same name interface'
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^// j(class|interface) [A-Za-z0-9_]+" -r --include='*.v' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
@@ -139,6 +140,17 @@ if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
     exe="allbinary_v_${artifact}_clinits.exe"
     build="$("$compiler" "${compiler_flags[@]}" -cc "${V_CC:-tcc}" -o "$exe" jprogram.v 2>&1)"
     run_status=$?
+    # V integration s1b: the C build of a program v -check accepted failed now and then inside Maven ("exit 1", no error
+    # line; the same jprogram.v built by hand: root rp1 ThickClient, rp3 OpenGLNoneOther2), so a failed C build is shown
+    # and tried once more; a second failure fails the module. v -check and the run are never retried.
+    if [ "$run_status" != "0" ] || [ ! -f "$exe" ]; then
+        echo "V build attempt 1 failed (exit $run_status), trying again:"
+        echo "$build" | tr -d '\r' | grep -i -E 'error|fatal|failed|cannot|LNK[0-9]|C[0-9]{4}:' | grep -v -E 'warning:' | head -10
+        echo "$build" | tr -d '\r' | grep -v -E '^\s*$' | tail -4
+        rm -f "$exe"
+        build="$("$compiler" "${compiler_flags[@]}" -cc "${V_CC:-tcc}" -o "$exe" jprogram.v 2>&1)"
+        run_status=$?
+    fi
     if [ "$run_status" = "0" ] && [ -f "$exe" ]; then
         # pipefail: the status is the program's (or timeout's 124) when it fails
         run="$(timeout 120 "./$exe" 2>&1 | tr -d '\r')"
@@ -164,7 +176,9 @@ if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
         fi
         [ "$run_status" != "0" ] && echo "V run failed: exit $run_status"
     else
-        echo "$build" | grep -v -E '^\s*$' | tail -20
+        # V integration s1: the error lines first (the tail alone showed only V warnings: root rp1 ThickClient)
+        echo "$build" | tr -d '\r' | grep -i -E 'error|fatal|failed|cannot|LNK[0-9]|C[0-9]{4}:' | grep -v -E 'warning:' | head -20
+        echo "$build" | tr -d '\r' | grep -v -E '^\s*$' | tail -8
         echo "V build failed: exit $run_status"
         [ "$run_status" = "0" ] && run_status=1
     fi

@@ -106,7 +106,7 @@ fn CompoundIndexedAnimation__m_paintXY_3__pOII(this i64, p_graphics i64, p_x i64
     mut l_graphics := i64(p_graphics)
     mut l_x := i64(p_x)
     mut l_y := i64(p_y)
-        jm_paintXY_3__hOII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y)
         if (jexc != 0) {
     return 0
     }
@@ -117,7 +117,7 @@ fn CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this i64, p_graphics i64,
     mut l_x := i64(p_x)
     mut l_y := i64(p_y)
     mut l_z := i64(p_z)
-        jm_paintThreedXYZ_4__hOIII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z)
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z)
         if (jexc != 0) {
     return 0
     }
@@ -190,7 +190,7 @@ fn CompoundIndexedAnimation__m_set_1__pO(this i64, p_gl i64) i64 {
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }
-            jm_set_1__hO(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
+            jm_set_1__hO__xGL(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
             if (jexc != 0) {
     break
     }

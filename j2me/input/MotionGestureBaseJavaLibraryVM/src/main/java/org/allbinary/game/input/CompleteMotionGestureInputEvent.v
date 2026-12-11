@@ -52,7 +52,7 @@ fn CompleteMotionGestureInputEvent__init_2(this i64, p_name i64, p_motionGesture
     return 0
     }
         for {
-            jm_setMotionGestureInput_1__hO(this, l_motionGestureInput)
+            jm_setMotionGestureInput_1__hO__xMotionGestureInput(this, l_motionGestureInput)
             if (jexc != 0) {
     break
     }

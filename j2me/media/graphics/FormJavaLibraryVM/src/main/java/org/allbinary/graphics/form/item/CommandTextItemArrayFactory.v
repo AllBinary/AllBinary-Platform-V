@@ -58,7 +58,7 @@ fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this i64, p_vector i64, p_
         if (jexc != 0) {
     return 0
     }
-        mut l_size := i64(jm_getSize_1__hO(l_vectorUtil, l_vector))
+        mut l_size := i64(jm_getSize_1__hO__xAny(l_vectorUtil, l_vector))
         if (jexc != 0) {
     return 0
     }
@@ -82,21 +82,21 @@ fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this i64, p_vector i64, p_
         mut l_command := i64(0)
         {
             mut l_index := i64(0)
-            mut jfirst_N73682 := true
+            mut jfirst_N73813 := true
             for {
-                if (!jfirst_N73682) {
+                if (!jfirst_N73813) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N73682 = false
+                jfirst_N73813 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
-            l_command = jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index)
+            l_command = jm_elementAt_2__hOI__xAny_int(l_vectorUtil, l_vector, l_index)
             if (jexc != 0) {
     break
     }
             if jt(jb(jm_getPriority_0(l_command) < l_priorityLimit)) {
-                mut l_aBoolean := i64(jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command))
+                mut l_aBoolean := i64(jm_visit_1__hO__xCommand(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command))
                 if (jexc != 0) {
     break
     }
@@ -105,7 +105,7 @@ fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this i64, p_vector i64, p_
                     if (jexc != 0) {
     break
     }
-                    jm_add_1__hO(CommandTextItemArrayFactory__uget_list(this), l_textItem)
+                    jm_add_1__hO__xCommandTextItem(CommandTextItemArrayFactory__uget_list(this), l_textItem)
                     if (jexc != 0) {
     break
     }
@@ -123,12 +123,12 @@ fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this i64, p_vector i64, p_
         mut l_size2 := i64(jr_alen(l_textItemArray))
         {
             mut l_index := i64(0)
-            mut jfirst_N74217 := true
+            mut jfirst_N74348 := true
             for {
-                if (!jfirst_N74217) {
+                if (!jfirst_N74348) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N74217 = false
+                jfirst_N74348 = false
                 if (!jt(jb(l_index < l_size2))) {
                     break
                 }

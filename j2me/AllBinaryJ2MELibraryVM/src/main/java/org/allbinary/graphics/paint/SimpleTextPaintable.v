@@ -94,7 +94,7 @@ fn SimpleTextPaintable__m_updateMeasurement_1__pO(this i64, p_graphics i64) i64 
 }
 fn SimpleTextPaintable__m_paint_1__pO(this i64, p_graphics i64) i64 {
     mut l_graphics := i64(p_graphics)
-        jm_process_1__hO(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) {
     return 0
     }

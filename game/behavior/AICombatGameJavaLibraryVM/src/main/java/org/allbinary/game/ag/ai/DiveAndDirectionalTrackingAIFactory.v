@@ -46,7 +46,7 @@ fn DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO(this i64, p_hashta
     mut l_hashtable := i64(p_hashtable)
     mut l_ownerLayerInterface := i64(p_ownerLayerInterface)
     mut l_gameInput := i64(p_gameInput)
-        mut l_visitorCanBeNull := i64(jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR()))
+        mut l_visitorCanBeNull := i64(jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_AI_VISITOR()))
         if (jexc != 0) {
     return 0
     }
@@ -64,7 +64,7 @@ fn DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO(this i64, p_hashta
         if (jexc != 0) {
     return 0
     }
-        mut l_artificialIntelligenceInterface := i64(jm_getInstance_3__hOOO(BasicRandomAIFactory__new_0(), l_hashtable2, l_ownerLayerInterface, l_gameInput))
+        mut l_artificialIntelligenceInterface := i64(jm_getInstance_3__hOOO__xABHashtable_AllBinaryLayer_GameInput(BasicRandomAIFactory__new_0(), l_hashtable2, l_ownerLayerInterface, l_gameInput))
         if (jexc != 0) {
     return 0
     }

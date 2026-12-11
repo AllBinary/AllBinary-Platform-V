@@ -198,7 +198,7 @@ fn InputMappingHelpPaintable__m_updateMeasurement_1__pO(this i64, p_graphics i64
             if (jexc != 0) {
     break
     }
-            l_keyMappings = jm_get_1__hO(this, l_list)
+            l_keyMappings = jm_get_1__hO__xBasicArrayList(this, l_list)
             if (jexc != 0) {
     break
     }
@@ -302,7 +302,7 @@ fn InputMappingHelpPaintable__m_updateMeasurement_1__pO(this i64, p_graphics i64
     return 0
     }
         InputMappingHelpPaintable__uset_updateMyFontProperties(this, l_updateMyFontProperties)
-        HelpPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+        HelpPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if (jexc != 0) {
     return 0
     }
@@ -315,7 +315,7 @@ fn InputMappingHelpPaintable__m_update_2__pOO(this i64, p_selectedGameKey i64, p
         if (jexc != 0) {
     return 0
     }
-        jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str('selected GameKey: ')), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey)), jr_str(' Input: ')), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
+        jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str('selected GameKey: ')), jm_toString_1__hO__xGameKey(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey)), jr_str(' Input: ')), jm_toString_1__hO__xInput(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
         if (jexc != 0) {
     return 0
     }
@@ -362,7 +362,7 @@ fn InputMappingHelpPaintable__m_update_2__pOO(this i64, p_selectedGameKey i64, p
             if (jexc != 0) {
     break
     }
-            l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
+            l_list = jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
             if (jexc != 0) {
     break
     }
@@ -399,7 +399,7 @@ fn InputMappingHelpPaintable__m_update_2__pOO(this i64, p_selectedGameKey i64, p
                 if (jexc != 0) {
     break
     }
-                jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str('Found: selected GameKey: ')), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
+                jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str('Found: selected GameKey: ')), jm_toString_1__hO__xGameKey(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
                 if (jexc != 0) {
     break
     }
@@ -407,7 +407,7 @@ fn InputMappingHelpPaintable__m_update_2__pOO(this i64, p_selectedGameKey i64, p
                 if (jexc != 0) {
     break
     }
-                mut l_indexOfSelectedInput := i64(jm_indexOf_1__hO(l_list, l_selectedInput))
+                mut l_indexOfSelectedInput := i64(jm_indexOf_1__hO__xInput(l_list, l_selectedInput))
                 if (jexc != 0) {
     break
     }
@@ -416,7 +416,7 @@ fn InputMappingHelpPaintable__m_update_2__pOO(this i64, p_selectedGameKey i64, p
                     if (jexc != 0) {
     break
     }
-                    jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str('Found: selected Input: ')), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
+                    jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str('Found: selected Input: ')), jm_toString_1__hO__xInput(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
                     if (jexc != 0) {
     break
     }
@@ -513,7 +513,7 @@ fn InputMappingHelpPaintable__m_get_1__pO(this i64, p_keyList i64) i64 {
 }
 fn InputMappingHelpPaintable__m_paint_1__pO(this i64, p_graphics i64) i64 {
     mut l_graphics := i64(p_graphics)
-        jm_process_1__hO(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) {
     return 0
     }

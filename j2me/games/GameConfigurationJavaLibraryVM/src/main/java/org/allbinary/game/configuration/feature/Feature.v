@@ -74,7 +74,7 @@ fn Feature__s_add_2__pSO(p_name i64, p_gameFeature i64) i64 {
     Feature__clinit()
     mut l_name := i64(p_name)
     mut l_gameFeature := i64(p_gameFeature)
-        jm_put_2__hSO(Feature__sget_hashtable(), l_name, l_gameFeature)
+        jm_put_2__hSO__xString_Feature(Feature__sget_hashtable(), l_name, l_gameFeature)
         if (jexc != 0) {
     return 0
     }

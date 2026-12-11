@@ -89,7 +89,7 @@ fn BasicHud__init_4(this i64, p_location i64, p_direction i64, p_bufferZone i64,
         if (jexc != 0) {
     return 0
     }
-        jm_setBasicColorP_1__hO(this, l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if (jexc != 0) {
     return 0
     }
@@ -271,7 +271,7 @@ fn BasicHud__m_paintSSO_4__pOSSI(this i64, p_graphics i64, p_string i64, p_strin
     mut l_string := i64(p_string)
     mut l_string2 := i64(p_string2)
     mut l_offset := i64(p_offset)
-        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) {
     return 0
     }
@@ -295,7 +295,7 @@ fn BasicHud__m_paintSSOO_5__pOSSII(this i64, p_graphics i64, p_string i64, p_str
     mut l_string2 := i64(p_string2)
     mut l_offset := i64(p_offset)
     mut l_offset2 := i64(p_offset2)
-        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) {
     return 0
     }
@@ -323,7 +323,7 @@ fn BasicHud__m_paintDXY_9__pOAIIAIIII(this i64, p_graphics i64, p_charArray i64,
     mut l_len2 := i64(p_len2)
     mut l_xOffset := i64(p_xOffset)
     mut l_xOffset2 := i64(p_xOffset2)
-        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) {
     return 0
     }
@@ -354,7 +354,7 @@ fn BasicHud__m_paintDX_8__pOAIIAIII(this i64, p_graphics i64, p_charArray i64, p
     mut l_offset2 := i64(p_offset2)
     mut l_len2 := i64(p_len2)
     mut l_xOffset := i64(p_xOffset)
-        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) {
     return 0
     }
@@ -381,7 +381,7 @@ fn BasicHud__m_paintOffsetAndLength_4__pOAII(this i64, p_graphics i64, p_charArr
     mut l_charArray := i64(p_charArray)
     mut l_offset := i64(p_offset)
     mut l_len := i64(p_len)
-        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) {
     return 0
     }
@@ -402,7 +402,7 @@ fn BasicHud__m_paintOffsetAndLength_4__pOAII(this i64, p_graphics i64, p_charArr
 fn BasicHud__m_paintString_2__pOS(this i64, p_graphics i64, p_string i64) i64 {
     mut l_graphics := i64(p_graphics)
     mut l_string := i64(p_string)
-        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) {
     return 0
     }

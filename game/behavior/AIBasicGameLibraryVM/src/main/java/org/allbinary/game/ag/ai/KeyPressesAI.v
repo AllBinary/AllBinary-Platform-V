@@ -44,7 +44,7 @@ fn KeyPressesAI__init_3(this i64, p_hashtable i64, p_ownerLayerInterface i64, p_
         if (jexc != 0) {
     return 0
     }
-        mut l_objectArray := i64(jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable))
+        mut l_objectArray := i64(jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable))
         if (jexc != 0) {
     return 0
     }
@@ -60,7 +60,7 @@ fn KeyPressesAI__init_3(this i64, p_hashtable i64, p_ownerLayerInterface i64, p_
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
-            jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)))
+            jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index)))
             if (jexc != 0) {
     break
     }

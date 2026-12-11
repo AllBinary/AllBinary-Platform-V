@@ -86,7 +86,7 @@ fn ImageToRotationImageArrayUtil__m_generate_3__pOII(this i64, p_image i64, p_an
                 if (!jt(jb(l_index < l_totalFrames))) {
                     break
                 }
-            jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, ji(l_index * l_angleIncrement)))
+            jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI__xImage_int(l_imageRotationUtil, l_image, ji(l_index * l_angleIncrement)))
             if (jexc != 0) {
     break
     }

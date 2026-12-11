@@ -56,7 +56,7 @@ fn ImmediateCommandFormInputProcessor__new_4(p_gameKeyEventList i64, p_playerInp
 fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this i64, p_gameKeyEvent i64) i64 {
     mut l_gameKeyEvent := i64(p_gameKeyEvent)
         for {
-            CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
+            CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
             if (jexc != 0) {
     break
     }
@@ -88,7 +88,7 @@ fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this i64, p_g
 fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this i64, p_gameKeyEvent i64) i64 {
     mut l_gameKeyEvent := i64(p_gameKeyEvent)
         for {
-            CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
+            CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
             if (jexc != 0) {
     break
     }
@@ -120,7 +120,7 @@ fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this i64, p_ga
 fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this i64, p_gameKeyEvent i64) i64 {
     mut l_gameKeyEvent := i64(p_gameKeyEvent)
         for {
-            CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
+            CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
             if (jexc != 0) {
     break
     }
@@ -152,7 +152,7 @@ fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this i64, p_game
 fn ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(this i64, p_motionGestureEvent i64) i64 {
     mut l_motionGestureEvent := i64(p_motionGestureEvent)
         for {
-            CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent)
+            CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
             if (jexc != 0) {
     break
     }

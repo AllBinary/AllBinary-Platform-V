@@ -87,11 +87,11 @@ fn MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this i64
     mut l_x := i64(p_x)
     mut l_y := i64(p_y)
     mut l_z := i64(p_z)
-        mut l_sourceLayerInterface := i64(jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 0)))
+        mut l_sourceLayerInterface := i64(jm_get_1__hO__xAny(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 0)))
         if (jexc != 0) {
     return 0
     }
-        mut l_angle := i64(jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 1)))
+        mut l_angle := i64(jm_get_1__hO__xAny(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 1)))
         if (jexc != 0) {
     return 0
     }

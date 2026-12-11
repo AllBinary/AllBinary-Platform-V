@@ -266,7 +266,7 @@ fn GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(this i64, p_exc
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
-            if jt(jnot(jm_isIdInList_2__hIO(this, l_index, l_excludeGroupList))) {
+            if jt(jnot(jm_isIdInList_2__hIO__xint_BasicArrayList(this, l_index, l_excludeGroupList))) {
                 mut l_groupSize := i64(jm_getGroupSizeById_1__hI(this, l_index))
                 if (jexc != 0) {
     break
@@ -285,7 +285,7 @@ fn GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(this i64, p_exc
 fn GroupLayerManagerListener__m_init_1__pI(this i64, p_total i64) i64 {
     mut l_total := i64(p_total)
         for jt(jb(jm_size_0(GroupLayerManagerListener__uget_list(this)) <= ji(l_total + 1))) {
-            jm_add_1__hO(GroupLayerManagerListener__uget_list(this), BasicArrayListD__new_0())
+            jm_add_1__hO__xBasicArrayListD(GroupLayerManagerListener__uget_list(this), BasicArrayListD__new_0())
             if (jexc != 0) {
     break
     }
@@ -341,8 +341,8 @@ fn GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(this i64, p_laye
     break
     }
             }
-            if jt(jnot(jm_contains_1__hO(l_groupList, l_layerInterface))) {
-                jm_add_1__hO(l_groupList, l_layerInterface)
+            if jt(jnot(jm_contains_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface))) {
+                jm_add_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface)
                 if (jexc != 0) {
     break
     }
@@ -387,7 +387,7 @@ fn GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(this i64, p_laye
             if (jexc != 0) {
     break
     }
-            jm_remove_1__hO(l_groupList, l_layerInterface)
+            jm_remove_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface)
             if (jexc != 0) {
     break
     }

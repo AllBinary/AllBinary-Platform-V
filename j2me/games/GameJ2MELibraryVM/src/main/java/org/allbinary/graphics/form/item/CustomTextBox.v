@@ -118,7 +118,7 @@ fn CustomTextBox__m_keyPressedByDevice_2__pII(this i64, p_keyCode i64, p_deviceI
     mut l_keyCode := i64(p_keyCode)
     mut l_deviceId := i64(p_deviceId)
         for {
-            jm_putF_3__hSOU(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hU(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)))
+            jm_putF_3__hSOU(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)))
             if (jexc != 0) {
     break
     }
@@ -130,7 +130,7 @@ fn CustomTextBox__m_keyPressedByDevice_2__pII(this i64, p_keyCode i64, p_deviceI
             if (jexc != 0) {
     break
     }
-            if jt(jm_isSubmission_1__hO(l_platformKeyFactory, l_input)) {
+            if jt(jm_isSubmission_1__hO__xInput(l_platformKeyFactory, l_input)) {
                 jm_submit_0(this)
                 if (jexc != 0) {
     break
@@ -181,11 +181,11 @@ fn CustomTextBox__m_paint_1__pO(this i64, p_graphics i64) i64 {
     return 0
     }
         }
-        jm_paintXY_3__hOII(this, l_graphics, 8, ji(jm_getHeight_0(jm_getFont_0(l_graphics)) + 2))
+        jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, 8, ji(jm_getHeight_0(jm_getFont_0(l_graphics)) + 2))
         if (jexc != 0) {
     return 0
     }
-        GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+        GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
         if (jexc != 0) {
     return 0
     }
@@ -195,7 +195,7 @@ fn CustomTextBox__m_paintXY_3__pOII(this i64, p_graphics i64, p_x i64, p_y i64) 
     mut l_graphics := i64(p_graphics)
     mut l_x := i64(p_x)
     mut l_y := i64(p_y)
-        jm_paintXY_3__hOII(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y)
         if (jexc != 0) {
     return 0
     }

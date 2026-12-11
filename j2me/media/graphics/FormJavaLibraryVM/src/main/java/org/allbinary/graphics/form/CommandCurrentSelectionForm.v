@@ -72,7 +72,7 @@ fn CommandCurrentSelectionForm__m_updateMeasurement_1__pO(this i64, p_graphics i
         if (jexc != 0) {
     return 0
     }
-        ScrollCurrentSelectionForm__m_updateMeasurement_1__hO(this, l_graphics)
+        ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if (jexc != 0) {
     return 0
     }
@@ -197,7 +197,7 @@ fn CommandCurrentSelectionForm__m_updateAll_2__pOA(this i64, p_graphics i64, p_i
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }
-            jm_preMeasurement_1__hO(jr_aget(l_items, l_index), l_graphics)
+            jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics)
             if (jexc != 0) {
     break
     }
@@ -254,7 +254,7 @@ fn CommandCurrentSelectionForm__m_updateAt_2__pIO(this i64, p_index i64, p_item 
             if (jexc != 0) {
     return 0
     }
-            jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor)
+            jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor)
             if (jexc != 0) {
     return 0
     }
@@ -279,7 +279,7 @@ fn CommandCurrentSelectionForm__m_updateAt_2__pIO(this i64, p_index i64, p_item 
             if (jexc != 0) {
     return 0
     }
-            jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor)
+            jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor)
             if (jexc != 0) {
     return 0
     }
@@ -306,7 +306,7 @@ fn CommandCurrentSelectionForm__m_updateAt_2__pIO(this i64, p_index i64, p_item 
             if (jexc != 0) {
     return 0
     }
-            jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor)
+            jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor)
             if (jexc != 0) {
     return 0
     }
@@ -331,7 +331,7 @@ fn CommandCurrentSelectionForm__m_updateAt_2__pIO(this i64, p_index i64, p_item 
             if (jexc != 0) {
     return 0
     }
-            jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor)
+            jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor)
             if (jexc != 0) {
     return 0
     }
@@ -351,11 +351,11 @@ fn CommandCurrentSelectionForm__m_getSelectedCommand_0(this i64) i64 {
 }
 fn CommandCurrentSelectionForm__m_append_1__pO(this i64, p_item i64) i64 {
     mut l_item := i64(p_item)
-        mut l_result := i64(ScrollCurrentSelectionForm__m_append_1__hO(this, l_item))
+        mut l_result := i64(ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this, l_item))
         if (jexc != 0) {
     return 0
     }
-        jm_addAt_2__hIO(this, l_result, l_item)
+        jm_addAt_2__hIO__xint_ABCustomItem(this, l_result, l_item)
         if (jexc != 0) {
     return 0
     }
@@ -383,7 +383,7 @@ fn CommandCurrentSelectionForm__m_deleteAll_0(this i64) i64 {
 fn CommandCurrentSelectionForm__m_insert_2__pIO(this i64, p_itemNum i64, p_item i64) i64 {
     mut l_itemNum := i64(p_itemNum)
     mut l_item := i64(p_item)
-        ScrollCurrentSelectionForm__m_insert_2__hIO(this, l_itemNum, l_item)
+        ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item)
         if (jexc != 0) {
     return 0
     }
@@ -392,7 +392,7 @@ fn CommandCurrentSelectionForm__m_insert_2__pIO(this i64, p_itemNum i64, p_item 
 fn CommandCurrentSelectionForm__m_set_2__pIO(this i64, p_itemNum i64, p_item i64) i64 {
     mut l_itemNum := i64(p_itemNum)
     mut l_item := i64(p_item)
-        ScrollCurrentSelectionForm__m_set_2__hIO(this, l_itemNum, l_item)
+        ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item)
         if (jexc != 0) {
     return 0
     }
@@ -400,11 +400,11 @@ fn CommandCurrentSelectionForm__m_set_2__pIO(this i64, p_itemNum i64, p_item i64
 }
 fn CommandCurrentSelectionForm__m_paint_1__pO(this i64, p_graphics i64) i64 {
     mut l_graphics := i64(p_graphics)
-        jm_process_1__hO(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) {
     return 0
     }
-        ScrollCurrentSelectionForm__m_paint_1__hO(this, l_graphics)
+        ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics(this, l_graphics)
         if (jexc != 0) {
     return 0
     }
@@ -416,11 +416,11 @@ fn CommandCurrentSelectionForm__m_paintItem_5__pOIOII(this i64, p_graphics i64, 
     mut l_item := i64(p_item)
     mut l_x := i64(p_x)
     mut l_y := i64(p_y)
-        jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
         if (jexc != 0) {
     return 0
     }
-        return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y)
+        return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y)
 }
 fn CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(this i64, p_graphics i64, p_index i64, p_item i64, p_x i64, p_y i64) i64 {
     mut l_graphics := i64(p_graphics)
@@ -428,10 +428,10 @@ fn CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(this i64, p_grap
     mut l_item := i64(p_item)
     mut l_x := i64(p_x)
     mut l_y := i64(p_y)
-        jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
         if (jexc != 0) {
     return 0
     }
-        return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y)
+        return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y)
 }
 

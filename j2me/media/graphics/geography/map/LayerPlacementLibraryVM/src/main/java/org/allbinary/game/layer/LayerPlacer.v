@@ -74,7 +74,7 @@ fn LayerPlacer__m_processList_1__pO(this i64, p_list i64) i64 {
             if (jexc != 0) {
     break
     }
-            jm_process_1__hO(this, l_layerPlacementInterface)
+            jm_process_1__hO__xLayerPlacementInterface(this, l_layerPlacementInterface)
             if (jexc != 0) {
     break
     }
@@ -87,7 +87,7 @@ fn LayerPlacer__m_processList_1__pO(this i64, p_list i64) i64 {
 }
 fn LayerPlacer__m_process_1__pO(this i64, p_layerPlacementInterface i64) i64 {
     mut l_layerPlacementInterface := i64(p_layerPlacementInterface)
-        mut l_relativePoint := i64(jm_getPoint_1__hO(this, l_layerPlacementInterface))
+        mut l_relativePoint := i64(jm_getPoint_1__hO__xLayerPlacementInterface(this, l_layerPlacementInterface))
         if (jexc != 0) {
     return 0
     }
@@ -109,12 +109,12 @@ fn LayerPlacer__m_process_1__pO(this i64, p_layerPlacementInterface i64) i64 {
         mut l_y := i64(0)
         mut l_z := i64(0)
         mut l_layerInterface := i64(0)
-        for jt(jm_hasMoreElements_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration)) {
-            l_point = jm_nextElement_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration)
+        for jt(jm_hasMoreElements_1__hO__xEnumeration(LayerPlacer__uget_enumerationUtil(this), l_enumeration)) {
+            l_point = jm_nextElement_1__hO__xEnumeration(LayerPlacer__uget_enumerationUtil(this), l_enumeration)
             if (jexc != 0) {
     break
     }
-            l_layerHashtable = jm_get_1__hO(l_hashtable, l_point)
+            l_layerHashtable = jm_get_1__hO__xGPoint(l_hashtable, l_point)
             if (jexc != 0) {
     break
     }
@@ -130,11 +130,11 @@ fn LayerPlacer__m_process_1__pO(this i64, p_layerPlacementInterface i64) i64 {
             if (jexc != 0) {
     break
     }
-            l_layerInterface = jm_getNexInstance_4__hOIII(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z)
+            l_layerInterface = jm_getNexInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z)
             if (jexc != 0) {
     break
     }
-            jm_visit_1__hO(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface)
+            jm_visit_1__hO__xAllBinaryLayer(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface)
             if (jexc != 0) {
     break
     }

@@ -122,7 +122,7 @@ fn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this i64, p_inputStream i
             if (jexc != 0) {
     break
     }
-            jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
+            jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
             if (jexc != 0) {
     break
     }
@@ -131,7 +131,7 @@ fn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this i64, p_inputStream i
         if (jexc != 0 && (jr_catch(jcid_Exception))) {
             mut l_e := i64(jexc)
             jexc = 0
-            jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
+            jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
             if (jexc != 0) {
     return 0
     }

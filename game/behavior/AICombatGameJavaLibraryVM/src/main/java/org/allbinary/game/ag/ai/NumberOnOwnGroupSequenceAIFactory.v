@@ -71,14 +71,14 @@ fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this i64, p_hashtab
                 if (!jt(jb(l_index < jr_alen(l_integerArray)))) {
                     break
                 }
-            mut l_integerCanBeNull := i64(jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index)))
+            mut l_integerCanBeNull := i64(jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index)))
             if (jexc != 0) {
     break
     }
             if jt(jb(l_integerCanBeNull == 0)) {
                 break
             }
-            jm_add_1__hO(l_list, l_integerCanBeNull)
+            jm_add_1__hO__xAny(l_list, l_integerCanBeNull)
             if (jexc != 0) {
     break
     }

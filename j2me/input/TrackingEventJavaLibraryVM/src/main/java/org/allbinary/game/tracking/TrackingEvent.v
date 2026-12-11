@@ -39,7 +39,7 @@ fn TrackingEvent__init_1(this i64, p_allBinaryLayerInterface i64) i64 {
     }
         TrackingEvent__initFields(this)
         if jt(jb(l_allBinaryLayerInterface != TrackingEventHandler__s_getInstance_0())) {
-            jm_setLayerInterface_1__hO(this, l_allBinaryLayerInterface)
+            jm_setLayerInterface_1__hO__xAllBinaryLayer(this, l_allBinaryLayerInterface)
             if (jexc != 0) {
     return 0
     }
@@ -57,7 +57,7 @@ fn TrackingEvent__new_1(p_allBinaryLayerInterface i64) i64 {
 }
 fn TrackingEvent__m_init_1__pO(this i64, p_anyType i64) i64 {
     mut l_anyType := i64(p_anyType)
-        jm_setSource_1__hO(this, l_anyType)
+        jm_setSource_1__hO__xAny(this, l_anyType)
         if (jexc != 0) {
     return 0
     }

@@ -141,7 +141,7 @@ fn InputToGameKeyMapping__m_addMapping_1__pO(this i64, p_inputToGameKeyMapping i
     break
     }
             if jt(jb(l_input != jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this)))) {
-                jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO(l_inputToGameKeyMapping, l_input))
+                jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO__xInput(l_inputToGameKeyMapping, l_input))
                 if (jexc != 0) {
     break
     }
@@ -171,7 +171,7 @@ fn InputToGameKeyMapping__m_addAll_2__pOO(this i64, p_input i64, p_list i64) i64
             if (jexc != 0) {
     break
     }
-            jm_add_2__hOO(this, l_input, l_mappedToInput)
+            jm_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
             if (jexc != 0) {
     break
     }
@@ -185,11 +185,11 @@ fn InputToGameKeyMapping__m_addAll_2__pOO(this i64, p_input i64, p_list i64) i64
 fn InputToGameKeyMapping__m_add_2__pOO(this i64, p_input i64, p_mappedToInput i64) i64 {
     mut l_input := i64(p_input)
     mut l_mappedToInput := i64(p_mappedToInput)
-        InputMapping__m_add_2__hOO(this, l_input, l_mappedToInput)
+        InputMapping__m_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
         if (jexc != 0) {
     return 0
     }
-        jm_set_2__hOO(this, l_input, l_mappedToInput)
+        jm_set_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
         if (jexc != 0) {
     return 0
     }
@@ -198,11 +198,11 @@ fn InputToGameKeyMapping__m_add_2__pOO(this i64, p_input i64, p_mappedToInput i6
 fn InputToGameKeyMapping__m_remove_2__pOO(this i64, p_input i64, p_mappedToInput i64) i64 {
     mut l_input := i64(p_input)
     mut l_mappedToInput := i64(p_mappedToInput)
-        jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_input)), jr_str(' == ')), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str('InputToGameKeyMapping::remove'))
+        jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_input)), jr_str(' == ')), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str('InputToGameKeyMapping::remove'))
         if (jexc != 0) {
     return 0
     }
-        InputMapping__m_remove_2__hOO(this, l_input, l_mappedToInput)
+        InputMapping__m_remove_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
         if (jexc != 0) {
     return 0
     }
@@ -257,7 +257,7 @@ fn InputToGameKeyMapping__m_getReverseInstance_1__pI(this i64, p_id i64) i64 {
     break
     }
                 if jt(jb(l_input != 0)) {
-                    jm_add_1__hO(l_list, l_input)
+                    jm_add_1__hO__xInput(l_list, l_input)
                     if (jexc != 0) {
     break
     }
@@ -330,7 +330,7 @@ fn InputToGameKeyMapping__m_init_1__pO(this i64, p_canvas i64) i64 {
             if (jexc != 0) {
     break
     }
-            mut l_smallestKey := i64(jm_getSmallestCanvasGameKeyCode_1__hO(this, l_canvas))
+            mut l_smallestKey := i64(jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas(this, l_canvas))
             if (jexc != 0) {
     break
     }

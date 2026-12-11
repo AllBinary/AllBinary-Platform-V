@@ -61,11 +61,11 @@ fn GameOptionsForm__init_4(this i64, p_commandListener i64, p_title i64, p_backg
         if (jexc != 0) {
     return 0
     }
-        jm_initCommands_1__hO(this, l_commandListener)
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
         if (jexc != 0) {
     return 0
     }
-        jm_setItemStateListener_1__hO(this, GameFeatureItemStateListener__new_1(this))
+        jm_setItemStateListener_1__hO__xGameFeatureItemStateListener(this, GameFeatureItemStateListener__new_1(this))
         if (jexc != 0) {
     return 0
     }
@@ -90,7 +90,7 @@ fn GameOptionsForm__m_closeClientInformation_1__pO(this i64, p_abeClientInformat
         if (jexc != 0) {
     return 0
     }
-        jm_save_1__hO(this, l_abeClientInformation)
+        jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         if (jexc != 0) {
     return 0
     }
@@ -131,7 +131,7 @@ fn GameOptionsForm__m_addTextFields_0(this i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        mut l_objectArray := i64(jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable))
+        mut l_objectArray := i64(jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable))
         if (jexc != 0) {
     return 0
     }
@@ -139,16 +139,16 @@ fn GameOptionsForm__m_addTextFields_0(this i64) i64 {
         mut l_textField := i64(0)
         {
             mut l_index := i64(0)
-            mut jfirst_N82421 := true
+            mut jfirst_N82791 := true
             for {
-                if (!jfirst_N82421) {
+                if (!jfirst_N82791) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N82421 = false
+                jfirst_N82791 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
-            l_gameConfigurationTextInput = jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index))
+            l_gameConfigurationTextInput = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index))
             if (jexc != 0) {
     break
     }
@@ -190,12 +190,12 @@ fn GameOptionsForm__m_addConfiguration_0(this i64) i64 {
         mut l_gauge := i64(0)
         {
             mut l_index := i64(0)
-            mut jfirst_N83059 := true
+            mut jfirst_N83429 := true
             for {
-                if (!jfirst_N83059) {
+                if (!jfirst_N83429) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N83059 = false
+                jfirst_N83429 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -215,11 +215,11 @@ fn GameOptionsForm__m_addConfiguration_0(this i64) i64 {
             if (jexc != 0) {
     break
     }
-            jm_setDefaultCommand_1__hO(l_gauge, l_GAUGE_CHANGE)
+            jm_setDefaultCommand_1__hO__xCommand(l_gauge, l_GAUGE_CHANGE)
             if (jexc != 0) {
     break
     }
-            jm_setItemCommandListener_1__hO(l_gauge, GameFeatureItemCommandListener__new_1(this))
+            jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener(l_gauge, GameFeatureItemCommandListener__new_1(this))
             if (jexc != 0) {
     break
     }
@@ -252,7 +252,7 @@ fn GameOptionsForm__m_initCommands_1__pO(this i64, p_cmdListener i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if (jexc != 0) {
     return 0
     }
@@ -267,12 +267,12 @@ fn GameOptionsForm__m_save_1__pO(this i64, p_abeClientInformation i64) i64 {
         mut l_item := i64(0)
         {
             mut l_index := i64(0)
-            mut jfirst_N83800 := true
+            mut jfirst_N84170 := true
             for {
-                if (!jfirst_N83800) {
+                if (!jfirst_N84170) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N83800 = false
+                jfirst_N84170 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -281,12 +281,12 @@ fn GameOptionsForm__m_save_1__pO(this i64, p_abeClientInformation i64) i64 {
     break
     }
             if jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) {
-                jm_update_1__hO(GameConfigurationUtil__s_getInstance_0(), l_item)
+                jm_update_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), l_item)
                 if (jexc != 0) {
     break
     }
             } else if jt(jb(jisa(jclass(l_item), jcid_TextField))) {
-                GameConfigurationTextInput__s_update_1__hO(l_item)
+                GameConfigurationTextInput__s_update_1__hO__xTextField(l_item)
                 if (jexc != 0) {
     break
     }
@@ -320,7 +320,7 @@ fn GameOptionsForm__m_save_1__pO(this i64, p_abeClientInformation i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation)
+        jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation)
         if (jexc != 0) {
     return 0
     }
@@ -328,7 +328,7 @@ fn GameOptionsForm__m_save_1__pO(this i64, p_abeClientInformation i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        jm_save_2__hOO(l_keyValuePersistance, l_abeClientInformation, l_hashtable)
+        jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable(l_keyValuePersistance, l_abeClientInformation, l_hashtable)
         if (jexc != 0) {
     return 0
     }
@@ -339,12 +339,12 @@ fn GameOptionsForm__m_save_1__pO(this i64, p_abeClientInformation i64) i64 {
         mut l_integer := i64(0)
         {
             mut l_index := i64(0)
-            mut jfirst_N84577 := true
+            mut jfirst_N84947 := true
             for {
-                if (!jfirst_N84577) {
+                if (!jfirst_N84947) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N84577 = false
+                jfirst_N84947 = false
                 if (!jt(jb(l_index < l_size2))) {
                     break
                 }
@@ -352,7 +352,7 @@ fn GameOptionsForm__m_save_1__pO(this i64, p_abeClientInformation i64) i64 {
             if (jexc != 0) {
     break
     }
-            jm_delete_2__hOI(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer))
+            jm_delete_2__hOI__xAbeClientInformationInterface_int(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer))
             if (jexc != 0) {
     break
     }

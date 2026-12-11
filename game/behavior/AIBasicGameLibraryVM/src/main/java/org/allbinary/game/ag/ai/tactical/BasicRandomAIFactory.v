@@ -46,7 +46,7 @@ fn BasicRandomAIFactory__m_getInstance_3__pOOO(this i64, p_hashtable i64, p_owne
     mut l_hashtable := i64(p_hashtable)
     mut l_ownerLayerInterface := i64(p_ownerLayerInterface)
     mut l_gameInput := i64(p_gameInput)
-        mut l_visitor := i64(jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR()))
+        mut l_visitor := i64(jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_AI_VISITOR()))
         if (jexc != 0) {
     return 0
     }
@@ -56,7 +56,7 @@ fn BasicRandomAIFactory__m_getInstance_3__pOOO(this i64, p_hashtable i64, p_owne
     return 0
     }
         }
-        mut l_inputProbability := i64(jm_get_1__hO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY()))
+        mut l_inputProbability := i64(jm_get_1__hO__xAny(l_hashtable, InputProbability__sget_INPUT_PROBABILITY()))
         if (jexc != 0) {
     return 0
     }

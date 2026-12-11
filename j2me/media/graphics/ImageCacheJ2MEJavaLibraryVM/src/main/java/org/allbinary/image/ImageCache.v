@@ -94,7 +94,7 @@ fn ImageCache__m_getIndex_1__pO(this i64, p_key i64) i64 {
         if (jexc != 0) {
     return 0
     }
-        jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('unable to find key: ')), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)))
+        jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('unable to find key: ')), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)))
         if (jexc != 0) {
     return 0
     }
@@ -143,7 +143,7 @@ fn ImageCache__m_get_3__pSII(this i64, p_caller i64, p_width i64, p_height i64) 
     }
                     ImageCache__uset_nextIndex(this, ji(ImageCache__uget_nextIndex(this) + 1))
                 }
-                jm_add_1__hO(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image)
+                jm_add_1__hO__xImage(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image)
                 if (jexc != 0) {
     return 0
     }
@@ -153,7 +153,7 @@ fn ImageCache__m_get_3__pSII(this i64, p_caller i64, p_width i64, p_height i64) 
 }
 fn ImageCache__m_getWithKey_1__pO(this i64, p_key i64) i64 {
     mut l_key := i64(p_key)
-        mut l_image := i64(jm_getImage_1__hO(this, l_key))
+        mut l_image := i64(jm_getImage_1__hO__xAny(this, l_key))
         if (jexc != 0) {
     return 0
     }
@@ -162,18 +162,18 @@ fn ImageCache__m_getWithKey_1__pO(this i64, p_key i64) i64 {
             if (jexc != 0) {
     return 0
     }
-            mut l_resourceInputStream := i64(jm_getResourceAsStream_1__hO(l_resourceUtil, l_key))
+            mut l_resourceInputStream := i64(jm_getResourceAsStream_1__hO__xString(l_resourceUtil, l_key))
             if (jexc != 0) {
     return 0
     }
             if jt(jb(l_resourceInputStream == 0)) {
-                jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Image resource is not available for key: ')), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key)))))
+                jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Image resource is not available for key: ')), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key)))))
                 if (jexc != 0) {
     return 0
     }
             }
             for {
-                l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_resourceInputStream)
+                l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_resourceInputStream)
                 if (jexc != 0) {
     break
     }
@@ -186,7 +186,7 @@ fn ImageCache__m_getWithKey_1__pO(this i64, p_key i64) i64 {
                 if (jexc != 0) {
     return 0
     }
-                jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('InputStream: ')), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_resourceInputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
+                jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('InputStream: ')), jm_toString_1__hO__xInputStream(StringUtil__s_getInstance_0(), l_resourceInputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
                 if (jexc != 0) {
     return 0
     }
@@ -206,7 +206,7 @@ fn ImageCache__m_getWithKey_1__pO(this i64, p_key i64) i64 {
                 if (jexc != 0) {
     return 0
     }
-                l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_resourceInputStream)
+                l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_resourceInputStream)
                 if (jexc != 0) {
     return 0
     }
@@ -221,7 +221,7 @@ fn ImageCache__m_getWithKey_1__pO(this i64, p_key i64) i64 {
     return 0
     }
             }
-            jm_put_2__hOO(ImageCache__uget_hashtable(this), l_key, l_image)
+            jm_put_2__hOO__xAny_Image(ImageCache__uget_hashtable(this), l_key, l_image)
             if (jexc != 0) {
     return 0
     }
