@@ -57,7 +57,7 @@ fn ArcedMultiBeamWeaponPart__new_7(p_animationInterface i64, p_sourceLayerInterf
     }
     return this
 }
-fn ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this i64, p_allbinaryLayerManager i64, p_angle i64, p_otherAngle i64, p_weaponProperties i64, p_scoreableInterface i64) i64 {
+fn ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this i64, p_allbinaryLayerManager i64, p_angle i64, p_otherAngle i64, p_weaponProperties i64, p_scoreableInterface i64) i64 {
     mut l_allbinaryLayerManager := i64(p_allbinaryLayerManager)
     mut l_angle := i64(p_angle)
     mut l_otherAngle := i64(p_otherAngle)
@@ -82,7 +82,7 @@ fn ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this i64, p_allbinaryLayer
             if (jexc != 0) {
     break
     }
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+            jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer)
             if (jexc != 0) {
     break
     }

@@ -50,7 +50,7 @@ fn OnDemandLoader__new_3(p_onDemandResourcesFactory i64, p_gameLayerPlacementInt
     }
     return this
 }
-fn OnDemandLoader__m_init_3__pOIS(this i64, p_imageCache i64, p_level i64, p_loadingString i64) i64 {
+fn OnDemandLoader__m_init_3__pOIS__xImageCache_int_String(this i64, p_imageCache i64, p_level i64, p_loadingString i64) i64 {
     mut l_imageCache := i64(p_imageCache)
     mut l_level := i64(p_level)
     mut l_loadingString := i64(p_loadingString)
@@ -78,7 +78,7 @@ fn OnDemandLoader__m_init_3__pOIS(this i64, p_imageCache i64, p_level i64, p_loa
         }
     return 0
 }
-fn OnDemandLoader__m_initAll_2__pOS(this i64, p_imageCache i64, p_loadingString i64) i64 {
+fn OnDemandLoader__m_initAll_2__pOS__xImageCache_String(this i64, p_imageCache i64, p_loadingString i64) i64 {
     mut l_imageCache := i64(p_imageCache)
     mut l_loadingString := i64(p_loadingString)
         mut l_index := i64(0)
@@ -92,7 +92,7 @@ fn OnDemandLoader__m_initAll_2__pOS(this i64, p_imageCache i64, p_loadingString 
                 if (!jt(jb(jr_predec(&l_onDemandIndex) >= 0))) {
                     break
                 }
-            l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex)
+            l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex)
             if (jexc != 0) {
     break
     }
@@ -109,7 +109,7 @@ fn OnDemandLoader__m_initAll_2__pOS(this i64, p_imageCache i64, p_loadingString 
     }
     return 0
 }
-fn OnDemandLoader__m_initLevel_4__pOOIS(this i64, p_layerPlacementInterfaceBasicArrayListFactoryInterface i64, p_imageCache i64, p_level i64, p_loadingString i64) i64 {
+fn OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this i64, p_layerPlacementInterfaceBasicArrayListFactoryInterface i64, p_imageCache i64, p_level i64, p_loadingString i64) i64 {
     mut l_layerPlacementInterfaceBasicArrayListFactoryInterface := i64(p_layerPlacementInterfaceBasicArrayListFactoryInterface)
     mut l_imageCache := i64(p_imageCache)
     mut l_level := i64(p_level)
@@ -137,7 +137,7 @@ fn OnDemandLoader__m_initLevel_4__pOOIS(this i64, p_layerPlacementInterfaceBasic
                 if (!jt(jb(jr_predec(&l_onDemandIndex) >= 0))) {
                     break
                 }
-            l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex))
+            l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex))
             if (jexc != 0) {
     break
     }

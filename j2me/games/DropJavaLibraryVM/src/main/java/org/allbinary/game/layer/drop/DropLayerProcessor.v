@@ -58,7 +58,7 @@ fn DropLayerProcessor__s_getInstance_0() i64 {
     DropLayerProcessor__clinit()
         return DropLayerProcessor__sget_LAYER_PROCESSOR()
 }
-fn DropLayerProcessor__m_process_1__pO(this i64, p_allBinaryLayerManager i64) i64 {
+fn DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this i64, p_allBinaryLayerManager i64) i64 {
     mut l_allBinaryLayerManager := i64(p_allBinaryLayerManager)
         mut l_list := i64(jm_getList_0(this))
         if (jexc != 0) {
@@ -90,7 +90,7 @@ fn DropLayerProcessor__m_process_1__pO(this i64, p_allBinaryLayerManager i64) i6
             if (jexc != 0) {
     break
     }
-            jm_append_1(l_allBinaryLayerManager, jr_strOf(l_layerInterface))
+            jm_append_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface)
             if (jexc != 0) {
     break
     }

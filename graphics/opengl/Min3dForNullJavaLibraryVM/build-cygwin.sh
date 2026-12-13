@@ -106,7 +106,7 @@ echo "V files: $(find "$source_dir" -type f -name '*.v' | wc -l)"
 
 # A deep project folder plus a deep package can pass the Windows 260 character path limit, so the program is made in a
 # short temporary copy of the tree
-short_tree="$(mktemp -d /tmp/vXXXXXX)"
+short_tree="$(mktemp -d "$(cygpath -u "${TMPDIR:-/tmp}")/vXXXXXX")" || exit 1
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
@@ -133,12 +133,31 @@ fi
 stubbed="$(echo "$generated" | grep -c -E '^V (missing class|unresolved):')"
 errors=$((errors + stubbed))
 run_status=0
+build_validation_program() {
+    if [ -z "${V_SPLIT_CC:-}" ]; then
+        "$compiler" "${compiler_flags[@]}" -cc "${V_CC:-tcc}" -o "$exe" jprogram.v
+        return
+    fi
+    # The full source already passed v -check. Keep every initializer and its callees,
+    # then let the V frontend exit before starting GCC on the resulting C program.
+    local vhome cc
+    vhome="$(cygpath -am "$(dirname "$compiler")")"
+    cc="$(cygpath -u "$V_SPLIT_CC")"
+    java -Xmx700m "G:/mnt/bc/mydev/work/allbinary_src/LLMToolsJavaLibraryM/src/main/java/org/allbinary/llmtools/minispacewars/LinkVDesktopProgram.java" jprogram.v reachable.v || return
+    "$compiler" "${compiler_flags[@]}" -o reachable.c reachable.v || return
+    "$cc" -std=gnu11 -w -O0 -fwrapv -municode -Wl,--stack=33554432 \
+        -DGC_THREADS=1 -DGC_WIN32_THREADS=1 -DGC_BUILTIN_ATOMIC=1 -DGC_NOT_DLL=1 \
+        -DALL_INTERIOR_POINTERS=1 -DNO_MSGBOX_ON_ERROR=1 -DCONSOLE_LOG=1 \
+        "-I$vhome/thirdparty/libgc/include" reachable.c "$vhome/thirdparty/libgc/gc.c" \
+        "$vhome/vlib/builtin/gc_boehm_helpers.c" "$vhome/vlib/builtin/core_windows.c" \
+        -lws2_32 -ldbghelp -luser32 -ladvapi32 -lshell32 -lole32 -o "$exe"
+}
 if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
     # The program built with the bundled tcc (a distinctive executable name in the temporary tree) and run: it sets up the
     # runtime and runs the static initializer of every class. V_CC in the environment (off by default) names another C
     # compiler for this build (msvc when the v.exe was rebuilt without its bundled tcc, ownconv b5 2026-12-05)
     exe="allbinary_v_${artifact}_clinits.exe"
-    build="$("$compiler" "${compiler_flags[@]}" -cc "${V_CC:-tcc}" -o "$exe" jprogram.v 2>&1)"
+    build="$(build_validation_program 2>&1)"
     run_status=$?
     # V integration s1b: the C build of a program v -check accepted failed now and then inside Maven ("exit 1", no error
     # line; the same jprogram.v built by hand: root rp1 ThickClient, rp3 OpenGLNoneOther2), so a failed C build is shown
@@ -148,7 +167,7 @@ if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
         echo "$build" | tr -d '\r' | grep -i -E 'error|fatal|failed|cannot|LNK[0-9]|C[0-9]{4}:' | grep -v -E 'warning:' | head -10
         echo "$build" | tr -d '\r' | grep -v -E '^\s*$' | tail -4
         rm -f "$exe"
-        build="$("$compiler" "${compiler_flags[@]}" -cc "${V_CC:-tcc}" -o "$exe" jprogram.v 2>&1)"
+        build="$(build_validation_program 2>&1)"
         run_status=$?
     fi
     if [ "$run_status" = "0" ] && [ -f "$exe" ]; then
